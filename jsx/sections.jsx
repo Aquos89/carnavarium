@@ -161,7 +161,7 @@ function HeroHighlights() {
   }, [open]);
   const nEl = (window.ELEMENTOS || []).length;
   const items = [
-    { ac: "var(--teal)", pos: "50% 45%", href: "graph.html", img: "images/thumbs/graph.webp", k: T("Laboratorio", "Lab", "Labor"), t: T("Grafo de elementos", "Element graph", "Elementgraph"), d: T(nEl + " danzas, ritmos, personajes y objetos del carnaval, y cómo se conectan.", nEl + " carnival dances, rhythms, characters and objects, and how they connect.", nEl + " Tänze, Rhythmen, Figuren und Objekte des Karnevals und ihre Verbindungen.") },
+    { ac: "var(--teal)", pos: "50% 45%", href: "constelacion.html", img: "images/thumbs/constelacion.webp", k: T("Laboratorio", "Lab", "Labor"), t: T("Constelación del carnaval", "Carnival Constellation", "Karnevalskonstellation"), d: T(nEl + " danzas, ritmos, personajes y objetos del carnaval, y cómo se conectan.", nEl + " carnival dances, rhythms, characters and objects, and how they connect.", nEl + " Tänze, Rhythmen, Figuren und Objekte des Karnevals und ihre Verbindungen.") },
     { ac: "var(--amber)", pos: "64% 30%", href: FEATURES.samba.href, img: FEATURES.samba.img, k: T("Dataset", "Dataset", "Datensatz"), t: FEATURES.samba.title, d: T("Letras del Carnaval de Río con metadatos abiertos.", "Rio Carnival lyrics with open metadata.", "Liedtexte des Karnevals von Rio mit offenen Metadaten.") },
     { ac: "var(--pink)", pos: "24% 45%", href: FEATURES.calypso.href, img: FEATURES.calypso.img, k: T("Especial", "Special", "Spezial"), t: T("La ruta del calipso", "The Calypso Route", "Die Calypso-Route"), d: T("Ocho capítulos con música, mapas y archivo.", "Eight chapters with music, maps and archive.", "Acht Kapitel mit Musik, Karten und Archiv.") },
   ];
@@ -751,13 +751,13 @@ function Research() {
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
   const FIG = {
-    baq: () => ({ href: "graph.html?c=barranquilla", st: "on", t: T("Barranquilla en el grafo", "Barranquilla in the graph", "Barranquilla im Graphen"),
+    baq: () => ({ href: "constelacion.html?c=barranquilla", st: "on", t: T("Barranquilla en la constelación", "Barranquilla in the constellation", "Barranquilla in der Konstellation"),
       cap: T(elBaq.length + " elementos del carnaval, por tipo", elBaq.length + " carnival elements, by type", elBaq.length + " Karnevalselemente nach Typ"),
       viz: <div className="rv-dots">{elBaq.slice().sort((x, y) => Object.keys(ETY).indexOf(x.tipo) - Object.keys(ETY).indexOf(y.tipo)).map(e => <i key={e.id} style={{ background: (ETY[e.tipo] || {}).color }}></i>)}</div> }),
     atlas: () => ({ href: "atlas.html", st: "on", t: T("Atlas georreferenciado", "Georeferenced atlas", "Georeferenzierter Atlas"),
       cap: T(CD.length + " carnavales · " + nReg + " regiones", CD.length + " carnivals · " + nReg + " regions", CD.length + " Karnevale · " + nReg + " Regionen"),
       viz: <svg className="rv-map" viewBox="0 25 300 100" aria-hidden="true">{[60, 120, 180, 240].map(x => <line key={"v" + x} x1={x} y1="25" x2={x} y2="125" />)}{[50, 75, 100].map(y => <line key={"h" + y} x1="0" y1={y} x2="300" y2={y} />)}{CD.filter(c => WORLD_XY[c.slug]).map(c => { const p = proj(WORLD_XY[c.slug]); return <circle key={c.slug} cx={p[0].toFixed(1)} cy={p[1].toFixed(1)} r="2.6" style={{ fill: c.color }} />; })}</svg> }),
-    graph: () => ({ href: "graph.html", st: "on", t: T("Grafo de elementos", "Element graph", "Elementgraph"),
+    graph: () => ({ href: "constelacion.html", st: "on", t: T("Constelación del carnaval", "Carnival Constellation", "Karnevalskonstellation"),
       cap: T(EL.length + " elementos · " + nRel + " relaciones · " + nCarnEl + " carnavales", EL.length + " elements · " + nRel + " links · " + nCarnEl + " carnivals", EL.length + " Elemente · " + nRel + " Relationen · " + nCarnEl + " Karnevale"),
       viz: <div className="rv-dots sm">{elSorted.map(e => <i key={e.id} style={{ background: (ETY[e.tipo] || {}).color }}></i>)}</div> }),
     csec: () => ({ href: "samba-enredo-corpus.html", st: "wip", t: T("Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)"),
