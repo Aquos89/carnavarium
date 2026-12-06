@@ -648,7 +648,7 @@ const FEATURES = {
   samba: {
     href: "samba-enredo-corpus.html", img: "images/thumbs/banner-corpus-samba.webp", alt: "Carnaval de Río de Janeiro",
     kicker: T("Dataset · Metadatos abiertos · ES · EN · DE", "Dataset · Open metadata · ES · EN · DE", "Datensatz · Offene Metadaten · ES · EN · DE"),
-    title: T("Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)"),
+    title: T("Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)"),
     deck: T(
       "Un corpus estructurado de las letras del Carnaval de Río: escola, año, categoría, posición, puntuación y barrio.",
       "A structured corpus of Rio carnival lyrics: school, year, category, placement, score and neighbourhood.",
@@ -760,7 +760,7 @@ function Research() {
     graph: () => ({ href: "constelacion.html", st: "on", t: T("Constelación del carnaval", "Carnival Constellation", "Karnevalskonstellation"),
       cap: T(EL.length + " elementos · " + nRel + " relaciones · " + nCarnEl + " carnavales", EL.length + " elements · " + nRel + " links · " + nCarnEl + " carnivals", EL.length + " Elemente · " + nRel + " Relationen · " + nCarnEl + " Karnevale"),
       viz: <div className="rv-dots sm">{elSorted.map(e => <i key={e.id} style={{ background: (ETY[e.tipo] || {}).color }}></i>)}</div> }),
-    csec: () => ({ href: "samba-enredo-corpus.html", st: "wip", t: T("Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)", "Samba-Enredo Corpus (CSEC)"),
+    csec: () => ({ href: "samba-enredo-corpus.html", st: "wip", t: T("Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)"),
       cap: T("Esquema de metadatos · en construcción", "Metadata schema · in progress", "Metadatenschema · im Aufbau"),
       viz: <pre className="rv-code">{"samba_enredo {\n  escola    · ano\n  categoria · posicao\n  nota      · bairro\n  letra     → interno\n}"}</pre> }),
   };

@@ -226,7 +226,7 @@ window.CARNAVALES = [
     ],
     related: [
       { type: { es: "Dataset", en: "Dataset", de: "Datensatz" }, href: "samba-enredo-corpus.html", img: "images/banner-corpus-samba.png",
-        title: { es: "Samba-Enredo Corpus (CSEC)", en: "Samba-Enredo Corpus (CSEC)", de: "Samba-Enredo Corpus (CSEC)" },
+        title: { es: "Samba-Enredo Corpus (SEC)", en: "Samba-Enredo Corpus (SEC)", de: "Samba-Enredo Corpus (SEC)" },
         deck: { es: "Letras, escolas, puntuaciones y barrios del Carnaval de Río como datos abiertos.", en: "Rio carnival lyrics, schools, scores and neighbourhoods as open data.", de: "Liedtexte, Escolas, Punktzahlen und Stadtteile des Karnevals von Rio als offene Daten." } }
     ]
   },
