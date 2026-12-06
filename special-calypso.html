@@ -11,8 +11,8 @@
 <meta property="og:description" content="Historia, características musicales y referencias artísticas del calypso." />
 <meta property="og:type" content="article" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var n=(navigator.language||"en").slice(0,2),l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:L.indexOf(n)>-1?n:"en";document.documentElement.lang=l;document.documentElement.dataset.lang=l})();</script>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
 <style>
 a{color:inherit}a:hover{color:var(--pink-text)}
 .legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
@@ -616,7 +616,7 @@ var tick=false;function upd(){tick=false;var vh=innerHeight;vbs.forEach(function
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd()})();</script>
 <script src="https://public.flourish.studio/resources/embed.js"></script>
 <script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('rv');var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.5});document.querySelectorAll('.ch-fact').forEach(function(el){io.observe(el);});})();</script>
-<script src="to-top.js?v=2" defer></script>
-<script src="read-left.js" defer></script>
+<script src="js/to-top.js?v=2" defer></script>
+<script src="js/read-left.js" defer></script>
 </body>
 </html>

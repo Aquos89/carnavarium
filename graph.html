@@ -8,8 +8,8 @@
 <link rel="icon" href="images/logo-mark.png" type="image/png" />
 <link rel="apple-touch-icon" href="images/favicon-180.png" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css?v=68">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=68">
 <style>
 a{color:inherit}a:hover{color:var(--pink-text)}
 .legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
@@ -173,8 +173,8 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </div>
 </footer>
 
-<script src="carnavales.js?v=76"></script>
-<script src="elementos.js?v=8"></script>
+<script src="js/carnavales.js?v=76"></script>
+<script src="js/elementos.js?v=8"></script>
 <script src="vendor/d3.min.js"></script>
 <script>(function(){
 var LS=["es","en","de"],C=window.CARNAVALES||[],E=window.ELEMENTOS||[],ET=window.ELEMENTO_TIPOS||{},ER=window.ELEMENTO_RELACIONES||{};
@@ -311,6 +311,6 @@ drawFilters();build();set(L(),false);panel();
 var start=params.get("e");if(start&&byId[start])setTimeout(function(){goTo(start)},1400);
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(build,200)});
 })()</script>
-<script src="to-top.js?v=2" defer></script>
+<script src="js/to-top.js?v=2" defer></script>
 </body>
 </html>
