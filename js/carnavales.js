@@ -28,7 +28,7 @@ window.CARNAVALES = [
     related: [
       { type: { es: "Especial", en: "Special", de: "Spezial" }, href: "special-cumbia.html", img: "images/cumbia-card.png",
         title: { es: "Ruta de la cumbia", en: "The Cumbia Route", de: "Die Route der Cumbia" },
-        deck: { es: "Los imaginarios de la cumbia y la comparsa La Puntica No Má’, en cinco capítulos.", en: "The imaginaries of cumbia and the comparsa La Puntica No Má’, in five chapters.", de: "Die Vorstellungen der Cumbia und die Comparsa La Puntica No Má’ in fünf Kapiteln." } },
+        deck: { es: "Los imaginarios de la cumbia y la comparsa La Puntica No Má’, en cinco capítulos.", en: "The imaginaries of cumbia and the comparsa La Puntica No Má’, in five chapters.", de: "Die Imaginarien der Cumbia und die Comparsa La Puntica No Má’ in fünf Kapiteln." } },
       { type: { es: "Artículo", en: "Article", de: "Artikel" }, href: "essay-carnival-music.html", img: "images/musica-carnaval.jpg",
         title: { es: "La música del Carnaval de Barranquilla: patrimonio vivo", en: "The Music of the Barranquilla Carnival: A Living Heritage", de: "Die Musik des Karnevals von Barranquilla: lebendiges Erbe" },
         deck: { es: "Cumbias, papayeras, Congos de Oro, verbenas y picós.", en: "Cumbias, papayeras, Congos de Oro, verbenas and picós.", de: "Cumbias, Papayeras, Congos de Oro, Verbenas und Picós." } },
@@ -226,7 +226,7 @@ window.CARNAVALES = [
     ],
     related: [
       { type: { es: "Dataset", en: "Dataset", de: "Datensatz" }, href: "samba-enredo-corpus.html", img: "images/banner-corpus-samba.png",
-        title: { es: "Samba-Enredo Corpus (CSEC)", en: "Samba-Enredo Corpus (CSEC)", de: "Samba-Enredo Corpus (CSEC)" },
+        title: { es: "Samba-Enredo Corpus (SEC)", en: "Samba-Enredo Corpus (SEC)", de: "Samba-Enredo Corpus (SEC)" },
         deck: { es: "Letras, escolas, puntuaciones y barrios del Carnaval de Río como datos abiertos.", en: "Rio carnival lyrics, schools, scores and neighbourhoods as open data.", de: "Liedtexte, Escolas, Punktzahlen und Stadtteile des Karnevals von Rio als offene Daten." } }
     ]
   },

@@ -76,7 +76,7 @@ window.ELEMENTO_RELACIONES = {
       MACTA = { href: "essay-macta.html", k: ENS, t: N("Llegó Macta: música, comunidad y redes sociales en el Carnaval de Barranquilla", "Macta arrived: Music, community, and social media in Barranquilla’s Carnival", "Macta ist da: Musik, Gemeinschaft und soziale Medien im Karneval von Barranquilla") },
       TESIS = { href: "thesis-la-puntica.html", k: TES, t: N("Between millo and picó") },
       JIPS = { href: "archive.html?id=AR-1302", k: ARC, t: N("Danza de las marimondas — JIPS, 2019") },
-      CSEC = { href: "samba-enredo-corpus.html", k: { es: "Dataset", en: "Dataset", de: "Datensatz" }, t: N("Samba-Enredo Corpus (CSEC)") };
+      CSEC = { href: "samba-enredo-corpus.html", k: { es: "Dataset", en: "Dataset", de: "Datensatz" }, t: N("Samba-Enredo Corpus (SEC)") };
   var BAQ = ["barranquilla"];
 
   /* Fuentes (las mismas referencias que usa la bibliografía de los especiales y ensayos) */
@@ -93,7 +93,7 @@ window.ELEMENTO_RELACIONES = {
       F_W_DEIXA = F("Wikipedia. «Deixa Falar».", "https://en.wikipedia.org/wiki/Deixa_Falar"),
       F_W_ESTACIO = F("Wikipedia. «Estácio de Sá (samba school)».", "https://en.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_(samba_school)"),
       F_W_TUIUTI = F("Wikipedia. «Paraíso do Tuiuti».", "https://en.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti"),
-      F_CSEC = F("Aquite, Oscar. Samba-Enredo Corpus (CSEC). Carnavarium.", "samba-enredo-corpus.html"),
+      F_CSEC = F("Aquite, Oscar. Samba-Enredo Corpus (SEC). Carnavarium.", "samba-enredo-corpus.html"),
       F_IPHAN_SAMBA = F("IPHAN (2007). Matrizes do samba no Rio de Janeiro: partido-alto, samba de terreiro e samba-enredo. Registro como Patrimônio Cultural do Brasil."),
       F_APURACAO = F("O Liberal (2026). «Como será a apuração dos desfiles de carnaval das escolas de samba do Rio».", "https://www.oliberal.com/variedades/como-sera-a-apuracao-dos-desfiles-de-carnaval-das-escolas-de-samba-do-rio-1.1086271"),
       F_JP_TERMOS = F("Jovem Pan. «Conheça os termos usados durante os desfiles e saiba o que significam».", "https://jovempan.com.br/brasil/conheca-os-termos-usados-durante-os-desfiles-e-saiba-o-que-significam/"),
