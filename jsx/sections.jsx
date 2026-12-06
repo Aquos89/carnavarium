@@ -739,7 +739,7 @@ function Research() {
   const LINES = [
     { key: "music", title: T("Música y sonido", "Music and sound", "Musik und Klang"),
       desc: T("Qué suena en el carnaval, quién lo decide y qué dice esa música de quienes la celebran.", "What sounds at carnival, who decides it and what that music says about those who celebrate it.", "Was im Karneval erklingt, wer darüber entscheidet und was diese Musik über die Feiernden sagt."),
-      texts: ["cumbia", "tesis", "macta", "garabato", "calypso", "barranquilla"], figs: ["baq", "csec"] },
+      texts: ["cumbia", "tesis", "macta", "garabato", "calypso", "barranquilla"], figs: ["graph", "baq", "csec"] },
     { key: "atlas", title: T("Carnaval comparado", "Comparative carnival", "Karneval im Vergleich"),
       desc: T("Los carnavales del mundo puestos en relación: rutas, regiones y elementos compartidos.", "The world’s carnivals brought into relation: routes, regions and shared elements.", "Die Karnevale der Welt in Beziehung gesetzt: Routen, Regionen und gemeinsame Elemente."),
       texts: ["calypso"], figs: ["atlas", "graph"] },
