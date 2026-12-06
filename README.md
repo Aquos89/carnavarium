@@ -8,11 +8,11 @@ Oscar Aquite Peña
 
 ## Archivos
 - `index.html` — página principal
-- `styles.css` — estilos y tokens de diseño
-- `coyongos.jsx` — logo y aves geométricas (PLACEHOLDER — sustituir por el logo real)
-- `sections.jsx` — secciones de la página
-- `app.jsx` — montaje y panel de ajustes
-- `tweaks-panel.jsx` — controles de ajuste
+- `css/styles.css` — estilos y tokens de diseño
+- `jsx/coyongos.jsx` — logo y aves geométricas (PLACEHOLDER — sustituir por el logo real)
+- `jsx/sections.jsx` — secciones de la página
+- `jsx/app.jsx` — montaje y panel de ajustes
+- `jsx/tweaks-panel.jsx` — controles de ajuste
 - `CNAME` — dominio personalizado para GitHub Pages
 
 ## Publicación

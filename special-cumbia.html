@@ -11,9 +11,9 @@
 <meta property="og:description" content="Los imaginarios de la cumbia y su lugar en el Carnaval de Barranquilla." />
 <meta property="og:type" content="article" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var n=(navigator.language||"en").slice(0,2),l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:L.indexOf(n)>-1?n:"en";document.documentElement.lang=l;document.documentElement.dataset.lang=l})();</script>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="especial.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/especial.css">
 <script src="vendor/d3.min.js"></script>
 <script src="vendor/topojson-client.min.js"></script>
 
@@ -657,14 +657,14 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var tick=false;function upd(){tick=false;var vh=innerHeight;vbs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom<-vh||r.top>vh*2)return;var p=Math.min(1,Math.max(0,-r.top/(r.height-vh)));v.style.setProperty('--p',p.toFixed(4));var n=v._w.length;v._w.forEach(function(w,i){w.classList.toggle('on',p>.08+.55*i/n)});v.classList.toggle('done',p>.68)})}
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd()})();</script>
 <script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('rv');var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.5});document.querySelectorAll('.ch-fact').forEach(function(el){io.observe(el);});})();</script>
-<script src="to-top.js?v=2" defer></script>
-<script src="read-left.js" defer></script>
+<script src="js/to-top.js?v=2" defer></script>
+<script src="js/read-left.js" defer></script>
 <script>(function(){var w=document.querySelector("#hijos .rh");if(!w)return;var b=[].slice.call(w.querySelectorAll(".rh-tabs button")),p=[].slice.call(w.querySelectorAll(".rh-panel"));b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.setAttribute("aria-selected",y===x)});p.forEach(function(q){q.hidden=q.dataset.r!==x.dataset.r})})})})();</script>
 <script>(function(){var root=document.querySelector('#rutas');if(!root)return;var btns=[].slice.call(root.querySelectorAll('.cm-list button')),pans=[].slice.call(root.querySelectorAll('.cm-panel'));var IDS={mx:'484',pe:'604',ar:'032'},ORI='170',X=['320','340','222','558','188','591','862','218','068','152','600','858'];var NM={'484':{es:'México',en:'Mexico',de:'Mexiko'},'604':{es:'Perú',en:'Peru',de:'Peru'},'032':{es:'Argentina',en:'Argentina',de:'Argentinien'},'170':{es:'Colombia',en:'Colombia',de:'Kolumbien'}};var cur='mx',paint=function(){};
 function sel(c){cur=c;btns.forEach(function(b){b.setAttribute('aria-selected',b.dataset.c===c)});pans.forEach(function(p){p.hidden=p.dataset.c!==c});paint();}
 btns.forEach(function(b){b.addEventListener('click',function(){sel(b.dataset.c)})});
 if(!window.d3||!window.topojson)return;
-fetch('vendor/countries-110m.json').then(function(r){return r.json()}).then(function(t){var all=topojson.feature(t,t.objects.countries).features;var byId={};all.forEach(function(f){byId[f.id]=f});
+fetch('data/countries-110m.json').then(function(r){return r.json()}).then(function(t){var all=topojson.feature(t,t.objects.countries).features;var byId={};all.forEach(function(f){byId[f.id]=f});
 var focus={type:'FeatureCollection',features:['484','170','604','032','152','076'].map(function(i){return byId[i]}).filter(Boolean)};
 var svg=d3.select(root.querySelector('.cm-map svg'));var W=560,H=640;var proj=d3.geoMercator().fitExtent([[10,10],[W-10,H-10]],focus);var path=d3.geoPath(proj);
 var rev={};Object.keys(IDS).forEach(function(k){rev[IDS[k]]=k});
@@ -680,7 +680,7 @@ paint=function(){svg.selectAll('path.has').classed('on',function(f){return rev[f
 })();</script>
 <script>(function(){var lis=[].slice.call(document.querySelectorAll('.evo.is-int li')),ps=[].slice.call(document.querySelectorAll('.evo-panel'));function go(i){lis.forEach(function(l){l.setAttribute('aria-pressed',l.dataset.i==i)});ps.forEach(function(p){p.hidden=p.dataset.i!=i})}lis.forEach(function(l){l.addEventListener('click',function(){go(l.dataset.i)});l.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(l.dataset.i)}})})})();</script>
 <script>(function(){var r=document.querySelector('#nacion .np');if(!r)return;var bs=[].slice.call(r.querySelectorAll('.np-steps button')),ps=[].slice.call(r.querySelectorAll('.np-panel')),t=r.querySelector('.np-tri'),ds=[].slice.call(t.querySelectorAll('.np-dot')),pv=r.querySelector('.np-prev'),nx=r.querySelector('.np-next'),cur=0;function go(i){cur=i;bs.forEach(function(b,k){b.setAttribute('aria-selected',k===i)});ps.forEach(function(p,k){p.hidden=k!==i});var p=ps[i],e=p.dataset.e;t.setAttribute('data-e',e);ds.forEach(function(d,k){d.classList.toggle('on',e[k]==='1');d.classList.toggle('strong',e[k]==='2')});t.classList.toggle('mix',e==='111');t.classList.toggle('apart',p.dataset.m==='apart');pv.disabled=i===0;nx.disabled=i===ps.length-1}bs.forEach(function(b,k){b.addEventListener('click',function(){go(k)})});pv.addEventListener('click',function(){if(cur>0)go(cur-1)});nx.addEventListener('click',function(){if(cur<ps.length-1)go(cur+1)});go(0)})();</script>
-<script>(function(){var svg=document.querySelector('.om-map svg');if(!svg||!window.d3||!window.topojson)return;fetch('vendor/countries-110m.json').then(function(r){return r.json()}).then(function(t){var all=topojson.feature(t,t.objects.countries).features;var co=all.filter(function(f){return f.id==='170'})[0];var W=520,H=600;var proj=d3.geoMercator().fitExtent([[30,20],[W-30,H-20]],co);var path=d3.geoPath(proj);var s=d3.select(svg);
+<script>(function(){var svg=document.querySelector('.om-map svg');if(!svg||!window.d3||!window.topojson)return;fetch('data/countries-110m.json').then(function(r){return r.json()}).then(function(t){var all=topojson.feature(t,t.objects.countries).features;var co=all.filter(function(f){return f.id==='170'})[0];var W=520,H=600;var proj=d3.geoMercator().fitExtent([[30,20],[W-30,H-20]],co);var path=d3.geoPath(proj);var s=d3.select(svg);
 s.append('g').selectAll('path').data(all).join('path').attr('d',path).attr('class',function(f){return f.id==='170'?'land co':'land'});
 var riv=[[-76.6,1.9],[-75.9,2.2],[-75.28,2.93],[-74.95,3.6],[-74.80,4.30],[-74.75,5.20],[-74.55,5.9],[-74.40,6.49],[-73.86,7.07],[-73.90,7.35],[-73.80,7.9],[-73.74,8.33],[-73.97,9.0],[-74.25,9.1],[-74.75,9.24],[-74.78,9.79],[-74.92,10.25],[-74.80,10.7],[-74.85,11.10]].map(proj);s.append('path').attr('class','riv').attr('d',d3.line().curve(d3.curveCatmullRom.alpha(.5))(riv));var rl=proj([-74.62,6.1]);s.append('text').attr('class','riv-l').attr('x',rl[0]-8).attr('y',rl[1]).attr('text-anchor','end').attr('data-riv','1');var c=proj([-74.6,9.4]),c2=proj([-74.6,10.4]),r=Math.abs(c2[1]-c[1]);s.append('ellipse').attr('class','zone').attr('cx',c[0]).attr('cy',c[1]).attr('rx',r*1.15).attr('ry',r*.9);
 var L=function(){return document.documentElement.getAttribute('data-lang')||'es'};
