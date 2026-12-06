@@ -1421,11 +1421,11 @@ img.ae-ph{position:static!important;inset:auto!important;max-width:none!importan
 
 .rv-name i{margin-left:0}
 
-.rv-fig-hd{display:flex;flex-direction:column;gap:3px;margin-bottom:6px}
+.rv-fig-hd{display:flex;flex-direction:column;gap:3px;margin-bottom:4px}
 .rv-fig-hd .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
 .rv-fig-hd b{font-family:var(--serif);font-weight:600;font-size:1.02rem;line-height:1.25;color:var(--ink);transition:color .15s}
 .rv-fig:hover .rv-fig-hd b{color:var(--pink-text)}
-.rv-line-fig{gap:clamp(22px,2.4vw,30px)}
+.rv-line-fig{gap:clamp(14px,1.6vw,20px)}
 
 /* taller: hover expands an item */
 .rv-line-txt .th{transition:width .3s ease,height .3s ease}

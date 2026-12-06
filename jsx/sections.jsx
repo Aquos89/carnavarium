@@ -735,11 +735,10 @@ function Research() {
     barranquilla: { href: FEATURES.barranquilla.href, img: FEATURES.barranquilla.img, year: "2020", k: T("Artículo", "Article", "Artikel"), title: FEATURES.barranquilla.title, deck: FEATURES.barranquilla.deck },
     calypso: { href: FEATURES.calypso.href, img: FEATURES.calypso.img, year: "2021", k: T("Especial", "Special", "Spezial"), title: T("La ruta del calipso", "The calypso route", "Die Route des Calypso"), deck: FEATURES.calypso.deck },
   };
-  const elBaq = EL.filter(e => (e.carnavales || []).includes("barranquilla"));
   const LINES = [
     { key: "music", title: T("Música y sonido", "Music and sound", "Musik und Klang"),
       desc: T("Qué suena en el carnaval, quién lo decide y qué dice esa música de quienes la celebran.", "What sounds at carnival, who decides it and what that music says about those who celebrate it.", "Was im Karneval erklingt, wer darüber entscheidet und was diese Musik über die Feiernden sagt."),
-      texts: ["cumbia", "tesis", "macta", "garabato", "calypso", "barranquilla"], figs: ["graph", "baq", "csec"] },
+      texts: ["cumbia", "tesis", "macta", "garabato", "calypso", "barranquilla"], figs: ["graph", "csec"] },
     { key: "atlas", title: T("Carnaval comparado", "Comparative carnival", "Karneval im Vergleich"),
       desc: T("Los carnavales del mundo puestos en relación: rutas, regiones y elementos compartidos.", "The world’s carnivals brought into relation: routes, regions and shared elements.", "Die Karnevale der Welt in Beziehung gesetzt: Routen, Regionen und gemeinsame Elemente."),
       texts: ["calypso"], figs: ["atlas", "graph"] },
@@ -747,13 +746,9 @@ function Research() {
       desc: T("Las letras y los registros del carnaval convertidos en datos estructurados y reutilizables.", "Carnival lyrics and records turned into structured, reusable data.", "Liedtexte und Aufzeichnungen des Karnevals als strukturierte, nachnutzbare Daten."),
       texts: [], body: FEATURES.samba.deck, figs: ["csec"] },
   ];
-  const figNum = {}; let figN = 0;
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
   const FIG = {
-    baq: () => ({ href: "constelacion.html?c=barranquilla", st: "on", t: T("Barranquilla en la constelación", "Barranquilla in the constellation", "Barranquilla in der Konstellation"),
-      cap: T(elBaq.length + " elementos del carnaval, por tipo", elBaq.length + " carnival elements, by type", elBaq.length + " Karnevalselemente nach Typ"),
-      viz: <div className="rv-dots">{elBaq.slice().sort((x, y) => Object.keys(ETY).indexOf(x.tipo) - Object.keys(ETY).indexOf(y.tipo)).map(e => <i key={e.id} style={{ background: (ETY[e.tipo] || {}).color }}></i>)}</div> }),
     atlas: () => ({ href: "atlas.html", st: "on", t: T("Atlas georreferenciado", "Georeferenced atlas", "Georeferenzierter Atlas"),
       cap: T(CD.length + " carnavales · " + nReg + " regiones", CD.length + " carnivals · " + nReg + " regions", CD.length + " Karnevale · " + nReg + " Regionen"),
       viz: <svg className="rv-map" viewBox="0 25 300 100" aria-hidden="true">{[60, 120, 180, 240].map(x => <line key={"v" + x} x1={x} y1="25" x2={x} y2="125" />)}{[50, 75, 100].map(y => <line key={"h" + y} x1="0" y1={y} x2="300" y2={y} />)}{CD.filter(c => WORLD_XY[c.slug]).map(c => { const p = proj(WORLD_XY[c.slug]); return <circle key={c.slug} cx={p[0].toFixed(1)} cy={p[1].toFixed(1)} r="2.6" style={{ fill: c.color }} />; })}</svg> }),
@@ -797,7 +792,7 @@ function Research() {
             <span>{T("Laboratorio", "Lab", "Labor")}</span>
           </div>
           {LINES.map((L, li) => {
-            const figs = L.figs.map(k => ({ k, ...FIG[k](), n: figNum[k] || (figNum[k] = ++figN) }));
+            const figs = L.figs.map(k => ({ k, ...FIG[k]() }));
             const isOpen = !!openL[L.key];
             return (
               <div className={"rv-line" + (isOpen ? " open" : " closed")} key={L.key}>
@@ -826,7 +821,7 @@ function Research() {
                 <div className="rv-line-fig">
                   {figs.map(fg => (
                     <a className="rv-fig" key={fg.k} href={fg.href}>
-                      <div className="rv-fig-hd"><span className="k">{T("Proyecto ", "Project ", "Projekt ")}{String(fg.n).padStart(2, "0")}</span><b>{fg.t}</b></div>
+                      <div className="rv-fig-hd"><b>{fg.t}</b></div>
                       <div className="rv-fig-viz">{fg.viz}</div>
                       <div className="rv-fig-cap">{fg.cap}</div>
                       <div className={"rv-fig-st " + fg.st}><i></i>{ST[fg.st]}<span className="go">→</span></div>
