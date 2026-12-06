@@ -159,12 +159,12 @@ function HeroHighlights() {
     const fb = setTimeout(() => setOpen(true), 9000);
     return () => { window.removeEventListener("cv:logo-start", st); window.removeEventListener("cv:logo-done", on); clearTimeout(fb); mq.removeEventListener ? mq.removeEventListener("change", onMq) : mq.removeListener(onMq); };
   }, [open]);
-  const n = NEWS[0];
+  const nEl = (window.ELEMENTOS || []).length;
   const items = [
+    { ac: "var(--teal)", pos: "50% 45%", href: "graph.html", img: "images/thumbs/graph.webp", k: T("Laboratorio", "Lab", "Labor"), t: T("Grafo de elementos", "Element graph", "Elementgraph"), d: T(nEl + " danzas, ritmos, personajes y objetos del carnaval, y cómo se conectan.", nEl + " carnival dances, rhythms, characters and objects, and how they connect.", nEl + " Tänze, Rhythmen, Figuren und Objekte des Karnevals und ihre Verbindungen.") },
     { ac: "var(--amber)", pos: "64% 30%", href: FEATURES.samba.href, img: FEATURES.samba.img, k: T("Dataset", "Dataset", "Datensatz"), t: FEATURES.samba.title, d: T("Letras del Carnaval de Río con metadatos abiertos.", "Rio Carnival lyrics with open metadata.", "Liedtexte des Karnevals von Rio mit offenen Metadaten.") },
     { ac: "var(--pink)", pos: "24% 45%", href: FEATURES.calypso.href, img: FEATURES.calypso.img, k: T("Especial", "Special", "Spezial"), t: T("La ruta del calipso", "The Calypso Route", "Die Calypso-Route"), d: T("Ocho capítulos con música, mapas y archivo.", "Eight chapters with music, maps and archive.", "Acht Kapitel mit Musik, Karten und Archiv.") },
-    n && { ac: "var(--teal)", href: n.href, ext: true, date: n, logo: n.logo, k: n.tag, t: n.title, d: n.place },
-  ].filter(Boolean);
+  ];
   return (
     <aside ref={hhRef} style={{ ...(hh ? { "--hh-h": hh + "px" } : {}), ...(dur ? { "--hh-in": dur + "s" } : {}) }} className={"hh" + (open ? " open" : "") + (wide ? " wide" : "")} aria-label="Destacados / Highlights" onMouseEnter={() => canHov() && setW(true)} onMouseLeave={() => canHov() && setW(false)}>
       <div className="hh-win">
