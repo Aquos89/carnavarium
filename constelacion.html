@@ -59,7 +59,9 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-svg .nd.ty text{font-size:11.5px;font-weight:600}
 .gr-svg .lk.mem{stroke-dasharray:2 4;stroke:rgba(241,233,214,.12)}
 .gr-svg .nd .sh{stroke:var(--ink);stroke-width:1.5;cursor:pointer;transition:opacity .2s}
-.gr-svg .nd.cv .sh,.gr-svg .nd.ty .sh{stroke:var(--canvas);stroke-width:2}
+.gr-svg .nd.ty .sh{stroke-width:3.5}
+.gr-svg .nd.ty .in{pointer-events:none}
+.gr-svg .nd.cv .sh{stroke:var(--canvas);stroke-width:2}
 .gr-svg .nd text{font-family:var(--serif);font-size:11px;fill:var(--canvas);pointer-events:none;paint-order:stroke;stroke:var(--ink);stroke-width:4px;stroke-linejoin:round;opacity:0;transition:opacity .2s}
 .gr-svg .nd.lbl text,.gr-svg .nd.cv text,.gr-svg .nd.ty text,.gr-svg .nd.hi text,.gr-svg .nd.sel text{opacity:1}
 .gr-svg .nd.cv text,.gr-svg .nd.ty text{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
@@ -92,8 +94,8 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-legend{display:flex;flex-direction:column;gap:7px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(241,233,214,.14);font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(241,233,214,.7)}
 .gr-legend>span{display:flex;align-items:center;gap:8px}
 .gr-legend i{width:10px;height:10px;border-radius:50%;flex:none}
-.gr-legend .dia{border-radius:0;transform:rotate(45deg) scale(.85);background:var(--canvas)}
-.gr-legend .dia.sm{transform:rotate(45deg) scale(.62)}
+.gr-legend .dia{border-radius:0;transform:rotate(45deg) scale(.9);background:var(--canvas);border:2px solid var(--canvas);box-shadow:inset 0 0 0 2px #1c1a16}
+.gr-legend .dia.sm{transform:rotate(45deg) scale(.62);border:0;box-shadow:none}
 .gr-legend .dot{background:var(--canvas)}
 .gr-legend .ring{background:none;border:2px solid var(--canvas)}
 .gr-legend .dash{width:18px;height:0;border-radius:0;border-top:1px dashed rgba(241,233,214,.6)}
@@ -214,7 +216,7 @@ var LBL={el:{es:"elementos",en:"elements",de:"Elemente"},rel:{es:"relaciones",en
  all:{es:"Todos",en:"All",de:"Alle"},carn:{es:"Carnaval",en:"Carnival",de:"Karneval"},types:{es:"Tipos",en:"Types",de:"Typen"},
  open:{es:"Abrir ficha →",en:"Open record →",de:"Steckbrief öffnen →"},opencv:{es:"Ver el carnaval →",en:"View the carnival →",de:"Zum Karneval →"},
  emptyH:{es:"Cómo leer la constelación",en:"How to read the constellation",de:"So liest man die Konstellation"},
- empty:{es:"Cada punto es un elemento; su color indica el tipo y su tamaño, cuántas relaciones tiene. Los anillos blancos son los carnavales. Los rombos grandes son las clases (Disfraz, Danza, Ritmo…) y los pequeños, las subclases, como Escola de samba o Krewe; los círculos son instancias concretas. Pase el cursor sobre un punto para ver sus vecinos o haga clic para abrir su resumen.",en:"Each dot is an element; its colour shows the type and its size how many links it has. The white rings are the carnivals. The large diamonds are the classes (Costume, Dance, Rhythm…) and the small ones the subclasses, such as Escola de samba or Krewe; circles are concrete instances. Hover over a dot to see its neighbours, or click to open its summary.",de:"Jeder Punkt ist ein Element; die Farbe zeigt den Typ, die Größe die Zahl der Verbindungen. Die weißen Ringe sind die Karnevale. Die großen Rauten sind die Klassen (Kostüm, Tanz, Rhythmus…), die kleinen die Unterklassen wie Escola de samba oder Krewe; Kreise sind konkrete Instanzen. Fahren Sie über einen Punkt, um seine Nachbarn zu sehen, oder klicken Sie für die Zusammenfassung."},
+ empty:{es:"Cada punto es un elemento; su color indica el tipo y su tamaño, cuántas relaciones tiene. Los anillos blancos son los carnavales. Los rombos huecos son las clases (Disfraz, Danza, Ritmo…) y los rombos llenos, las subclases, como Escola de samba o Krewe; los círculos son instancias concretas. Pase el cursor sobre un punto para ver sus vecinos o haga clic para abrir su resumen.",en:"Each dot is an element; its colour shows the type and its size how many links it has. The white rings are the carnivals. The hollow diamonds are the classes (Costume, Dance, Rhythm…) and the solid ones the subclasses, such as Escola de samba or Krewe; circles are concrete instances. Hover over a dot to see its neighbours, or click to open its summary.",de:"Jeder Punkt ist ein Element; die Farbe zeigt den Typ, die Größe die Zahl der Verbindungen. Die weißen Ringe sind die Karnevale. Die hohlen Rauten sind die Klassen (Kostüm, Tanz, Rhythmus…), die gefüllten die Unterklassen wie Escola de samba oder Krewe; Kreise sind konkrete Instanzen. Fahren Sie über einen Punkt, um seine Nachbarn zu sehen, oder klicken Sie für die Zusammenfassung."},
  lgCv:{es:"Carnaval",en:"Carnival",de:"Karneval"},lgCls:{es:"Clase",en:"Class",de:"Klasse"},lgSub:{es:"Subclase",en:"Subclass",de:"Unterklasse"},lgIns:{es:"Instancia",en:"Instance",de:"Instanz"},inCls:{es:"elementos de esta clase",en:"elements in this class",de:"Elemente dieser Klasse"},lgRel:{es:"Relación",en:"Link",de:"Relation"},lgMem:{es:"Pertenece a",en:"Belongs to",de:"Gehört zu"},
  elIn:{es:"elementos en este carnaval",en:"elements in this carnival",de:"Elemente in diesem Karneval"},q:{es:"Danza, ritmo, escola…",en:"Dance, rhythm, school…",de:"Tanz, Rhythmus, Schule…"}};
 document.getElementById("gr-nums").innerHTML=[[E.length,LBL.el],[nRel,LBL.rel],[carnsUsed.length,LBL.cv],[Object.keys(ET).filter(function(k){return E.some(function(e){return e.tipo===k})}).length,LBL.ty]].map(function(x){return '<span><b>'+x[0]+'</b>'+t(x[1])+'</span>'}).join("");
@@ -235,7 +237,9 @@ var svg=d3.select("#gr-svg"),root=svg.append("g"),gL=root.append("g"),gN=root.ap
 var zoom=d3.zoom().scaleExtent([.3,5]).on("zoom",function(ev){zt=ev.transform;root.attr("transform",zt);nsel&&nsel.classed("lbl",function(d){return showLbl(d)})});
 svg.call(zoom).on("dblclick.zoom",null);
 function R(d){return d.kind==="cv"?13:d.kind==="ty"?17:4.5+Math.sqrt(d.deg)*2.6}
-function shape(d){var r=R(d);if(d.kind==="ty"||d.sub){r=r*1.3+(d.sub?1.5:0);return "M0,"+(-r)+"L"+r+",0L0,"+r+"L"+(-r)+",0Z"}return "M"+r+",0A"+r+","+r+" 0 1,1 "+(-r)+",0A"+r+","+r+" 0 1,1 "+r+",0Z"}
+/* tamaño visible: las subclases tienen un tope para no confundirse con las clases */
+function SZ(d){return d.kind==="ty"?R(d)*1.3:d.sub?Math.min(R(d),8.5)*1.3+1.5:R(d)}
+function shape(d){var r=SZ(d);if(d.kind==="ty"||d.sub){return "M0,"+(-r)+"L"+r+",0L0,"+r+"L"+(-r)+",0Z"}return "M"+r+",0A"+r+","+r+" 0 1,1 "+(-r)+",0A"+r+","+r+" 0 1,1 "+r+",0Z"}
 function color(d){return d.kind==="cv"?col(d.c.color):d.kind==="ty"?ET[d.tk].color:((ET[d.e.tipo]||{}).color||"#999")}
 function name(d){var l=L();return d.kind==="cv"?d.c.place[l]:d.kind==="ty"?ET[d.tk][l]:d.e.nombre[l]}
 function showLbl(d){return d.kind==="cv"||d.kind==="ty"||d.sub&&zt.k>=1.1||d.deg>=6||(zt.k>=1.6&&d.deg>=2)||zt.k>=2.4}
@@ -248,9 +252,10 @@ function build(){
  nbr={};Lk.forEach(function(l){var s=l.source.id||l.source,t2=l.target.id||l.target;(nbr[s]=nbr[s]||{})[t2]=1;(nbr[t2]=nbr[t2]||{})[s]=1});
  N.forEach(function(n){if(n.x==null){n.x=W/2+(Math.random()-.5)*W*.5;n.y=H/2+(Math.random()-.5)*H*.5}});
  lsel=gL.selectAll("line").data(Lk,function(l){return (l.source.id||l.source)+"|"+(l.target.id||l.target)+"|"+l.kind}).join("line").attr("class",function(l){return "lk"+(l.kind==="mem"?" mem":l.kind==="cls"?" cls":"")});
- nsel=gN.selectAll("g.nd").data(N,function(d){return d.id}).join(function(en){var g=en.append("g").attr("class",function(d){return "nd"+(d.kind==="cv"?" cv":d.kind==="ty"?" ty":d.sub?" sub":"")});g.append("path").attr("class","sh");g.append("text").attr("text-anchor","middle");return g});
- nsel.select(".sh").attr("d",shape).style("fill",function(d){return d.kind==="cv"?col("var(--ink)"):color(d)}).style("stroke",function(d){return d.kind==="cv"?color(d):null});
- nsel.select("text").attr("dy",function(d){return -(R(d)*(d.kind==="ty"||d.sub?1.3:1)+5)}).text(name);
+ nsel=gN.selectAll("g.nd").data(N,function(d){return d.id}).join(function(en){var g=en.append("g").attr("class",function(d){return "nd"+(d.kind==="cv"?" cv":d.kind==="ty"?" ty":d.sub?" sub":"")});g.append("path").attr("class","sh");g.filter(function(d){return d.kind==="ty"}).append("path").attr("class","in");g.append("text").attr("text-anchor","middle");return g});
+ nsel.select(".sh").attr("d",shape).style("fill",function(d){return d.kind==="cv"||d.kind==="ty"?col("var(--ink)"):color(d)}).style("stroke",function(d){return d.kind==="cv"||d.kind==="ty"?color(d):null});
+ nsel.select(".in").attr("d",function(d){var r=R(d)*1.3*.42;return "M0,"+(-r)+"L"+r+",0L0,"+r+"L"+(-r)+",0Z"}).style("fill",color);
+ nsel.select("text").attr("dy",function(d){return -(SZ(d)+5)}).text(name);
  nsel.classed("lbl",showLbl).classed("sel",function(d){return d.id===selId});
  nsel.on("mouseenter",function(ev,d){hovId=d.id;focus()}).on("mouseleave",function(){hovId=null;focus()}).on("click",function(ev,d){ev.stopPropagation();selId=d.id;focus();panel()});
  nsel.call(d3.drag().on("start",function(ev,d){if(!ev.active)sim.alphaTarget(.25).restart();d.fx=d.x;d.fy=d.y}).on("drag",function(ev,d){d.fx=ev.x;d.fy=ev.y}).on("end",function(ev,d){if(!ev.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
@@ -258,7 +263,7 @@ function build(){
  sim=d3.forceSimulation(N)
   .force("link",d3.forceLink(Lk).id(function(d){return d.id}).distance(function(l){return l.kind==="mem"?110:l.kind==="cls"?150:46}).strength(function(l){return l.kind==="mem"?.06:l.kind==="cls"?.015:.5}))
   .force("charge",d3.forceManyBody().strength(function(d){return d.kind==="cv"?-420:d.kind==="ty"?-300:-70}))
-  .force("collide",d3.forceCollide().radius(function(d){return R(d)*(d.kind==="ty"||d.sub?1.3:1)+3}))
+  .force("collide",d3.forceCollide().radius(function(d){return SZ(d)+3}))
   .force("x",d3.forceX(W/2).strength(.045)).force("y",d3.forceY(H/2).strength(.06))
   .on("tick",function(){lsel.attr("x1",function(l){return l.source.x}).attr("y1",function(l){return l.source.y}).attr("x2",function(l){return l.target.x}).attr("y2",function(l){return l.target.y});nsel.attr("transform",function(d){return "translate("+d.x+","+d.y+")"})});
  focus();
@@ -288,7 +293,7 @@ function panel(){
  var legend='<div class="gr-legend">'+typeKeys.map(function(k){return '<span><i style="background:'+ET[k].color+'"></i>'+t(ET[k])+'</span>'}).join("")+'<span><i class="dia"></i>'+t(LBL.lgCls)+'</span><span><i class="dia sm"></i>'+t(LBL.lgSub)+'</span><span><i class="dot"></i>'+t(LBL.lgIns)+'</span><span><i class="ring"></i>'+t(LBL.lgCv)+'</span><span><i class="dash"></i>'+t(LBL.lgMem)+'</span></div>';
  if(!d){p.innerHTML='<div class="empty"><b>'+t(LBL.emptyH)+'</b>'+t(LBL.empty)+'</div>'+legend;return}
  if(d.kind==="ty"){var mem=E.filter(function(e){return clsOf(e)===d.tk&&vis[e.id]}).sort(function(a,b){return (subcls[b.id]?1:0)-(subcls[a.id]?1:0)||a.nombre[L()].localeCompare(b.nombre[L()])});
-  p.innerHTML='<div class="ty"><i style="background:'+color(d)+';border-radius:0;transform:rotate(45deg) scale(.8)"></i>'+t(LBL.lgCls)+'</div><h2>'+t(ET[d.tk])+'</h2><div class="cv">'+mem.length+' '+t(LBL.inCls)+'</div><div class="rl">'+mem.map(function(o){return '<button type="button" data-go="'+o.id+'"><i style="background:'+ET[o.tipo].color+(subcls[o.id]?';border-radius:0;transform:rotate(45deg) scale(.8)':'')+'"></i>'+t(o.nombre)+'</button>'}).join("")+'</div>'+legend;
+  p.innerHTML='<div class="ty"><i style="background:'+color(d)+';border:2px solid '+color(d)+';box-shadow:inset 0 0 0 2px #1c1a16;border-radius:0;transform:rotate(45deg) scale(.85)"></i>'+t(LBL.lgCls)+'</div><h2>'+t(ET[d.tk])+'</h2><div class="cv">'+mem.length+' '+t(LBL.inCls)+'</div><div class="rl">'+mem.map(function(o){return '<button type="button" data-go="'+o.id+'"><i style="background:'+ET[o.tipo].color+(subcls[o.id]?';border-radius:0;transform:rotate(45deg) scale(.8)':'')+'"></i>'+t(o.nombre)+'</button>'}).join("")+'</div>'+legend;
   [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});return}
  if(d.kind==="cv"){var els=E.filter(function(e){return e.carnavales.indexOf(d.c.slug)>-1});
   p.innerHTML='<div class="ty"><i style="background:'+color(d)+'"></i>'+t(LBL.lgCv)+'</div><h2>'+t(d.c.place)+'</h2><div class="cv">'+els.length+' '+t(LBL.elIn)+'</div><a class="go" href="carnival.html?c='+d.c.slug+'#elementos">'+t(LBL.opencv)+'</a>'+legend;return}
