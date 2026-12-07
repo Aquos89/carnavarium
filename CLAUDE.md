@@ -1,2 +1,3 @@
 - Para vincular/enlazar el especial «La ruta del calipso» (tarjetas, destacados, listados, relacionados) usar siempre images/calypso-card.png, no calypso-hero.png (que es solo la portada del propio especial).
 - Para vincular el especial «Ruta de la cumbia» (tarjetas, destacados, listados, relacionados) usar siempre images/cumbia-card.png; banner-cumbia.png es solo la portada del propio especial.
+- La portada (index.html) no compila JSX en el navegador: carga js/home.js, generado desde jsx/tweaks-panel.jsx, jsx/coyongos.jsx, jsx/sections.jsx, jsx/carnival-section.jsx y jsx/app.jsx. Tras editar cualquiera de esos .jsx, ejecutar `node tools/build-jsx.mjs`, subir el `?v=` de js/home.js en index.html y subir también js/home.js. No editar js/home.js a mano.
