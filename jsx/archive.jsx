@@ -195,8 +195,10 @@ function ArchivePage() {
               ? <a key={id} href="archive.html" className="is-current" aria-current="page">{t(l)}</a>
               : <a key={id} href={id === "research" ? "workshop.html" : id === "world" ? "atlas.html" : "index.html#" + id}>{t(l)}</a>)}
           </div>
-          <div className="lang-sw" role="group" aria-label="Idioma / Language / Sprache">
-            {LANGS.map(l => <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)}>{l.toUpperCase()}</button>)}
+          <div className="nav-right">
+            <div className="lang-sw" role="group" aria-label="Idioma / Language / Sprache">
+              {LANGS.map(l => <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)}>{l.toUpperCase()}</button>)}
+            </div>
           </div>
         </div>
       </nav>
