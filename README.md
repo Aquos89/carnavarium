@@ -13,8 +13,8 @@ Oscar Aquite Peña
 - `jsx/sections.jsx` — secciones de la página
 - `jsx/app.jsx` — montaje y panel de ajustes
 - `jsx/tweaks-panel.jsx` — controles de ajuste
-- `js/home.js` — portada compilada desde `jsx/` (generado: `node tools/build-jsx.mjs`; no editar a mano)
-- `tools/build-jsx.mjs` — compila los `.jsx` de la portada
+- `js/home.js`, `js/archive.js`, `js/the-carnival.js` — JSX compilado para la portada, el Archivo y El Carnaval (generados con `node tools/build-jsx.mjs`; no editar a mano)
+- `tools/build-jsx.mjs` — compila los `.jsx`
 - `CNAME` — dominio personalizado para GitHub Pages
 
 ## Publicación

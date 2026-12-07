@@ -22,6 +22,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 /* Archivo generado → archivos .jsx que contiene, en el orden en que se cargaban. */
 const BUNDLES = {
   "js/home.js": ["jsx/tweaks-panel.jsx", "jsx/coyongos.jsx", "jsx/sections.jsx", "jsx/carnival-section.jsx", "jsx/app.jsx"],
+  "js/archive.js": ["jsx/archive.jsx"],
+  "js/the-carnival.js": ["jsx/the-carnival-setup.jsx", "jsx/carnival-section.jsx", "jsx/tweaks-panel.jsx", "jsx/the-carnival-page.jsx"],
 };
 
 const BABEL_URL = "https://unpkg.com/@babel/standalone@7.29.0/babel.min.js";

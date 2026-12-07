@@ -472,18 +472,8 @@ html[data-tw-medal="marca"] #reconocimientos{--gold:var(--amber);--silver:var(--
 </div>
 </footer>
 <script>(function(){var T={es:"El Carnaval — Carnavarium",en:"The Carnival — Carnavarium",de:"Der Karneval — Carnavarium"};function set(l,save){document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l;document.title=T[l];[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.setAttribute("aria-pressed",b.dataset.set===l?"true":"false")});if(save){try{localStorage.setItem("carnavarium-lang",l)}catch(e){}var u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u)}}[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});set(document.documentElement.getAttribute("data-lang")||"en",false)})()</script>
-<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-<script type="text/babel">
-const { useState } = React;
-const T = (es, en, de) => (<><span data-l="es">{es}</span><span data-l="en">{en}</span><span data-l="de">{de}</span></>);
-</script>
-<script type="text/babel" src="jsx/carnival-section.jsx?v=3"></script>
-<script type="text/babel">
-ReactDOM.createRoot(document.getElementById("ecCal")).render(<window.CarnivalCalendar />);
-ReactDOM.createRoot(document.getElementById("ecCon")).render(<window.CarnivalConcepts />);
-</script>
+<script src="vendor/react.production.min.js" defer></script>
+<script src="vendor/react-dom.production.min.js" defer></script>
 <script src="js/carnavales.js?v=78"></script>
 <script src="js/chronology.js?v=6"></script>
 <script>(function(){
@@ -554,41 +544,14 @@ function upd(){var y=innerHeight*.35,rb=r.getBoundingClientRect(),hd=document.qu
 var it;function wake(){r.classList.remove("idle");clearTimeout(it);var dl=window.__ecRailDelay;if(dl===0)return;it=setTimeout(function(){r.classList.add("idle")},(dl||2.5)*1000)}addEventListener("scroll",function(){upd();wake()},{passive:true});r.addEventListener("mouseenter",function(){clearTimeout(it);r.classList.remove("idle")});r.addEventListener("mouseleave",wake);wake();addEventListener("resize",upd);upd()})()</script>
 <script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="js/recognition.js?v=17"></script><script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=1" defer></script>
 <div id="ecTweaks"></div>
-<script type="text/babel" src="jsx/tweaks-panel.jsx"></script>
-<script type="text/babel">
-const EC_TWEAKS = /*EDITMODE-BEGIN*/{
+<script>window.EC_TWEAKS = /*EDITMODE-BEGIN*/{
   "fondos": "color",
   "indice": "auto",
   "retraso": 2.5,
   "medallas": "medallas",
   "velocidad": 420
-}/*EDITMODE-END*/;
-function EcTweaks(){
-  const [t, setTweak] = useTweaks(EC_TWEAKS);
-  React.useEffect(() => {
-    const d = document.documentElement;
-    d.setAttribute("data-tw-bg", t.fondos);
-    d.setAttribute("data-tw-rail", t.indice === "oculto" ? "off" : "on");
-    d.setAttribute("data-tw-medal", t.medallas);
-    window.__ecRailDelay = t.indice === "fijo" ? 0 : t.retraso;
-    window.__rcSpeed = t.velocidad;
-    const r = document.querySelector(".ec-rail"); if (r && t.indice === "fijo") r.classList.remove("idle");
-    window.dispatchEvent(new Event("scroll"));
-  }, [t]);
-  return (
-    <TweaksPanel>
-      <TweakSection label="Secciones" />
-      <TweakRadio label="Fondos" value={t.fondos} options={["color", "neutro"]} onChange={v => setTweak("fondos", v)} />
-      <TweakSection label="Índice lateral" />
-      <TweakRadio label="Modo" value={t.indice} options={["auto", "fijo", "oculto"]} onChange={v => setTweak("indice", v)} />
-      {t.indice === "auto" && <TweakSlider label="Se oculta tras" value={t.retraso} min={1} max={8} step={0.5} unit="s" onChange={v => setTweak("retraso", v)} />}
-      <TweakSection label="Mapa del reconocimiento" />
-      <TweakRadio label="Colores" value={t.medallas} options={["medallas", "marca"]} onChange={v => setTweak("medallas", v)} />
-      <TweakSlider label="Velocidad (ms/año)" value={t.velocidad} min={150} max={1200} step={50} onChange={v => setTweak("velocidad", v)} />
-    </TweaksPanel>
-  );
-}
-ReactDOM.createRoot(document.getElementById("ecTweaks")).render(<EcTweaks />);
-</script>
+}/*EDITMODE-END*/;</script>
+<!-- js/the-carnival.js se genera desde jsx/ con: node tools/build-jsx.mjs -->
+<script src="js/the-carnival.js?v=1" defer></script>
 </body>
 </html>
