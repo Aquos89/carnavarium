@@ -180,7 +180,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </footer>
 
 <script src="js/carnavales.js?v=80"></script>
-<script src="js/elementos.js?v=10"></script>
+<script src="js/elementos.js?v=11"></script>
 <script src="vendor/d3.min.js"></script>
 <script>(function(){
 var LS=["es","en","de"],C=window.CARNAVALES||[],E=window.ELEMENTOS||[],ET=window.ELEMENTO_TIPOS||{},ER=window.ELEMENTO_RELACIONES||{};
@@ -199,12 +199,14 @@ var nodes=E.map(function(e){return {id:e.id,e:e,kind:"el",deg:0}}).concat(carnsU
 /* clases: un nodo por tipo (◆) y, como subclases (◆ pequeño), los elementos que son categorías: los «Tipo de agrupación» y los que tienen ejemplos con es-un */
 var subcls={};E.forEach(function(e){if(e.tipo==="tipo-agrupacion")subcls[e.id]=1;(e.rel||[]).forEach(function(r){if(r.tipo==="es-un"&&byId[r.a])subcls[r.a]=1})});
 nodes.forEach(function(n){if(n.kind==="el"&&subcls[n.id])n.sub=true});
-Object.keys(ET).forEach(function(k){if(E.some(function(e){return e.tipo===k}))nodes.push({id:"t:"+k,tk:k,kind:"ty",deg:0})});
+/* «Tipo de agrupación» no es una clase aparte: sus elementos son subclases de Agrupación */
+function clsOf(e){return e.tipo==="tipo-agrupacion"?"agrupacion":e.tipo}
+Object.keys(ET).forEach(function(k){if(E.some(function(e){return clsOf(e)===k}))nodes.push({id:"t:"+k,tk:k,kind:"ty",deg:0})});
 var nById={};nodes.forEach(function(n){nById[n.id]=n});
 var links=[];
 E.forEach(function(e){(e.rel||[]).forEach(function(r){if(byId[r.a]){links.push({source:e.id,target:r.a,rel:r.tipo,kind:"rel"});nById[e.id].deg++;nById[r.a].deg++}})});
 E.forEach(function(e){(e.carnavales||[]).forEach(function(s){if(nById["c:"+s])links.push({source:e.id,target:"c:"+s,kind:"mem"})})});
-E.forEach(function(e){if(nById["t:"+e.tipo])links.push({source:e.id,target:"t:"+e.tipo,kind:"cls"})});
+E.forEach(function(e){if(nById["t:"+clsOf(e)])links.push({source:e.id,target:"t:"+clsOf(e),kind:"cls"})});
 var nRel=links.filter(function(l){return l.kind==="rel"}).length;
 
 /* ---- cifras ---- */
@@ -241,7 +243,7 @@ function build(){
  var W=document.getElementById("gr-svg").clientWidth,H=document.getElementById("gr-svg").clientHeight;
  svg.attr("viewBox","0 0 "+W+" "+H);
  vis={};nodes.forEach(function(n){if(n.kind==="cv")vis[n.id]=!fCarn||n.c.slug===fCarn;else if(n.kind==="el")vis[n.id]=!offTypes[n.e.tipo]&&(!fCarn||n.e.carnavales.indexOf(fCarn)>-1)});
- nodes.forEach(function(n){if(n.kind==="ty")vis[n.id]=E.some(function(e){return e.tipo===n.tk&&vis[e.id]})});
+ nodes.forEach(function(n){if(n.kind==="ty")vis[n.id]=E.some(function(e){return clsOf(e)===n.tk&&vis[e.id]})});
  var N=nodes.filter(function(n){return vis[n.id]}),Lk=links.filter(function(l){var s=l.source.id||l.source,t2=l.target.id||l.target;return vis[s]&&vis[t2]});
  nbr={};Lk.forEach(function(l){var s=l.source.id||l.source,t2=l.target.id||l.target;(nbr[s]=nbr[s]||{})[t2]=1;(nbr[t2]=nbr[t2]||{})[s]=1});
  N.forEach(function(n){if(n.x==null){n.x=W/2+(Math.random()-.5)*W*.5;n.y=H/2+(Math.random()-.5)*H*.5}});
@@ -285,7 +287,7 @@ function panel(){
  var p=document.getElementById("gr-panel"),d=selId&&nById[selId];
  var legend='<div class="gr-legend">'+typeKeys.map(function(k){return '<span><i style="background:'+ET[k].color+'"></i>'+t(ET[k])+'</span>'}).join("")+'<span><i class="dia"></i>'+t(LBL.lgCls)+'</span><span><i class="dia sm"></i>'+t(LBL.lgSub)+'</span><span><i class="dot"></i>'+t(LBL.lgIns)+'</span><span><i class="ring"></i>'+t(LBL.lgCv)+'</span><span><i class="dash"></i>'+t(LBL.lgMem)+'</span></div>';
  if(!d){p.innerHTML='<div class="empty"><b>'+t(LBL.emptyH)+'</b>'+t(LBL.empty)+'</div>'+legend;return}
- if(d.kind==="ty"){var mem=E.filter(function(e){return e.tipo===d.tk&&vis[e.id]}).sort(function(a,b){return (subcls[b.id]?1:0)-(subcls[a.id]?1:0)||a.nombre[L()].localeCompare(b.nombre[L()])});
+ if(d.kind==="ty"){var mem=E.filter(function(e){return clsOf(e)===d.tk&&vis[e.id]}).sort(function(a,b){return (subcls[b.id]?1:0)-(subcls[a.id]?1:0)||a.nombre[L()].localeCompare(b.nombre[L()])});
   p.innerHTML='<div class="ty"><i style="background:'+color(d)+';border-radius:0;transform:rotate(45deg) scale(.8)"></i>'+t(LBL.lgCls)+'</div><h2>'+t(ET[d.tk])+'</h2><div class="cv">'+mem.length+' '+t(LBL.inCls)+'</div><div class="rl">'+mem.map(function(o){return '<button type="button" data-go="'+o.id+'"><i style="background:'+ET[o.tipo].color+(subcls[o.id]?';border-radius:0;transform:rotate(45deg) scale(.8)':'')+'"></i>'+t(o.nombre)+'</button>'}).join("")+'</div>'+legend;
   [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});return}
  if(d.kind==="cv"){var els=E.filter(function(e){return e.carnavales.indexOf(d.c.slug)>-1});
