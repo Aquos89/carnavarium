@@ -1,5 +1,7 @@
 /* Carnavarium — fichas de carnavales. Cada texto va en {es, en, de}.
-   Para enlazar un artículo o especial nuevo, añádalo a "related" del carnaval.
+   Para enlazar un artículo o especial nuevo, añádalo a "related" del carnaval: así aparece en la ficha
+   y en el filtro «Carnaval» del Taller (workshop.html), que se genera desde aquí. "short" (opcional) es el
+   nombre corto para ese filtro.
    Banner: imagen en images/banners/, con el lado izquierdo oscuro para el texto (banner: "images/banners/slug.png"). */
 window.CARNAVAL_REGIONES = [{"color":"var(--blue)","es":"Río de la Plata","en":"Río de la Plata","de":"Río de la Plata"},{"color":"var(--coral)","es":"Gran Caribe","en":"Greater Caribbean","de":"Großkaribik"},{"color":"var(--amber)","es":"Brasil","en":"Brazil","de":"Brasilien"},{"color":"var(--purple)","es":"Andes","en":"Andes","de":"Anden"},{"color":"var(--teal)","es":"Europa mediterránea","en":"Mediterranean Europe","de":"Mittelmeer-Europa"},{"color":"var(--green)","es":"Europa central","en":"Central Europe","de":"Mitteleuropa"},{"color":"oklch(0.64 0.15 60)","es":"África","en":"Africa","de":"Afrika"},{"color":"oklch(0.55 0.17 20)","es":"Asia","en":"Asia","de":"Asien"},{"color":"oklch(0.58 0.1 95)","es":"Centroamérica","en":"Central America","de":"Mittelamerika"},{"color":"oklch(0.5 0.1 215)","es":"Oceanía","en":"Oceania","de":"Ozeanien"}];
 window.CARNAVALES = [
@@ -214,7 +216,7 @@ window.CARNAVALES = [
     related: []
   },
   {
-    slug: "rio", color: "var(--amber)", banner: "images/banners/rio.png", region: {"es":"Brasil","en":"Brazil","de":"Brasilien"},
+    slug: "rio", short: { es: "Río", en: "Rio", de: "Rio" }, color: "var(--amber)", banner: "images/banners/rio.png", region: {"es":"Brasil","en":"Brazil","de":"Brasilien"},
     place: {"es":"Río de Janeiro","en":"Rio de Janeiro","de":"Rio de Janeiro"},
     country: {"es":"Brasil","en":"Brazil","de":"Brasilien"},
     dates: {"es":"5 — 10 feb 2027","en":"Feb 5 — 10, 2027","de":"5.–10. Feb. 2027"},
