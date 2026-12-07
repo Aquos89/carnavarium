@@ -67,6 +67,8 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-svg .nd.cv text,.gr-svg .nd.ty text{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
 .gr-svg.focus .nd:not(.hi):not(.sel){opacity:.14}
 .gr-svg.focus .lk:not(.hi){opacity:.06}
+.gr-svg.focus .nd.half:not(.hi){opacity:.42}
+.gr-svg.focus .lk.half:not(.hi){opacity:.3}
 .gr-svg .lk.hi{stroke:var(--pink);stroke-width:1.6;opacity:1}
 .gr-svg .nd.sel .sh{stroke:var(--pink);stroke-width:3}
 .gr-svg .nd.match .sh{stroke:var(--pink);stroke-width:3}
@@ -86,6 +88,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-panel .rl{display:flex;flex-wrap:wrap;gap:6px}
 .gr-panel .rl button{display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-size:.9rem;color:var(--canvas);background:rgba(241,233,214,.06);border:1px solid rgba(241,233,214,.18);border-radius:999px;padding:4px 11px 4px 8px;cursor:pointer}
 .gr-panel .rl button:hover{border-color:var(--pink)}
+.gr-panel .rl button .n{font-family:var(--mono);font-size:.62rem;opacity:.6}
 .gr-panel .rl i{width:8px;height:8px;border-radius:50%}
 .gr-panel .go{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;background:var(--pink);color:var(--ink);border-radius:999px;padding:9px 16px}
 .gr-panel .go:hover{background:var(--canvas);color:var(--ink)}
@@ -208,7 +211,10 @@ var nById={};nodes.forEach(function(n){nById[n.id]=n});
 var links=[];
 E.forEach(function(e){(e.rel||[]).forEach(function(r){if(byId[r.a]){links.push({source:e.id,target:r.a,rel:r.tipo,kind:"rel"});nById[e.id].deg++;nById[r.a].deg++}})});
 E.forEach(function(e){(e.carnavales||[]).forEach(function(s){if(nById["c:"+s])links.push({source:e.id,target:"c:"+s,kind:"mem"})})});
-E.forEach(function(e){if(nById["t:"+clsOf(e)])links.push({source:e.id,target:"t:"+clsOf(e),kind:"cls"})});
+/* jerarquía: cada elemento con «es-un» cuelga de su subclase; la clase solo se une a sus elementos directos */
+var parentOf={},kids={};E.forEach(function(e){(e.rel||[]).forEach(function(r){if(r.tipo==="es-un"&&byId[r.a]&&!parentOf[e.id]){parentOf[e.id]=r.a;(kids[r.a]=kids[r.a]||[]).push(e.id)}})});
+function descOf(id,acc){acc=acc||{};(kids[id]||[]).forEach(function(k){if(!acc[k]){acc[k]=1;descOf(k,acc)}});return acc}
+E.forEach(function(e){if(!parentOf[e.id]&&nById["t:"+clsOf(e)])links.push({source:e.id,target:"t:"+clsOf(e),kind:"cls"})});
 var nRel=links.filter(function(l){return l.kind==="rel"}).length;
 
 /* ---- cifras ---- */
@@ -217,7 +223,7 @@ var LBL={el:{es:"elementos",en:"elements",de:"Elemente"},rel:{es:"relaciones",en
  open:{es:"Abrir ficha →",en:"Open record →",de:"Steckbrief öffnen →"},opencv:{es:"Ver el carnaval →",en:"View the carnival →",de:"Zum Karneval →"},
  emptyH:{es:"Cómo leer la constelación",en:"How to read the constellation",de:"So liest man die Konstellation"},
  empty:{es:"Cada punto es un elemento; su color indica el tipo y su tamaño, cuántas relaciones tiene. Los anillos blancos son los carnavales. Los rombos huecos son las clases (Disfraz, Danza, Ritmo…) y los rombos llenos, las subclases, como Escola de samba o Krewe; los círculos son instancias concretas. Pase el cursor sobre un punto para ver sus vecinos o haga clic para abrir su resumen.",en:"Each dot is an element; its colour shows the type and its size how many links it has. The white rings are the carnivals. The hollow diamonds are the classes (Costume, Dance, Rhythm…) and the solid ones the subclasses, such as Escola de samba or Krewe; circles are concrete instances. Hover over a dot to see its neighbours, or click to open its summary.",de:"Jeder Punkt ist ein Element; die Farbe zeigt den Typ, die Größe die Zahl der Verbindungen. Die weißen Ringe sind die Karnevale. Die hohlen Rauten sind die Klassen (Kostüm, Tanz, Rhythmus…), die gefüllten die Unterklassen wie Escola de samba oder Krewe; Kreise sind konkrete Instanzen. Fahren Sie über einen Punkt, um seine Nachbarn zu sehen, oder klicken Sie für die Zusammenfassung."},
- lgCv:{es:"Carnaval",en:"Carnival",de:"Karneval"},lgCls:{es:"Clase",en:"Class",de:"Klasse"},lgSub:{es:"Subclase",en:"Subclass",de:"Unterklasse"},lgIns:{es:"Instancia",en:"Instance",de:"Instanz"},inCls:{es:"elementos de esta clase",en:"elements in this class",de:"Elemente dieser Klasse"},lgRel:{es:"Relación",en:"Link",de:"Relation"},lgMem:{es:"Pertenece a",en:"Belongs to",de:"Gehört zu"},
+ lgCv:{es:"Carnaval",en:"Carnival",de:"Karneval"},lgCls:{es:"Clase",en:"Class",de:"Klasse"},lgSub:{es:"Subclase",en:"Subclass",de:"Unterklasse"},lgIns:{es:"Instancia",en:"Instance",de:"Instanz"},inCls:{es:"subclases e instancias directas",en:"direct subclasses and instances",de:"direkte Unterklassen und Instanzen"},lgRel:{es:"Relación",en:"Link",de:"Relation"},lgMem:{es:"Pertenece a",en:"Belongs to",de:"Gehört zu"},
  elIn:{es:"elementos en este carnaval",en:"elements in this carnival",de:"Elemente in diesem Karneval"},q:{es:"Danza, ritmo, escola…",en:"Dance, rhythm, school…",de:"Tanz, Rhythmus, Schule…"}};
 document.getElementById("gr-nums").innerHTML=[[E.length,LBL.el],[nRel,LBL.rel],[carnsUsed.length,LBL.cv],[Object.keys(ET).filter(function(k){return E.some(function(e){return e.tipo===k})}).length,LBL.ty]].map(function(x){return '<span><b>'+x[0]+'</b>'+t(x[1])+'</span>'}).join("");
 
@@ -280,8 +286,11 @@ function fit(N,W,H){
 function focus(){
  var f=hovId||selId;
  svg.classed("focus",!!f);
- if(!f){nsel.classed("hi",false);lsel.classed("hi",false);return}
- var nb=nbr[f]||{};
+ if(!f){nsel.classed("hi",false).classed("half",false);lsel.classed("hi",false).classed("half",false);return}
+ var nb=nbr[f]||{},half={};
+ if(nById[f]&&nById[f].kind==="ty")Object.keys(nb).forEach(function(id){descOf(id,half)});
+ nsel.classed("half",function(d){return !!half[d.id]});
+ lsel.classed("half",function(l){var a=l.source.id,b=l.target.id;return l.rel==="es-un"&&(half[a]||nb[a])&&(half[b]||nb[b])});
  nsel.classed("hi",function(d){return d.id===f||nb[d.id]}).classed("sel",function(d){return d.id===selId});
  lsel.classed("hi",function(l){return l.source.id===f||l.target.id===f});
 }
@@ -292,8 +301,8 @@ function panel(){
  var p=document.getElementById("gr-panel"),d=selId&&nById[selId];
  var legend='<div class="gr-legend">'+typeKeys.map(function(k){return '<span><i style="background:'+ET[k].color+'"></i>'+t(ET[k])+'</span>'}).join("")+'<span><i class="dia"></i>'+t(LBL.lgCls)+'</span><span><i class="dia sm"></i>'+t(LBL.lgSub)+'</span><span><i class="dot"></i>'+t(LBL.lgIns)+'</span><span><i class="ring"></i>'+t(LBL.lgCv)+'</span><span><i class="dash"></i>'+t(LBL.lgMem)+'</span></div>';
  if(!d){p.innerHTML='<div class="empty"><b>'+t(LBL.emptyH)+'</b>'+t(LBL.empty)+'</div>'+legend;return}
- if(d.kind==="ty"){var mem=E.filter(function(e){return clsOf(e)===d.tk&&vis[e.id]}).sort(function(a,b){return (subcls[b.id]?1:0)-(subcls[a.id]?1:0)||a.nombre[L()].localeCompare(b.nombre[L()])});
-  p.innerHTML='<div class="ty"><i style="background:'+color(d)+';border:2px solid '+color(d)+';box-shadow:inset 0 0 0 2px #1c1a16;border-radius:0;transform:rotate(45deg) scale(.85)"></i>'+t(LBL.lgCls)+'</div><h2>'+t(ET[d.tk])+'</h2><div class="cv">'+mem.length+' '+t(LBL.inCls)+'</div><div class="rl">'+mem.map(function(o){return '<button type="button" data-go="'+o.id+'"><i style="background:'+ET[o.tipo].color+(subcls[o.id]?';border-radius:0;transform:rotate(45deg) scale(.8)':'')+'"></i>'+t(o.nombre)+'</button>'}).join("")+'</div>'+legend;
+ if(d.kind==="ty"){var mem=E.filter(function(e){return clsOf(e)===d.tk&&!parentOf[e.id]&&vis[e.id]}).sort(function(a,b){return (subcls[b.id]?1:0)-(subcls[a.id]?1:0)||a.nombre[L()].localeCompare(b.nombre[L()])});
+  p.innerHTML='<div class="ty"><i style="background:'+color(d)+';border:2px solid '+color(d)+';box-shadow:inset 0 0 0 2px #1c1a16;border-radius:0;transform:rotate(45deg) scale(.85)"></i>'+t(LBL.lgCls)+'</div><h2>'+t(ET[d.tk])+'</h2><div class="cv">'+mem.length+' '+t(LBL.inCls)+'</div><div class="rl">'+mem.map(function(o){return '<button type="button" data-go="'+o.id+'"><i style="background:'+ET[o.tipo].color+(subcls[o.id]?';border-radius:0;transform:rotate(45deg) scale(.8)':'')+'"></i>'+t(o.nombre)+(kids[o.id]?' <span class="n">'+Object.keys(descOf(o.id)).length+'</span>':'')+'</button>'}).join("")+'</div>'+legend;
   [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});return}
  if(d.kind==="cv"){var els=E.filter(function(e){return e.carnavales.indexOf(d.c.slug)>-1});
   p.innerHTML='<div class="ty"><i style="background:'+color(d)+'"></i>'+t(LBL.lgCv)+'</div><h2>'+t(d.c.place)+'</h2><div class="cv">'+els.length+' '+t(LBL.elIn)+'</div><a class="go" href="carnival.html?c='+d.c.slug+'#elementos">'+t(LBL.opencv)+'</a>'+legend;return}
