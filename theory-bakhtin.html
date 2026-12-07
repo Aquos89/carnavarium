@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>El carnaval según Bajtín — Teoría · Carnavarium</title>
+<meta name="description" content="La teoría del carnaval de Mijaíl Bajtín explicada con visualizaciones: la segunda vida del pueblo, el mundo al revés, la risa ambivalente, el realismo grotesco y el cuerpo grotesco." />
+<link rel="icon" href="images/logo-mark.png" type="image/png" />
+<link rel="apple-touch-icon" href="images/favicon-180.png" />
+<meta property="og:title" content="El carnaval según Bajtín — Carnavarium" />
+<meta property="og:description" content="La segunda vida del pueblo, el mundo al revés y el realismo grotesco: la teoría carnavalesca de Bajtín, explicada paso a paso." />
+<meta property="og:type" content="article" />
+<script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var n=(navigator.language||"en").slice(0,2),l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:L.indexOf(n)>-1?n:"en";document.documentElement.lang=l;document.documentElement.dataset.lang=l})();</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=2">
+<link rel="stylesheet" href="css/especial.css">
+<style>
+/* ---- Portada ---- */
+.bk-cover{background:var(--ink);color:#f4ecdc;overflow:hidden}
+.bk-cover .shell{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;padding-block:clamp(48px,7vw,104px)}
+.bk-cover .sp-badge b{background:#f4ecdc;color:#000}.bk-cover .sp-badge>span{color:var(--amber)}
+.bk-cover h1{font-size:clamp(44px,6.6vw,108px);font-weight:600;letter-spacing:-.03em;line-height:.94;text-wrap:balance;margin:0 0 clamp(18px,2vw,28px)}
+.bk-cover .sp-deck{color:#e6dcc6;max-width:52ch}
+.bk-cover .sp-meta{border-top-color:#4b4640;color:#bfb49c;margin-top:clamp(22px,2.6vw,36px)}.bk-cover .sp-meta b{color:#f4ecdc;font-weight:500}
+.bk-orb{width:100%;max-width:460px;justify-self:center}
+.bk-orb svg{display:block;width:100%;height:auto;overflow:visible}
+.bk-orb .ring{animation:bkspin 80s linear infinite;transform-origin:200px 200px}
+.bk-orb .ring2{animation:bkspin 120s linear infinite reverse;transform-origin:200px 200px}
+.bk-orb text{font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;fill:#bfb49c}
+.bk-orb .ring2 text{fill:var(--amber);font-size:12px}
+.bk-orb .face{animation:bkflip 9s cubic-bezier(.7,0,.3,1) infinite;transform-origin:200px 200px}
+@keyframes bkspin{to{transform:rotate(360deg)}}
+@keyframes bkflip{0%,40%{transform:rotate(0)}50%,90%{transform:rotate(180deg)}100%{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.bk-orb .ring,.bk-orb .ring2,.bk-orb .face{animation:none}}
+@media(max-width:860px){.bk-cover .shell{grid-template-columns:1fr}.bk-orb{max-width:300px;order:-1}}
+
+/* ---- Bandas de color por capítulo ---- */
+.cg{--cgb:transparent;background:var(--cgb);box-shadow:0 0 0 100vmax var(--cgb);clip-path:inset(0 -100vmax);padding-top:clamp(40px,5vw,72px)}
+.cg1{--cgb:oklch(0.95 0.025 75)}.cg2{--cgb:oklch(0.94 0.03 20)}.cg3{--cgb:oklch(0.94 0.03 150)}.cg4{--cgb:oklch(0.94 0.025 250)}.cg5{--cgb:oklch(0.94 0.03 320)}.cg6{--cgb:oklch(0.94 0.035 60)}
+.cg .ch-fact{background:transparent}
+
+/* ---- Piezas comunes ---- */
+.bk-block{margin:clamp(32px,4vw,56px) 0 0 144px;border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,36px)}
+@media(max-width:720px){.bk-block{margin-left:0}}
+.bk-k{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-text);border:1px solid currentColor;border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.bk-h{font-family:var(--serif);font-size:clamp(22px,2.2vw,30px);line-height:1.15;margin:0 0 10px;text-wrap:balance}
+.bk-lead{font-family:var(--serif);font-size:17px;line-height:1.6;max-width:62ch;margin:0 0 20px;color:var(--ink-soft);text-wrap:pretty}
+.bk-tg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;padding:3px;gap:2px;margin-bottom:18px;flex-wrap:wrap}
+.bk-tg button{all:unset;cursor:pointer;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px;transition:background .2s,color .2s}
+.bk-tg button[aria-pressed="true"]{background:var(--ink);color:var(--canvas)}
+.bk-tg button:focus-visible,.bk-btn:focus-visible,.bk-wl:focus-visible,.bk-tl button:focus-visible,.bk-tabs button:focus-visible,.bk-q button:focus-visible{outline:2px solid var(--pink-text);outline-offset:3px}
+.bk-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--canvas);transition:transform .15s,background .15s}
+.bk-btn:hover{background:var(--pink-text);color:#fff}.bk-btn:active{transform:scale(.97)}
+.bk-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.bk-pair{grid-template-columns:1fr}}
+.bk-viz{width:100%;height:auto;display:block;background:color-mix(in srgb,var(--canvas-soft) 70%,transparent);border:1px solid var(--rule);border-radius:6px}
+.bk-cap{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-top:10px;line-height:1.6}
+.bk-quote{font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.9vw,27px);line-height:1.35;margin:clamp(24px,3vw,40px) 0 0 144px;padding-left:22px;border-left:3px solid var(--pink-text);max-width:40ch;text-wrap:balance}
+.bk-quote cite{display:block;font-style:normal;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-top:12px}
+@media(max-width:720px){.bk-quote{margin-left:0}}
+
+/* ---- Puntos que se reordenan (dos mundos, escenario, risa) ---- */
+.bk-viz g.d{transition:transform 1.15s cubic-bezier(.6,0,.2,1);transition-delay:calc(var(--i) * 16ms)}
+.bk-viz g.d circle{transition:fill .6s}
+.bk-viz .r0{fill:var(--amber)}.bk-viz .r1{fill:oklch(0.55 0.12 40)}.bk-viz .r2{fill:oklch(0.5 0.08 40)}.bk-viz .r3{fill:oklch(0.45 0.05 50)}.bk-viz .r4{fill:oklch(0.4 0.03 60)}.bk-viz .r5{fill:oklch(0.36 0.02 60)}
+.bk-viz .pk{fill:var(--pink-text)}
+.bk-viz .fade{transition:opacity .8s}
+.bk-viz .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;fill:var(--ink-faint)}
+[data-v="cv"] .bk-viz .bob{animation:bkbob 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -170ms)}
+@keyframes bkbob{to{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.bk-viz g.d{transition:none}[data-v="cv"] .bk-viz .bob{animation:none}}
+.bk-ring{fill:none;stroke:var(--pink-text);stroke-width:1.5;stroke-dasharray:4 5;transition:transform 1.15s cubic-bezier(.6,0,.2,1)}
+
+/* ---- Tabla comparativa ---- */
+.bk-cmp{display:grid;border-top:2px solid var(--ink)}
+.bk-row{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:start}
+.bk-row.hd{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);padding:10px 0}
+.bk-row>span{font-size:.95rem;line-height:1.45;transition:opacity .4s,color .4s}
+.bk-row .t{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);padding-top:3px}
+[data-v="of"] .bk-row .b,[data-v="cv"] .bk-row .a,[data-v="cl"] .bk-row .b,[data-v="gr"] .bk-row .a{opacity:.32}
+[data-v="cv"] .bk-row:not(.hd) .b,[data-v="gr"] .bk-row:not(.hd) .b{color:var(--pink-text)}
+@media(max-width:560px){.bk-row{grid-template-columns:1fr 1fr}.bk-row .t{grid-column:1/-1;padding:0}}
+
+/* ---- Tres formas ---- */
+.bk-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);margin:clamp(24px,3vw,40px) 0 0 144px}
+.bk-f{padding:22px 22px 24px;border-top:4px solid var(--fc);background:color-mix(in srgb,var(--fc) 9%,oklch(0.985 0.01 80));display:flex;flex-direction:column;gap:10px}
+.bk-f .n{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;color:var(--fc)}
+.bk-f h3{font-family:var(--serif);font-size:1.3rem;line-height:1.2;margin:0}
+.bk-f p{font-size:.95rem;line-height:1.55;margin:0}
+.bk-f ul{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.bk-f li{font-size:.78rem;line-height:1.3;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--fc) 16%,#fff);border:1px solid color-mix(in srgb,var(--fc) 35%,transparent)}
+.f1{--fc:oklch(0.58 0.15 40)}.f2{--fc:oklch(0.5 0.12 260)}.f3{--fc:oklch(0.5 0.14 340)}
+.bk-three-note{margin:14px 0 0 144px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+@media(max-width:980px){.bk-three{grid-template-columns:1fr}}
+@media(max-width:720px){.bk-three,.bk-three-note{margin-left:0}}
+
+/* ---- Tres rasgos de la risa ---- */
+.bk-traits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin:clamp(24px,3vw,40px) 0 0 144px}
+.bk-tr{padding:20px 20px 22px 0;border-right:1px solid var(--rule)}.bk-tr+.bk-tr{padding-left:20px}.bk-tr:last-child{border-right:0}
+.bk-tr b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(26px,2.6vw,38px);line-height:1;color:var(--pink-text);margin-bottom:10px}
+.bk-tr p{font-size:.95rem;line-height:1.55;margin:0}
+@media(max-width:820px){.bk-traits{grid-template-columns:1fr}.bk-tr,.bk-tr+.bk-tr{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}}
+@media(max-width:720px){.bk-traits{margin-left:0}}
+
+/* ---- La rueda ---- */
+@property --rot{syntax:'<angle>';inherits:true;initial-value:0deg}
+.bk-wheel-w{display:grid;justify-items:center;gap:10px}
+.bk-ax{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint)}
+.bk-wheel{--W:min(460px,88vw);--R:calc(var(--W) / 2 - 56px);position:relative;width:var(--W);aspect-ratio:1;transition:--rot 1.7s cubic-bezier(.6,0,.2,1)}
+.bk-wheel .sky{position:absolute;inset:0;border-radius:50%;background:linear-gradient(oklch(0.93 0.04 230) 0 50%,oklch(0.8 0.06 60) 50% 100%);opacity:.55}
+.bk-wheel .spk{position:absolute;inset:0;transform:rotate(var(--rot))}
+.bk-wl{all:unset;cursor:pointer;position:absolute;left:50%;top:50%;white-space:nowrap;font-family:var(--serif);font-size:clamp(13px,1.5vw,16px);font-weight:600;padding:6px 12px;border-radius:999px;transform:translate(-50%,-50%) rotate(calc(var(--a) + var(--rot))) translateY(calc(-1 * var(--R))) rotate(calc(-1 * (var(--a) + var(--rot))));transition:background .5s,color .5s,box-shadow .5s}
+.bk-wheel[data-up="h"] .bk-wl.h,.bk-wheel[data-up="l"] .bk-wl.l{background:var(--ink);color:var(--canvas)}
+.bk-wheel[data-up="h"] .bk-wl.l,.bk-wheel[data-up="l"] .bk-wl.h{background:#fff;color:var(--pink-text);box-shadow:inset 0 0 0 1.5px var(--pink-text)}
+.bk-hub{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--ink);color:var(--canvas);display:grid;place-items:center;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;line-height:1.3;transform:rotate(var(--rot))}
+.bk-hub span{transform:rotate(calc(-1 * var(--rot)))}
+.bk-wheel-ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin-top:8px}
+.bk-wcount{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+
+/* ---- Topografía de lo alto y lo bajo ---- */
+.bk-topo{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:clamp(10px,2vw,24px);max-width:760px}
+.bk-col{display:flex;flex-direction:column;gap:10px;min-height:340px}
+.bk-col h4{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin:0;text-align:center}
+.bk-col .hi,.bk-col .lo{padding:14px 16px;border-radius:6px;text-align:center;font-family:var(--serif);font-size:1.05rem;line-height:1.25}
+.bk-col .hi{background:oklch(0.93 0.04 230)}
+.bk-col .lo{background:oklch(0.78 0.07 60);color:#2a2116}
+.bk-col small{display:block;font-family:var(--sans);font-size:.78rem;margin-top:4px;opacity:.8}
+.bk-col .mid{flex:1;align-self:center;width:0;border-left:2px dashed color-mix(in srgb,var(--ink) 35%,transparent);position:relative;min-height:60px}.bk-col .mid::after{content:"";position:absolute;bottom:-2px;left:-7px;border:6px solid transparent;border-top:8px solid color-mix(in srgb,var(--ink) 45%,transparent);border-bottom:0}
+.bk-axis{position:relative;border-radius:60px;background:linear-gradient(oklch(0.93 0.04 230),oklch(0.97 0.01 80) 45%,oklch(0.78 0.07 60) 88%);overflow:hidden}
+.bk-tok{position:absolute;left:50%;top:10%;width:46px;height:46px;margin-left:-23px;transition:top 1.1s cubic-bezier(.6,0,.4,1),opacity .5s,transform .5s}
+.bk-topo[data-st="1"] .bk-tok,.bk-topo[data-st="2"] .bk-tok,.bk-topo[data-st="3"] .bk-tok,.bk-topo[data-st="4"] .bk-tok{top:74%}
+.bk-topo[data-st="2"] .bk-tok,.bk-topo[data-st="3"] .bk-tok,.bk-topo[data-st="4"] .bk-tok{opacity:0;transform:scale(.3)}
+.bk-seed{position:absolute;left:50%;top:84%;width:12px;height:16px;margin-left:-6px;border-radius:50%;background:#3b2a17;opacity:0;transition:opacity .5s}
+.bk-topo[data-st="2"] .bk-seed,.bk-topo[data-st="3"] .bk-seed,.bk-topo[data-st="4"] .bk-seed{opacity:1}
+.bk-sprout{position:absolute;left:0;bottom:12%;width:100%;height:70%;overflow:visible}
+.bk-sprout path{fill:none;stroke:oklch(0.5 0.13 145);stroke-width:4;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.3s ease}
+.bk-sprout .lf{fill:oklch(0.62 0.15 145);stroke:none;opacity:0;transition:opacity .6s .6s}
+.bk-sprout .fl{fill:var(--pink-text);opacity:0;transform-origin:60px 18px;transform:scale(.2);transition:opacity .6s,transform .8s cubic-bezier(.3,1.6,.5,1)}
+.bk-topo[data-st="3"] .bk-sprout path,.bk-topo[data-st="4"] .bk-sprout path{stroke-dashoffset:0}
+.bk-topo[data-st="3"] .bk-sprout .lf,.bk-topo[data-st="4"] .bk-sprout .lf{opacity:1}
+.bk-topo[data-st="4"] .bk-sprout .fl{opacity:1;transform:none}
+.bk-steps{list-style:none;counter-reset:s;padding:0;margin:20px 0 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:760px}
+.bk-steps li{counter-increment:s;font-size:.88rem;line-height:1.4;padding-top:10px;border-top:3px solid var(--rule);opacity:.45;transition:opacity .4s,border-color .4s}
+.bk-steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;color:var(--pink-text);margin-bottom:4px}
+.bk-steps li b{display:block;font-family:var(--serif);font-size:1.05rem}
+.bk-steps li.on{opacity:1;border-color:var(--pink-text)}
+@media(max-width:640px){.bk-wl{font-size:12px;padding:5px 9px}.bk-topo{grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr)}.bk-steps{grid-template-columns:1fr 1fr}.bk-col{min-height:300px}.bk-col .hi,.bk-col .lo{padding:10px;font-size:.95rem}}
+
+/* ---- Cuerpo clásico / grotesco ---- */
+.bk-body svg{max-width:340px;margin:auto}
+.bk-body .g-cl,.bk-body .g-gr{transition:opacity .7s,transform .7s cubic-bezier(.6,0,.2,1);transform-origin:120px 170px}
+[data-v="gr"] .bk-body .g-cl,[data-v="cl"] .bk-body .g-gr{opacity:0;transform:scale(.92)}
+.bk-body .ink{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.bk-body .stone{fill:oklch(0.9 0.01 80);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .flesh{fill:oklch(0.8 0.09 40);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .baby{fill:oklch(0.86 0.08 20);stroke:var(--ink);stroke-width:2}
+.bk-body .root{fill:none;stroke:oklch(0.45 0.06 60);stroke-width:2;stroke-linecap:round}
+.bk-body .leaf{fill:oklch(0.62 0.15 145)}
+.bk-body .frm{fill:none;stroke:var(--ink-faint);stroke-width:1.2;stroke-dasharray:5 5}
+
+/* ---- Línea de tiempo ---- */
+.bk-tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:2px solid var(--ink);position:relative}
+.bk-tl button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:16px 12px 16px 0;position:relative;opacity:.5;transition:opacity .25s}
+.bk-tl button::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--canvas);border:2px solid var(--ink);transition:background .25s,transform .25s}
+.bk-tl button[aria-selected="true"]{opacity:1}.bk-tl button[aria-selected="true"]::before{background:var(--pink-text);border-color:var(--pink-text);transform:scale(1.25)}
+.bk-tl button:hover{opacity:1}
+.bk-tl .y{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-text)}
+.bk-tl .t{font-family:var(--serif);font-size:1.02rem;line-height:1.2;font-weight:600}
+.bk-tlp{display:none;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding:clamp(18px,2.4vw,28px) 0 0}
+.bk-tlp.on{display:grid}
+.bk-tlp p{font-family:var(--serif);font-size:17px;line-height:1.65;margin:0 0 .8em;text-wrap:pretty}
+.bk-tlp ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.bk-tlp li{font-size:.9rem;line-height:1.4;padding-left:14px;border-left:2px solid var(--pink-text)}
+.bk-meter{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:12px}
+.bk-meter i{display:block;height:8px;flex:1;max-width:180px;border-radius:9px;background:color-mix(in srgb,var(--ink) 12%,transparent);position:relative;overflow:hidden}
+.bk-meter i::after{content:"";position:absolute;inset:0;width:var(--m);background:var(--pink-text);border-radius:9px}
+@media(max-width:900px){.bk-tl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.bk-tlp{grid-template-columns:1fr}}
+@media(max-width:520px){.bk-tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---- Popular / romántico ---- */
+.bk-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.bk-tabs button{all:unset;cursor:pointer;font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;transition:background .2s,color .2s,border-color .2s}
+.bk-tabs button[aria-selected="true"]{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
+.bk-vs{display:none;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(14px,2vw,28px);align-items:stretch}
+.bk-vs.on{display:grid}
+.bk-vs>div{padding:20px 22px 22px;border-radius:6px}
+.bk-vs .pop{background:oklch(0.95 0.06 85);border-top:4px solid var(--amber)}
+.bk-vs .rom{background:oklch(0.3 0.02 270);color:#e8e4f0;border-top:4px solid oklch(0.55 0.08 270)}
+.bk-vs h4{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;opacity:.75}
+.bk-vs p{font-family:var(--serif);font-size:1.08rem;line-height:1.5;margin:0;text-wrap:pretty}
+.bk-vs .vs{align-self:center;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;color:var(--ink-faint)}
+@media(max-width:760px){.bk-vs{grid-template-columns:1fr}.bk-vs .vs{justify-self:center}}
+
+/* ---- Banda de la máscara ---- */
+.bk-mask{background:var(--ink);color:var(--canvas);box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax);padding-block:clamp(56px,7vw,104px);margin-bottom:var(--section-gap);display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.bk-mask svg{width:100%;height:auto;max-width:180px}
+.bk-mask .lbl{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:18px}
+.bk-mask blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.6vw,52px);line-height:1.14;max-width:22ch;margin:0;text-wrap:balance}
+.bk-mask p{font-size:1rem;line-height:1.6;color:#d9cfb8;max-width:60ch;margin:22px 0 0}
+.bk-mask cite{display:block;font-style:normal;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-top:18px}
+@media(max-width:720px){.bk-mask{grid-template-columns:1fr}.bk-mask svg{max-width:110px}}
+
+/* ---- Prueba ---- */
+.bk-quiz{margin-left:144px}
+@media(max-width:720px){.bk-quiz{margin-left:0}}
+.bk-score{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 16px;color:var(--ink-soft)}
+.bk-score b{color:var(--pink-text);font-size:1rem}
+.bk-qs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bk-q{padding:18px 18px 16px;border:1px solid var(--rule);border-radius:6px;background:var(--canvas-soft);display:flex;flex-direction:column;gap:12px;transition:border-color .3s,background .3s}
+.bk-q .s{font-family:var(--serif);font-size:1.06rem;line-height:1.4}
+.bk-q .o{display:flex;flex-wrap:wrap;gap:8px}
+.bk-q button{all:unset;cursor:pointer;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:999px;border:1px solid var(--ink)}
+.bk-q button:hover{background:var(--ink);color:var(--canvas)}
+.bk-q .x{display:none;font-size:.88rem;line-height:1.5;color:var(--ink-soft)}
+.bk-q.done .x{display:block}.bk-q.done button{pointer-events:none;opacity:.4}.bk-q.done button.pick{opacity:1}
+.bk-q.ok{border-color:oklch(0.55 0.13 150);background:oklch(0.96 0.04 150)}.bk-q.ok button.pick{background:oklch(0.55 0.13 150);border-color:oklch(0.55 0.13 150);color:#fff}
+.bk-q.no{border-color:var(--pink-text);background:oklch(0.96 0.03 10)}.bk-q.no button.pick{background:var(--pink-text);border-color:var(--pink-text);color:#fff}
+.bk-q .x b{color:var(--ink)}
+@media(max-width:820px){.bk-qs{grid-template-columns:1fr}}
+
+/* ---- Bajtín hoy ---- */
+.bk-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin:clamp(24px,3vw,40px) 0 0 144px}
+.bk-card{display:flex;flex-direction:column;gap:8px;padding:20px 20px 18px;border:1px solid var(--rule);border-radius:6px;background:var(--canvas-soft);text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.bk-card:hover{border-color:var(--ink);transform:translateY(-2px);color:var(--ink)}
+.bk-card .k{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-text)}
+.bk-card b{font-family:var(--serif);font-size:1.4rem;line-height:1.1}
+.bk-card .d{font-size:.92rem;line-height:1.5;flex:1}
+.bk-card .w{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);display:flex;justify-content:space-between;gap:10px}
+.bk-card .w i{font-style:normal;font-size:1.1rem;color:var(--ink);transition:transform .2s}.bk-card:hover .w i{transform:translateX(4px)}
+.bk-crit{margin:clamp(32px,4vw,56px) 0 0 144px;padding:22px 24px;border-left:4px solid var(--amber);background:color-mix(in srgb,var(--amber) 10%,transparent);max-width:76ch}
+.bk-crit h3{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+.bk-crit p{font-family:var(--serif);font-size:17px;line-height:1.65;margin:0 0 .7em;text-wrap:pretty}.bk-crit p:last-child{margin:0}
+.bk-cta{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(24px,3vw,36px) 0 0 144px}
+.bk-cta a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--ink);border-radius:999px;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.bk-cta a:first-child{background:var(--ink);color:var(--canvas)}.bk-cta a:first-child:hover{background:var(--pink-text);border-color:var(--pink-text);color:#fff}
+@media(max-width:980px){.bk-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.bk-cards,.bk-crit,.bk-cta{margin-left:0}}
+@media(max-width:560px){.bk-cards{grid-template-columns:1fr}}
+
+/* ---- Referencias y pie ---- */
+.refs{padding-top:clamp(32px,4vw,56px)}.refs-d{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}.refs-d summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 0}.refs-d summary::-webkit-details-marker{display:none}.refs-sum{font-family:var(--serif);font-size:clamp(24px,2.6vw,36px);font-weight:600}.refs-ic{font-family:var(--mono);font-size:1.4rem;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;transition:transform .25s}.refs-d[open] .refs-ic{transform:rotate(45deg)}.refs-d summary:hover .refs-ic{background:var(--ink);color:var(--canvas-soft)}.refs-d summary:focus-visible{outline:2px solid var(--pink-text);outline-offset:4px}
+.refs-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,44px) clamp(28px,4vw,56px);padding-bottom:clamp(24px,3vw,40px)}.refs-b h3{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-text);margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}.refs-b ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.refs-b li{font-size:.9rem;line-height:1.5;padding-left:1.4em;text-indent:-1.4em;text-wrap:pretty;overflow-wrap:anywhere}.refs-b p{font-size:.9rem;line-height:1.55;margin:0}
+@media(max-width:900px){.refs-g{grid-template-columns:1fr}}
+.sp-other{display:grid;grid-template-columns:1fr;gap:clamp(16px,2.5vw,32px);align-items:start;color:var(--ink);text-decoration:none}.sp-other img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.sp-other-t{display:grid;gap:8px}.sp-other .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}.sp-other b{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.1}.sp-other .d{line-height:1.5;max-width:56ch}.sp-other .go{font-size:1.4rem;transition:transform .2s}.sp-other:hover .go{transform:translateX(6px)}.sp-other:hover b{text-decoration:underline;text-underline-offset:4px}
+.sp-others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin:clamp(28px,3vw,44px) 0 24px;padding-top:24px;border-top:1px solid var(--rule)}
+@media(max-width:760px){.sp-others{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="legal-nav">
+<div class="shell row">
+<a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html" class="is-current" aria-current="page"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-right">
+<div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
+</div>
+</div>
+</nav>
+
+<header class="bk-cover">
+<div class="shell">
+<div>
+<div class="sp-badge"><b><span data-l="es">Teoría</span><span data-l="en">Theory</span><span data-l="de">Theorie</span></b><span data-l="es">Mijaíl Bajtín · La cultura popular en la Edad Media y en el Renacimiento</span><span data-l="en">Mikhail Bakhtin · Rabelais and His World</span><span data-l="de">Michail Bachtin · Rabelais und seine Welt</span></div>
+<h1><span data-l="es">El carnaval según Bajtín</span><span data-l="en">Carnival according to Bakhtin</span><span data-l="de">Der Karneval nach Bachtin</span></h1>
+<p data-l="es" class="sp-deck">Una segunda vida del pueblo, un mundo al revés y una risa que entierra y siembra a la vez: la teoría carnavalesca de Mijaíl Bajtín, explicada paso a paso a partir de la introducción de su libro sobre Rabelais.</p>
+<p data-l="en" class="sp-deck">A second life of the people, a world turned upside down and a laughter that buries and sows at once: Mikhail Bakhtin’s theory of the carnivalesque, explained step by step from the introduction to his book on Rabelais.</p>
+<p data-l="de" class="sp-deck">Ein zweites Leben des Volkes, eine verkehrte Welt und ein Lachen, das zugleich begräbt und sät: Michail Bachtins Theorie des Karnevalesken, Schritt für Schritt erklärt anhand der Einleitung seines Rabelais-Buches.</p>
+<div class="sp-meta">
+<b>Carnavarium</b>
+<span><span data-l="es">7 de diciembre de 2026</span><span data-l="en">7 December 2026</span><span data-l="de">7. Dezember 2026</span></span>
+<span><span data-l="es">10 capítulos · 9 piezas interactivas</span><span data-l="en">10 chapters · 9 interactive pieces</span><span data-l="de">10 Kapitel · 9 interaktive Elemente</span></span>
+</div>
+</div>
+<div class="bk-orb" aria-hidden="true">
+<svg viewBox="0 0 400 400">
+<defs><path id="bkc1" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/><path id="bkc2" d="M200,200 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs>
+<circle cx="200" cy="200" r="186" fill="none" stroke="#4b4640"/>
+<circle cx="200" cy="200" r="146" fill="none" stroke="#4b4640" stroke-dasharray="2 6"/>
+<g class="ring"><text data-l="es"><textPath href="#bkc1">rey · bufón · cielo · tierra · cabeza · vientre · cuaresma · carnaval · muerte · nacimiento ·</textPath></text><text data-l="en"><textPath href="#bkc1">king · fool · heaven · earth · head · belly · lent · carnival · death · birth ·</textPath></text><text data-l="de"><textPath href="#bkc1">könig · narr · himmel · erde · kopf · bauch · fastenzeit · fastnacht · tod · geburt ·</textPath></text></g>
+<g class="ring2"><text data-l="es"><textPath href="#bkc2">coronar · derrocar · degradar · renovar · reír ·</textPath></text><text data-l="en"><textPath href="#bkc2">crown · uncrown · degrade · renew · laugh · crown · uncrown ·</textPath></text><text data-l="de"><textPath href="#bkc2">krönen · stürzen · erniedrigen · erneuern · lachen ·</textPath></text></g>
+<g class="face">
+<path d="M200 105 a95 95 0 0 1 0 190 z" fill="var(--amber)"/>
+<path d="M200 105 a95 95 0 0 0 0 190 z" fill="#f4ecdc"/>
+<ellipse cx="170" cy="178" rx="13" ry="8" fill="#1c1a16"/><ellipse cx="230" cy="178" rx="13" ry="8" fill="#1c1a16"/>
+<path d="M160 225 q40 38 80 0" fill="none" stroke="#1c1a16" stroke-width="7" stroke-linecap="round"/>
+<path d="M200 96 l-16 -26 l16 12 l16 -12 z" fill="var(--pink)"/>
+</g>
+</svg>
+</div>
+</div>
+</header>
+
+<div class="shell">
+<p class="sp-credit"><span data-l="es">Basado en la «Introducción. Planteamiento del problema» de Mijaíl Bajtín, La cultura popular en la Edad Media y en el Renacimiento. El contexto de François Rabelais (Alianza Editorial)</span><span data-l="en">Based on the introduction (“Statement of the problem”) to Mikhail Bakhtin’s Rabelais and His World, read in the Spanish edition (Alianza Editorial)</span><span data-l="de">Nach der Einleitung („Problemstellung“) von Michail Bachtins Rabelais und seine Welt, gelesen in der spanischen Ausgabe (Alianza Editorial)</span></p>
+<nav class="sp-index" aria-label="Index">
+<a href="#segunda-vida"><span class="n">01</span><span class="t"><span data-l="es">La segunda vida del pueblo</span><span data-l="en">The people’s second life</span><span data-l="de">Das zweite Leben des Volkes</span></span></a>
+<a href="#dos-mundos"><span class="n">02</span><span class="t"><span data-l="es">Dos mundos, dos fiestas</span><span data-l="en">Two worlds, two feasts</span><span data-l="de">Zwei Welten, zwei Feste</span></span></a>
+<a href="#sin-escenario"><span class="n">03</span><span class="t"><span data-l="es">Un espectáculo sin escenario</span><span data-l="en">A spectacle without a stage</span><span data-l="de">Ein Schauspiel ohne Bühne</span></span></a>
+<a href="#tres-formas"><span class="n">04</span><span class="t"><span data-l="es">Las tres formas de la risa</span><span data-l="en">The three forms of laughter</span><span data-l="de">Die drei Formen des Lachens</span></span></a>
+<a href="#risa"><span class="n">05</span><span class="t"><span data-l="es">Una risa que incluye al que ríe</span><span data-l="en">Laughter that includes the laugher</span><span data-l="de">Ein Lachen, das den Lachenden einschließt</span></span></a>
+<a href="#al-reves"><span class="n">06</span><span class="t"><span data-l="es">El mundo al revés</span><span data-l="en">The world upside down</span><span data-l="de">Die verkehrte Welt</span></span></a>
+<a href="#grotesco"><span class="n">07</span><span class="t"><span data-l="es">Realismo grotesco</span><span data-l="en">Grotesque realism</span><span data-l="de">Grotesker Realismus</span></span></a>
+<a href="#cuerpo"><span class="n">08</span><span class="t"><span data-l="es">Dos cánones del cuerpo</span><span data-l="en">Two canons of the body</span><span data-l="de">Zwei Kanons des Körpers</span></span></a>
+<a href="#historia"><span class="n">09</span><span class="t"><span data-l="es">Breve historia de lo grotesco</span><span data-l="en">A short history of the grotesque</span><span data-l="de">Kurze Geschichte des Grotesken</span></span></a>
+<a href="#romantico"><span class="n">10</span><span class="t"><span data-l="es">Grotesco popular y grotesco romántico</span><span data-l="en">Folk and Romantic grotesque</span><span data-l="de">Volkstümliches und romantisches Groteskes</span></span></a>
+<a href="#hoy"><span class="n">→</span><span class="t"><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></span></a>
+</nav>
+
+<!-- 01 ─────────────────────────────────────────── -->
+<section class="ch cg cg1" id="segunda-vida">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 01</span><span data-l="en">Ch. 01</span><span data-l="de">Kap. 01</span></span><h2><span data-l="es">La segunda vida del pueblo</span><span data-l="en">The people’s second life</span><span data-l="de">Das zweite Leben des Volkes</span></h2></div>
+<div class="ch-split ch-split-fact">
+<div class="prose drop">
+<p data-l="es">Mijaíl Bajtín (1895–1975) escribió su estudio sobre François Rabelais en los años cuarenta; se publicó en Moscú en 1965 y desde entonces es la referencia obligada para pensar el carnaval. Su punto de partida es una paradoja: Rabelais, uno de los grandes de la literatura europea, sigue siendo «el menos comprendido», porque sus imágenes no se dejan leer con las reglas del gusto literario moderno. La única llave, dice Bajtín, es la <strong>cultura cómica popular</strong> de la Edad Media y el Renacimiento: la de la plaza pública, la de la fiesta.</p>
+<p data-l="es">Frente a la cultura oficial —seria, religiosa y feudal—, esa cultura de la risa levantó «un segundo mundo y una segunda vida» en los que la gente vivía en fechas determinadas. Para Bajtín, sin esa <strong>dualidad del mundo</strong> no se entiende ni la Edad Media ni el Renacimiento.</p>
+<p data-l="en">Mikhail Bakhtin (1895–1975) wrote his study of François Rabelais in the 1940s; it was published in Moscow in 1965 and has been the essential reference for thinking about carnival ever since. His starting point is a paradox: Rabelais, one of the giants of European literature, remains “the least understood”, because his images cannot be read with the rules of modern literary taste. The only key, Bakhtin says, is the <strong>folk culture of humour</strong> of the Middle Ages and the Renaissance: the culture of the marketplace and of the feast.</p>
+<p data-l="en">Facing the official culture —serious, religious and feudal— this culture of laughter built “a second world and a second life” that people inhabited on given dates. For Bakhtin, without this <strong>two-world condition</strong> neither the Middle Ages nor the Renaissance can be understood.</p>
+<p data-l="de">Michail Bachtin (1895–1975) schrieb seine Studie über François Rabelais in den 1940er-Jahren; sie erschien 1965 in Moskau und ist seitdem die maßgebliche Referenz, um über Karneval nachzudenken. Sein Ausgangspunkt ist ein Paradox: Rabelais, einer der Großen der europäischen Literatur, bleibt „der am wenigsten verstandene“, weil sich seine Bilder nicht mit den Regeln des modernen literarischen Geschmacks lesen lassen. Der einzige Schlüssel, so Bachtin, ist die <strong>volkstümliche Lachkultur</strong> des Mittelalters und der Renaissance: die Kultur des Marktplatzes und des Festes.</p>
+<p data-l="de">Gegenüber der offiziellen Kultur – ernst, religiös und feudal – errichtete diese Lachkultur „eine zweite Welt und ein zweites Leben“, in dem die Menschen an bestimmten Tagen lebten. Ohne diese <strong>Zweiheit der Welt</strong> lassen sich, so Bachtin, weder das Mittelalter noch die Renaissance verstehen.</p>
+</div>
+<aside class="ch-fact"><div class="cf-num">3</div><div class="cf-txt"><span data-l="es">meses al año podían durar, en las grandes ciudades medievales, las celebraciones de tipo carnavalesco.</span><span data-l="en">months a year: how long carnival-type celebrations could last in the great medieval cities.</span><span data-l="de">Monate im Jahr konnten karnevaleske Feiern in den großen mittelalterlichen Städten dauern.</span></div></aside>
+</div>
+<blockquote class="bk-quote"><span data-l="es">«El carnaval es la segunda vida del pueblo, basada en el principio de la risa. Es su vida festiva.»</span><span data-l="en">“Carnival is the people’s second life, based on the principle of laughter. It is their festive life.”</span><span data-l="de">„Der Karneval ist das zweite Leben des Volkes, gegründet auf dem Prinzip des Lachens. Es ist sein festliches Leben.“</span><cite><span data-l="es">Bajtín, Introducción</span><span data-l="en">Bakhtin, Introduction · our translation</span><span data-l="de">Bachtin, Einleitung · eigene Übersetzung</span></cite></blockquote>
+</section>
+
+<!-- 02 ─────────────────────────────────────────── -->
+<section class="ch cg cg2" id="dos-mundos">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 02</span><span data-l="en">Ch. 02</span><span data-l="de">Kap. 02</span></span><h2><span data-l="es">Dos mundos, dos fiestas</span><span data-l="en">Two worlds, two feasts</span><span data-l="de">Zwei Welten, zwei Feste</span></h2></div>
+<div class="prose">
+<p data-l="es">Para Bajtín, las fiestas nunca son un simple descanso del trabajo: expresan siempre una concepción del mundo y están ligadas al tiempo y a sus crisis —la muerte y la resurrección, la sucesión y la renovación—. Pero en la Edad Media había dos maneras de hacer fiesta. La <strong>fiesta oficial</strong>, de la Iglesia o del Estado feudal, miraba al pasado para consagrar el orden presente: cada cual aparecía con sus insignias y en el lugar de su rango. El <strong>carnaval</strong>, en cambio, suspendía por unos días las jerarquías, los privilegios y los tabúes, y abría un contacto libre y familiar entre personas que la vida cotidiana mantenía separadas.</p>
+<p data-l="en">For Bakhtin, feasts are never just a break from work: they always express a worldview and are bound to time and its crises —death and resurrection, change and renewal. But the Middle Ages had two ways of celebrating. The <strong>official feast</strong>, of the Church or the feudal state, looked to the past to sanctify the present order: everyone appeared with their insignia and in the place of their rank. <strong>Carnival</strong>, by contrast, suspended hierarchies, privileges and taboos for a few days and opened a free and familiar contact between people whom everyday life kept apart.</p>
+<p data-l="de">Für Bachtin sind Feste nie bloß eine Arbeitspause: Sie drücken immer eine Weltanschauung aus und sind an die Zeit und ihre Krisen gebunden – Tod und Auferstehung, Wechsel und Erneuerung. Doch im Mittelalter gab es zwei Arten zu feiern. Das <strong>offizielle Fest</strong> der Kirche oder des Feudalstaats blickte in die Vergangenheit, um die bestehende Ordnung zu weihen: Jeder erschien mit seinen Abzeichen und am Platz seines Ranges. Der <strong>Karneval</strong> dagegen hob für einige Tage Hierarchien, Privilegien und Tabus auf und eröffnete einen freien, familiären Kontakt zwischen Menschen, die der Alltag trennte.</p>
+</div>
+<div class="bk-block bk-sw" data-sw="worlds" data-v="of">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">Cambie de fiesta y mire qué pasa con las personas</span><span data-l="en">Switch feasts and watch what happens to the people</span><span data-l="de">Wechseln Sie das Fest und sehen Sie, was mit den Menschen geschieht</span></h3>
+<div class="bk-tg" role="group"><button type="button" data-v="of" aria-pressed="true"><span data-l="es">Fiesta oficial</span><span data-l="en">Official feast</span><span data-l="de">Offizielles Fest</span></button><button type="button" data-v="cv" aria-pressed="false"><span data-l="es">Carnaval</span><span data-l="en">Carnival</span><span data-l="de">Karneval</span></button></div>
+<div class="bk-pair">
+<div>
+<svg class="bk-viz" id="bk-v-worlds" viewBox="0 0 400 310" role="img" aria-label="Pirámide jerárquica o círculo de iguales">
+<polygon class="fade pyr" points="200,18 352,290 48,290" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<circle class="fade plaza" cx="200" cy="158" r="132" fill="none" stroke="var(--pink-text)" stroke-width="1.5" stroke-dasharray="4 5" opacity="0"/>
+</svg>
+<p class="bk-cap"><span data-l="es">Cada punto es una persona; el color, su rango. En la fiesta oficial, la jerarquía se exhibe; en el carnaval, todos se mezclan en la plaza.</span><span data-l="en">Each dot is a person; its colour, their rank. At the official feast, hierarchy is on display; at carnival, everyone mingles in the square.</span><span data-l="de">Jeder Punkt ist ein Mensch, die Farbe sein Rang. Beim offiziellen Fest wird die Hierarchie zur Schau gestellt; im Karneval mischen sich alle auf dem Platz.</span></p>
+</div>
+<div class="bk-cmp">
+<div class="bk-row hd"><span></span><span class="a"><span data-l="es">Fiesta oficial</span><span data-l="en">Official feast</span><span data-l="de">Offizielles Fest</span></span><span class="b"><span data-l="es">Carnaval</span><span data-l="en">Carnival</span><span data-l="de">Karneval</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Tiempo</span><span data-l="en">Time</span><span data-l="de">Zeit</span></span><span class="a"><span data-l="es">Mira al pasado</span><span data-l="en">Looks to the past</span><span data-l="de">Blickt in die Vergangenheit</span></span><span class="b"><span data-l="es">Apunta a un porvenir aún incompleto</span><span data-l="en">Points to a future still unfinished</span><span data-l="de">Weist auf eine noch unvollendete Zukunft</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Orden</span><span data-l="en">Order</span><span data-l="de">Ordnung</span></span><span class="a"><span data-l="es">Consagra jerarquías, normas y tabúes</span><span data-l="en">Sanctifies hierarchies, norms and taboos</span><span data-l="de">Heiligt Hierarchien, Normen und Tabus</span></span><span class="b"><span data-l="es">Los suspende provisionalmente</span><span data-l="en">Suspends them for a while</span><span data-l="de">Hebt sie vorübergehend auf</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Personas</span><span data-l="en">People</span><span data-l="de">Menschen</span></span><span class="a"><span data-l="es">Cada uno con sus títulos, en su sitio</span><span data-l="en">Each with their titles, in their place</span><span data-l="de">Jeder mit seinen Titeln, an seinem Platz</span></span><span class="b"><span data-l="es">Todos iguales: contacto libre y familiar</span><span data-l="en">All equal: free and familiar contact</span><span data-l="de">Alle gleich: freier, familiärer Kontakt</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Verdad</span><span data-l="en">Truth</span><span data-l="de">Wahrheit</span></span><span class="a"><span data-l="es">Eterna, inmutable, indiscutible</span><span data-l="en">Eternal, immutable, beyond dispute</span><span data-l="de">Ewig, unveränderlich, unbestreitbar</span></span><span class="b"><span data-l="es">Relativa: se ríe de toda autoridad</span><span data-l="en">Relative: laughs at every authority</span><span data-l="de">Relativ: lacht über jede Autorität</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Tono</span><span data-l="en">Tone</span><span data-l="de">Ton</span></span><span class="a"><span data-l="es">Serio</span><span data-l="en">Serious</span><span data-l="de">Ernst</span></span><span class="b"><span data-l="es">Risa</span><span data-l="en">Laughter</span><span data-l="de">Lachen</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Sentido</span><span data-l="en">Meaning</span><span data-l="de">Sinn</span></span><span class="a"><span data-l="es">Estabilidad y perennidad</span><span data-l="en">Stability and permanence</span><span data-l="de">Stabilität und Dauer</span></span><span class="b"><span data-l="es">Cambio, muerte y renovación</span><span data-l="en">Change, death and renewal</span><span data-l="de">Wandel, Tod und Erneuerung</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 03 ─────────────────────────────────────────── -->
+<section class="ch cg cg3" id="sin-escenario">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 03</span><span data-l="en">Ch. 03</span><span data-l="de">Kap. 03</span></span><h2><span data-l="es">Un espectáculo sin escenario</span><span data-l="en">A spectacle without a stage</span><span data-l="de">Ein Schauspiel ohne Bühne</span></h2></div>
+<div class="prose">
+<p data-l="es">El carnaval se parece al teatro, pero no es teatro. No distingue entre actores y espectadores y no tiene escenario: un escenario lo destruiría. A él no se asiste: se vive, y mientras dura no hay otra vida que la suya, porque no tiene fronteras espaciales. Bajtín lo sitúa <strong>en la frontera entre el arte y la vida</strong>: es la vida misma, que juega su propio renacimiento y su renovación.</p>
+<p data-l="es">Por eso los personajes típicos de esta cultura son los <strong>bufones y payasos</strong>, como Triboulet en la corte de Francisco I. No eran actores que salían a escena y luego se quitaban el papel: seguían siendo bufones en todas las circunstancias de su vida, portadores permanentes del principio carnavalesco en lo cotidiano.</p>
+<p data-l="en">Carnival resembles theatre, but it is not theatre. It knows no distinction between actors and spectators and has no stage: a stage would destroy it. One does not watch carnival; one lives it, and while it lasts there is no other life than its own, because it has no spatial boundaries. Bakhtin places it <strong>on the border between art and life</strong>: it is life itself, playing out its own rebirth and renewal.</p>
+<p data-l="en">That is why the typical figures of this culture are <strong>fools and clowns</strong>, like Triboulet at the court of Francis I. They were not actors who went on stage and then shed the role: they remained fools in every circumstance of their lives, permanent carriers of the carnival principle into everyday life.</p>
+<p data-l="de">Der Karneval ähnelt dem Theater, ist aber kein Theater. Er kennt keinen Unterschied zwischen Darstellern und Zuschauern und hat keine Bühne: Eine Bühne würde ihn zerstören. Man schaut ihm nicht zu, man lebt ihn, und solange er dauert, gibt es kein anderes Leben als seines, denn er hat keine räumlichen Grenzen. Bachtin verortet ihn <strong>an der Grenze zwischen Kunst und Leben</strong>: Es ist das Leben selbst, das seine eigene Wiedergeburt und Erneuerung spielt.</p>
+<p data-l="de">Deshalb sind die typischen Figuren dieser Kultur <strong>Narren und Clowns</strong>, wie Triboulet am Hof Franz’ I. Sie waren keine Schauspieler, die auf die Bühne traten und die Rolle danach ablegten: Sie blieben in allen Lebenslagen Narren, dauerhafte Träger des karnevalesken Prinzips im Alltag.</p>
+</div>
+<div class="bk-block bk-sw" data-sw="stage" data-v="of">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">Quite el escenario</span><span data-l="en">Take the stage away</span><span data-l="de">Nehmen Sie die Bühne weg</span></h3>
+<div class="bk-tg" role="group"><button type="button" data-v="of" aria-pressed="true"><span data-l="es">Teatro</span><span data-l="en">Theatre</span><span data-l="de">Theater</span></button><button type="button" data-v="cv" aria-pressed="false"><span data-l="es">Carnaval</span><span data-l="en">Carnival</span><span data-l="de">Karneval</span></button></div>
+<div class="bk-pair">
+<div>
+<svg class="bk-viz" id="bk-v-stage" viewBox="0 0 400 300" role="img" aria-label="Teatro con escenario o plaza sin escenario">
+<rect class="fade stg" x="120" y="22" width="160" height="72" rx="4" fill="oklch(0.88 0.05 60)" stroke="var(--ink)" stroke-width="1.2"/>
+<line class="fade stg" x1="40" y1="118" x2="360" y2="118" stroke="var(--ink)" stroke-dasharray="6 5"/>
+</svg>
+<p class="bk-cap"><span data-l="es">Rosa: los que actúan. Gris: los que miran. En el carnaval la frontera desaparece y todos participan.</span><span data-l="en">Pink: those who perform. Grey: those who watch. At carnival the boundary disappears and everyone takes part.</span><span data-l="de">Rosa: die Spielenden. Grau: die Zuschauenden. Im Karneval verschwindet die Grenze und alle machen mit.</span></p>
+</div>
+<div class="prose" style="margin:0">
+<p data-l="es"><strong>Teatro:</strong> unos representan sobre un tablado; otros miran desde fuera. Lo que ocurre en escena es una ficción con principio y final, separada de la vida.</p>
+<p data-l="es"><strong>Carnaval:</strong> sin tablado, sin actores, sin espectadores. Durante un tiempo, el juego se vuelve vida real y se rige por sus propias leyes, «las leyes de la libertad».</p>
+<p data-l="en"><strong>Theatre:</strong> some perform on a platform; others watch from outside. What happens on stage is a fiction with a beginning and an end, separate from life.</p>
+<p data-l="en"><strong>Carnival:</strong> no platform, no actors, no spectators. For a while, play becomes real life and is ruled by its own laws, “the laws of freedom”.</p>
+<p data-l="de"><strong>Theater:</strong> Die einen spielen auf einem Podium, die anderen schauen von außen zu. Was auf der Bühne geschieht, ist eine Fiktion mit Anfang und Ende, getrennt vom Leben.</p>
+<p data-l="de"><strong>Karneval:</strong> kein Podium, keine Schauspieler, keine Zuschauer. Eine Zeit lang wird das Spiel zum wirklichen Leben und folgt seinen eigenen Gesetzen, den „Gesetzen der Freiheit“.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 04 ─────────────────────────────────────────── -->
+<section class="ch cg cg4" id="tres-formas">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 04</span><span data-l="en">Ch. 04</span><span data-l="de">Kap. 04</span></span><h2><span data-l="es">Las tres formas de la cultura cómica popular</span><span data-l="en">The three forms of folk humour</span><span data-l="de">Die drei Formen der volkstümlichen Lachkultur</span></h2></div>
+<div class="prose">
+<p data-l="es">Bajtín reúne la enorme variedad de esta cultura —fiestas, ritos cómicos, bufones, gigantes y enanos, parodias— en tres grandes categorías. Son heterogéneas, pero reflejan un mismo aspecto cómico del mundo y se combinan constantemente entre sí.</p>
+<p data-l="en">Bakhtin groups the enormous variety of this culture —feasts, comic rites, fools, giants and dwarfs, parodies— into three large categories. They are heterogeneous, but they reflect one and the same comic aspect of the world and constantly combine with one another.</p>
+<p data-l="de">Bachtin fasst die enorme Vielfalt dieser Kultur – Feste, komische Riten, Narren, Riesen und Zwerge, Parodien – in drei großen Kategorien zusammen. Sie sind verschiedenartig, spiegeln aber ein und denselben komischen Aspekt der Welt und verbinden sich ständig miteinander.</p>
+</div>
+<div class="bk-three">
+<article class="bk-f f1"><span class="n">1</span><h3><span data-l="es">Ritos y espectáculos</span><span data-l="en">Rituals and spectacles</span><span data-l="de">Riten und Schauspiele</span></h3>
+<p><span data-l="es">Festejos carnavalescos y obras cómicas en las plazas. Casi toda fiesta religiosa tenía su lado cómico, y en cada ceremonia seria había bufones que la parodiaban.</span><span data-l="en">Carnival festivities and comic shows in the squares. Almost every religious feast had its comic side, and every serious ceremony had fools parodying it.</span><span data-l="de">Karnevalsfeste und komische Darbietungen auf den Plätzen. Fast jedes religiöse Fest hatte seine komische Seite, und bei jeder ernsten Zeremonie parodierten Narren das Geschehen.</span></p>
+<ul><li><span data-l="es">Fiesta de los bobos</span><span data-l="en">Feast of Fools</span><span data-l="de">Narrenfest</span></li><li><span data-l="es">Fiesta del asno</span><span data-l="en">Feast of the Ass</span><span data-l="de">Eselsfest</span></li><li><span data-l="es">Risa pascual</span><span data-l="en">Easter laughter</span><span data-l="de">Osterlachen</span> (risus paschalis)</li><li><span data-l="es">Ferias con gigantes y enanos</span><span data-l="en">Fairs with giants and dwarfs</span><span data-l="de">Jahrmärkte mit Riesen und Zwergen</span></li><li><span data-l="es">Reyes y reinas de la risa</span><span data-l="en">Kings and queens of laughter</span><span data-l="de">Könige und Königinnen des Lachens</span></li></ul></article>
+<article class="bk-f f2"><span class="n">2</span><h3><span data-l="es">Obras cómicas verbales</span><span data-l="en">Comic verbal works</span><span data-l="de">Komische Wortwerke</span></h3>
+<p><span data-l="es">Parodias orales y escritas, en latín o en lengua vulgar. Hasta monjes y teólogos escribían, en fechas de fiesta, liturgias y tratados paródicos: la <em>parodia sacra</em>.</span><span data-l="en">Oral and written parodies, in Latin or the vernacular. Even monks and theologians wrote parodic liturgies and treatises at feast time: the <em>parodia sacra</em>.</span><span data-l="de">Mündliche und schriftliche Parodien, auf Latein oder in der Volkssprache. Selbst Mönche und Theologen schrieben zur Festzeit parodistische Liturgien und Traktate: die <em>parodia sacra</em>.</span></p>
+<ul><li>Coena Cypriani</li><li><span data-l="es">Liturgia de los bebedores</span><span data-l="en">Drinkers’ liturgy</span><span data-l="de">Säuferliturgie</span></li><li>Aucassin et Nicolette</li><li><span data-l="es">Elogio de la locura (Erasmo)</span><span data-l="en">In Praise of Folly (Erasmus)</span><span data-l="de">Lob der Torheit (Erasmus)</span></li><li>Epistolae obscurorum virorum</li></ul></article>
+<article class="bk-f f3"><span class="n">3</span><h3><span data-l="es">Vocabulario familiar y grosero</span><span data-l="en">Familiar and coarse speech</span><span data-l="de">Familiäre und derbe Sprache</span></h3>
+<p><span data-l="es">Insultos, juramentos y obscenidades expulsados del lenguaje oficial. En la plaza se vuelven ambivalentes: rebajan y, a la vez, renuevan. Son «chispas» de la misma llama del carnaval.</span><span data-l="en">Insults, oaths and obscenities banished from official speech. In the square they become ambivalent: they debase and renew at once. They are “sparks” of the same carnival flame.</span><span data-l="de">Beschimpfungen, Flüche und Obszönitäten, aus der offiziellen Sprache verbannt. Auf dem Platz werden sie ambivalent: Sie erniedrigen und erneuern zugleich. Sie sind „Funken“ derselben Karnevalsflamme.</span></p>
+<ul><li><span data-l="es">Groserías</span><span data-l="en">Abuse</span><span data-l="de">Grobheiten</span></li><li><span data-l="es">Juramentos</span><span data-l="en">Oaths</span><span data-l="de">Schwüre</span></li><li><span data-l="es">Apodos y tuteo</span><span data-l="en">Nicknames</span><span data-l="de">Spitznamen und Duzen</span></li><li><span data-l="es">Pregones de feria</span><span data-l="en">Fairground cries</span><span data-l="de">Marktschreierei</span></li></ul></article>
+</div>
+<p class="bk-three-note"><span data-l="es">Las tres categorías están «estrechamente interrelacionadas»: los estudiosos las habían separado; Bajtín insiste en su unidad.</span><span data-l="en">The three categories are “closely interrelated”: scholars had studied them apart; Bakhtin insists on their unity.</span><span data-l="de">Die drei Kategorien sind „eng miteinander verbunden“: Die Forschung hatte sie getrennt betrachtet, Bachtin besteht auf ihrer Einheit.</span></p>
+</section>
+
+<!-- 05 ─────────────────────────────────────────── -->
+<section class="ch cg cg5" id="risa">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 05</span><span data-l="en">Ch. 05</span><span data-l="de">Kap. 05</span></span><h2><span data-l="es">Una risa que incluye al que ríe</span><span data-l="en">Laughter that includes the laugher</span><span data-l="de">Ein Lachen, das den Lachenden einschließt</span></h2></div>
+<div class="prose">
+<p data-l="es">La risa carnavalesca no es la reacción de alguien ante un chiste aislado. Es una risa festiva, y Bajtín le atribuye tres rasgos. El tercero es el decisivo: la <strong>ambivalencia</strong>. Esta risa niega y afirma, amortaja y resucita al mismo tiempo. Y, sobre todo, se burla también de los propios burladores: el pueblo no se coloca fuera del mundo que ridiculiza.</p>
+<p data-l="en">Carnival laughter is not someone’s reaction to an isolated joke. It is festive laughter, and Bakhtin gives it three traits. The third is the decisive one: <strong>ambivalence</strong>. This laughter denies and affirms, buries and revives at the same time. Above all, it also mocks the mockers themselves: the people do not stand outside the world they ridicule.</p>
+<p data-l="de">Das karnevaleske Lachen ist nicht die Reaktion eines Einzelnen auf einen einzelnen Witz. Es ist ein festliches Lachen, und Bachtin schreibt ihm drei Merkmale zu. Das dritte ist entscheidend: die <strong>Ambivalenz</strong>. Dieses Lachen verneint und bejaht, begräbt und erweckt zugleich. Vor allem verspottet es auch die Spötter selbst: Das Volk stellt sich nicht außerhalb der Welt, die es verlacht.</p>
+</div>
+<div class="bk-traits">
+<div class="bk-tr"><b><span data-l="es">Popular</span><span data-l="en">Of the people</span><span data-l="de">Volkstümlich</span></b><p><span data-l="es">Todos ríen. La risa es «general», patrimonio del pueblo entero.</span><span data-l="en">Everyone laughs. The laughter is “general”, the property of the whole people.</span><span data-l="de">Alle lachen. Das Lachen ist „allgemein“, Gemeingut des ganzen Volkes.</span></p></div>
+<div class="bk-tr"><b><span data-l="es">Universal</span><span data-l="en">Universal</span><span data-l="de">Universal</span></b><p><span data-l="es">Alcanza a todas las cosas y a todas las personas: el mundo entero aparece en su aspecto cómico.</span><span data-l="en">It reaches all things and all people: the whole world appears in its comic aspect.</span><span data-l="de">Es erfasst alle Dinge und alle Menschen: Die ganze Welt erscheint in ihrem komischen Aspekt.</span></p></div>
+<div class="bk-tr"><b><span data-l="es">Ambivalente</span><span data-l="en">Ambivalent</span><span data-l="de">Ambivalent</span></b><p><span data-l="es">Alegre y burlona a la vez. Niega y afirma; mata y hace renacer.</span><span data-l="en">Joyful and mocking at once. It denies and affirms; it kills and brings back to life.</span><span data-l="de">Fröhlich und spöttisch zugleich. Es verneint und bejaht, tötet und lässt neu erstehen.</span></p></div>
+</div>
+<div class="bk-block bk-sw" data-sw="laugh" data-v="of">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">¿Dónde está el que ríe?</span><span data-l="en">Where is the one who laughs?</span><span data-l="de">Wo steht, wer lacht?</span></h3>
+<div class="bk-tg" role="group"><button type="button" data-v="of" aria-pressed="true"><span data-l="es">Sátira moderna</span><span data-l="en">Modern satire</span><span data-l="de">Moderne Satire</span></button><button type="button" data-v="cv" aria-pressed="false"><span data-l="es">Risa carnavalesca</span><span data-l="en">Carnival laughter</span><span data-l="de">Karnevalslachen</span></button></div>
+<div class="bk-pair">
+<div>
+<svg class="bk-viz" id="bk-v-laugh" viewBox="0 0 400 300" role="img" aria-label="El satírico fuera del círculo o todos dentro">
+<defs><marker id="bkar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--pink-text)"/></marker></defs>
+<line class="fade arw" x1="92" y1="150" x2="196" y2="150" stroke="var(--pink-text)" stroke-width="2" marker-end="url(#bkar)"/>
+</svg>
+<p class="bk-cap"><span data-l="es">Punto rosa: quien ríe. Círculo: el mundo del que se ríe.</span><span data-l="en">Pink dot: the one who laughs. Circle: the world being laughed at.</span><span data-l="de">Rosa Punkt: wer lacht. Kreis: die Welt, über die gelacht wird.</span></p>
+</div>
+<div class="prose" style="margin:0">
+<p data-l="es"><strong>Sátira moderna:</strong> el satírico se coloca fuera de su objeto y se le opone. Su risa es solo negativa: señala, condena y no se incluye a sí mismo.</p>
+<p data-l="es"><strong>Risa carnavalesca:</strong> quien ríe forma parte del mundo del que se ríe. También él está incompleto y también él renace. Por eso esta risa no destruye: renueva.</p>
+<p data-l="en"><strong>Modern satire:</strong> the satirist stands outside the object and opposes it. The laughter is purely negative: it points, condemns and does not include itself.</p>
+<p data-l="en"><strong>Carnival laughter:</strong> the one who laughs is part of the world being laughed at. They too are unfinished, and they too are reborn. That is why this laughter does not destroy: it renews.</p>
+<p data-l="de"><strong>Moderne Satire:</strong> Der Satiriker stellt sich außerhalb seines Gegenstands und ihm entgegen. Sein Lachen ist rein negativ: Es zeigt, verurteilt und schließt sich selbst nicht ein.</p>
+<p data-l="de"><strong>Karnevalslachen:</strong> Wer lacht, gehört zu der Welt, über die gelacht wird. Auch er ist unvollendet, auch er wird neu geboren. Deshalb zerstört dieses Lachen nicht, es erneuert.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 06 ─────────────────────────────────────────── -->
+<section class="ch cg cg6" id="al-reves">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 06</span><span data-l="en">Ch. 06</span><span data-l="de">Kap. 06</span></span><h2><span data-l="es">El mundo al revés</span><span data-l="en">The world upside down</span><span data-l="de">Die verkehrte Welt</span></h2></div>
+<div class="prose">
+<p data-l="es">La segunda vida del carnaval se construye como una parodia de la vida ordinaria, como un <strong>«mundo al revés»</strong>. Su lenguaje se basa en la lógica de las cosas invertidas: permutaciones constantes de lo alto y lo bajo —lo que Bajtín llama «la rueda»—, del derecho y el revés, y toda clase de parodias, degradaciones, profanaciones, <strong>coronamientos y derrocamientos bufonescos</strong>. Pero esta parodia no es puramente negativa como la moderna: al negar, resucita y renueva.</p>
+<p data-l="en">Carnival’s second life is built as a parody of ordinary life, as a <strong>“world inside out”</strong>. Its language rests on the logic of inverted things: constant swaps of top and bottom —what Bakhtin calls “the wheel”—, of front and back, and all kinds of parodies, debasements, profanations, <strong>comic crownings and uncrownings</strong>. But this parody is not purely negative like the modern kind: in denying, it revives and renews.</p>
+<p data-l="de">Das zweite Leben des Karnevals ist als Parodie des gewöhnlichen Lebens gebaut, als <strong>„verkehrte Welt“</strong>. Seine Sprache beruht auf der Logik der umgekehrten Dinge: ständiger Tausch von Oben und Unten – Bachtin nennt es „das Rad“ –, von Vorder- und Rückseite, und Parodien, Erniedrigungen, Profanierungen aller Art, <strong>närrische Krönungen und Entthronungen</strong>. Doch diese Parodie ist nicht rein negativ wie die moderne: Indem sie verneint, erweckt und erneuert sie.</p>
+</div>
+<div class="bk-block">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">Haga girar la rueda</span><span data-l="en">Turn the wheel</span><span data-l="de">Drehen Sie das Rad</span></h3>
+<p class="bk-lead"><span data-l="es">Cada par está unido por un radio: lo que hoy está arriba, mañana estará abajo. Pulse el botón o cualquier palabra.</span><span data-l="en">Each pair is joined by a spoke: what is on top today will be at the bottom tomorrow. Press the button or any word.</span><span data-l="de">Jedes Paar ist durch eine Speiche verbunden: Was heute oben ist, ist morgen unten. Drücken Sie den Knopf oder ein beliebiges Wort.</span></p>
+<div class="bk-wheel-w">
+<div class="bk-ax">▲ <span data-l="es">Lo alto</span><span data-l="en">High</span><span data-l="de">Oben</span></div>
+<div class="bk-wheel" id="bk-wheel" data-up="h">
+<div class="sky"></div>
+<svg class="spk" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="none" stroke="var(--ink)" stroke-width=".4"/><g stroke="var(--ink)" stroke-width=".25" stroke-dasharray="1 1"><line x1="50" y1="1" x2="50" y2="99" transform="rotate(-78 50 50)"/><line x1="50" y1="1" x2="50" y2="99" transform="rotate(-50 50 50)"/><line x1="50" y1="1" x2="50" y2="99" transform="rotate(-22 50 50)"/><line x1="50" y1="1" x2="50" y2="99" transform="rotate(22 50 50)"/><line x1="50" y1="1" x2="50" y2="99" transform="rotate(50 50 50)"/><line x1="50" y1="1" x2="50" y2="99" transform="rotate(78 50 50)"/></g></svg>
+<button type="button" class="bk-wl h" style="--a:-78deg">Don Quijote</button>
+<button type="button" class="bk-wl l" style="--a:102deg">Sancho Panza</button>
+<button type="button" class="bk-wl h" style="--a:-50deg"><span data-l="es">Cuaresma</span><span data-l="en">Lent</span><span data-l="de">Fastenzeit</span></button>
+<button type="button" class="bk-wl l" style="--a:130deg"><span data-l="es">Carnestolendas</span><span data-l="en">Shrovetide</span><span data-l="de">Fastnacht</span></button>
+<button type="button" class="bk-wl h" style="--a:-22deg"><span data-l="es">Rey</span><span data-l="en">King</span><span data-l="de">König</span></button>
+<button type="button" class="bk-wl l" style="--a:158deg"><span data-l="es">Bufón</span><span data-l="en">Fool</span><span data-l="de">Narr</span></button>
+<button type="button" class="bk-wl h" style="--a:22deg"><span data-l="es">Cielo</span><span data-l="en">Heaven</span><span data-l="de">Himmel</span></button>
+<button type="button" class="bk-wl l" style="--a:202deg"><span data-l="es">Tierra</span><span data-l="en">Earth</span><span data-l="de">Erde</span></button>
+<button type="button" class="bk-wl h" style="--a:50deg"><span data-l="es">Cabeza</span><span data-l="en">Head</span><span data-l="de">Kopf</span></button>
+<button type="button" class="bk-wl l" style="--a:230deg"><span data-l="es">Vientre</span><span data-l="en">Belly</span><span data-l="de">Bauch</span></button>
+<button type="button" class="bk-wl h" style="--a:78deg"><span data-l="es">Salomón</span><span data-l="en">Solomon</span><span data-l="de">Salomo</span></button>
+<button type="button" class="bk-wl l" style="--a:258deg"><span data-l="es">Marcoul</span><span data-l="en">Marcolf</span><span data-l="de">Markolf</span></button>
+<div class="bk-hub"><span><span data-l="es">la<br>rueda</span><span data-l="en">the<br>wheel</span><span data-l="de">das<br>Rad</span></span></div>
+</div>
+<div class="bk-ax">▼ <span data-l="es">Lo bajo</span><span data-l="en">Low</span><span data-l="de">Unten</span></div>
+<div class="bk-wheel-ctl"><button type="button" class="bk-btn" id="bk-spin">↻ <span data-l="es">Girar la rueda</span><span data-l="en">Turn the wheel</span><span data-l="de">Rad drehen</span></button><span class="bk-wcount" aria-live="polite"></span></div>
+</div>
+<p class="bk-cap" style="text-align:center"><span data-l="es">Salomón y Marcoul: en un diálogo medieval muy popular, el bufón Marcoul responde a las máximas solemnes del rey con dichos sobre comer, beber y digerir.</span><span data-l="en">Solomon and Marcolf: in a hugely popular medieval dialogue, the fool Marcolf answers the king’s solemn maxims with sayings about eating, drinking and digesting.</span><span data-l="de">Salomo und Markolf: In einem sehr beliebten mittelalterlichen Dialog antwortet der Narr Markolf auf die feierlichen Sprüche des Königs mit Reden über Essen, Trinken und Verdauen.</span></p>
+</div>
+</section>
+
+<!-- 07 ─────────────────────────────────────────── -->
+<section class="ch cg cg1" id="grotesco">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 07</span><span data-l="en">Ch. 07</span><span data-l="de">Kap. 07</span></span><h2><span data-l="es">Realismo grotesco: degradar es sembrar</span><span data-l="en">Grotesque realism: to debase is to sow</span><span data-l="de">Grotesker Realismus: Erniedrigen heißt säen</span></h2></div>
+<div class="ch-split ch-split-fact">
+<div class="prose">
+<p data-l="es">Bajtín llama <strong>realismo grotesco</strong> al sistema de imágenes de la cultura cómica popular. En él, el principio material y corporal —comer, beber, el vientre, el sexo, el parto— no es algo privado ni vergonzoso: es universal, festivo y positivo. Su portador no es el individuo aislado, sino el pueblo, un cuerpo colectivo que crece y se renueva sin cesar.</p>
+<p data-l="es">Su rasgo principal es la <strong>degradación</strong>: trasladar al plano material y corporal lo elevado, espiritual y abstracto. Y lo alto y lo bajo tienen aquí un sentido topográfico. En el cosmos, lo alto es el cielo; lo bajo, la tierra, que es a la vez tumba y seno materno. En el cuerpo, lo alto es el rostro; lo bajo, el vientre y los órganos genitales. Rebajar es acercar a la tierra: <strong>enterrar y sembrar a la vez</strong>.</p>
+<p data-l="en">Bakhtin calls the image system of folk humour <strong>grotesque realism</strong>. In it, the material bodily principle —eating, drinking, the belly, sex, birth— is neither private nor shameful: it is universal, festive and positive. Its bearer is not the isolated individual but the people, a collective body that keeps growing and renewing itself.</p>
+<p data-l="en">Its main trait is <strong>degradation</strong>: bringing down to the material, bodily level everything high, spiritual and abstract. And high and low have a topographical meaning here. In the cosmos, high is heaven and low is the earth, which is both grave and womb. In the body, high is the face and low is the belly and the genitals. To debase is to bring close to the earth: <strong>to bury and to sow at once</strong>.</p>
+<p data-l="de">Bachtin nennt das Bildsystem der Lachkultur <strong>grotesken Realismus</strong>. Darin ist das materiell-leibliche Prinzip – Essen, Trinken, der Bauch, Sexualität, Geburt – weder privat noch schamhaft, sondern universal, festlich und positiv. Sein Träger ist nicht der vereinzelte Mensch, sondern das Volk, ein kollektiver Körper, der unaufhörlich wächst und sich erneuert.</p>
+<p data-l="de">Sein Hauptmerkmal ist die <strong>Erniedrigung</strong>: alles Hohe, Geistige und Abstrakte auf die materiell-leibliche Ebene zu holen. Oben und unten haben hier einen topografischen Sinn. Im Kosmos ist oben der Himmel, unten die Erde, Grab und Mutterschoß zugleich. Im Körper ist oben das Gesicht, unten Bauch und Geschlecht. Erniedrigen heißt der Erde nähern: <strong>begraben und säen zugleich</strong>.</p>
+</div>
+<aside class="ch-fact"><div class="cf-num">2</div><div class="cf-txt"><span data-l="es">sentidos de lo bajo: la tierra que traga (la tumba) y la tierra que da vida (el seno). Por eso la degradación es ambivalente.</span><span data-l="en">meanings of the low: the earth that swallows (the grave) and the earth that gives life (the womb). That is why degradation is ambivalent.</span><span data-l="de">Bedeutungen des Unten: die Erde, die verschlingt (das Grab), und die Erde, die Leben gibt (der Schoß). Deshalb ist die Erniedrigung ambivalent.</span></div></aside>
+</div>
+<div class="bk-block">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">La topografía de lo alto y lo bajo</span><span data-l="en">The topography of high and low</span><span data-l="de">Die Topografie von Oben und Unten</span></h3>
+<p class="bk-lead"><span data-l="es">Degrade una corona y siga su recorrido: lo que baja a la tierra no desaparece, germina.</span><span data-l="en">Debase a crown and follow its path: what goes down into the earth does not vanish, it germinates.</span><span data-l="de">Erniedrigen Sie eine Krone und verfolgen Sie ihren Weg: Was in die Erde sinkt, verschwindet nicht, es keimt.</span></p>
+<div class="bk-topo" id="bk-topo" data-st="0">
+<div class="bk-col"><h4><span data-l="es">Cósmico</span><span data-l="en">Cosmic</span><span data-l="de">Kosmisch</span></h4><div class="hi"><span data-l="es">Cielo</span><span data-l="en">Heaven</span><span data-l="de">Himmel</span></div><div class="mid" aria-hidden="true"></div><div class="lo"><span data-l="es">Tierra</span><span data-l="en">Earth</span><span data-l="de">Erde</span><small><span data-l="es">tumba y seno materno</span><span data-l="en">grave and womb</span><span data-l="de">Grab und Mutterschoß</span></small></div></div>
+<div class="bk-axis" aria-hidden="true">
+<svg class="bk-tok" viewBox="0 0 46 46"><path d="M5 34 L8 12 L17 22 L23 8 L29 22 L38 12 L41 34 Z" fill="var(--amber)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><rect x="5" y="34" width="36" height="6" rx="1" fill="var(--amber)" stroke="var(--ink)" stroke-width="2"/></svg>
+<div class="bk-seed"></div>
+<svg class="bk-sprout" viewBox="0 0 120 200" preserveAspectRatio="xMidYMax meet"><path d="M60 200 C60 150 56 110 60 30"/><path class="lf" d="M59 120 C40 110 30 95 26 80 C44 84 56 98 59 120Z"/><path class="lf" d="M61 90 C78 82 88 66 92 52 C74 56 63 70 61 90Z"/><g class="fl"><circle cx="60" cy="18" r="8"/><circle cx="48" cy="22" r="7"/><circle cx="72" cy="22" r="7"/><circle cx="53" cy="9" r="7"/><circle cx="67" cy="9" r="7"/><circle cx="60" cy="16" r="5" fill="var(--amber)"/></g></svg>
+</div>
+<div class="bk-col"><h4><span data-l="es">Corporal</span><span data-l="en">Bodily</span><span data-l="de">Leiblich</span></h4><div class="hi"><span data-l="es">Rostro, cabeza</span><span data-l="en">Face, head</span><span data-l="de">Gesicht, Kopf</span></div><div class="mid" aria-hidden="true"></div><div class="lo"><span data-l="es">Vientre, sexo, trasero</span><span data-l="en">Belly, genitals, bottom</span><span data-l="de">Bauch, Geschlecht, Hintern</span><small><span data-l="es">comer, parir, morir</span><span data-l="en">eating, giving birth, dying</span><span data-l="de">essen, gebären, sterben</span></small></div></div>
+</div>
+<ol class="bk-steps" id="bk-steps">
+<li><b><span data-l="es">Rebajar</span><span data-l="en">Bring down</span><span data-l="de">Herabholen</span></b><span data-l="es">Lo alto se acerca a la tierra.</span><span data-l="en">The high comes close to the earth.</span><span data-l="de">Das Hohe nähert sich der Erde.</span></li>
+<li><b><span data-l="es">Amortajar</span><span data-l="en">Bury</span><span data-l="de">Begraben</span></b><span data-l="es">La tierra-tumba lo absorbe.</span><span data-l="en">The earth-as-grave absorbs it.</span><span data-l="de">Die Erde als Grab nimmt es auf.</span></li>
+<li><b><span data-l="es">Sembrar</span><span data-l="en">Sow</span><span data-l="de">Säen</span></b><span data-l="es">La tierra-seno lo concibe.</span><span data-l="en">The earth-as-womb conceives it.</span><span data-l="de">Die Erde als Schoß empfängt es.</span></li>
+<li><b><span data-l="es">Renacer</span><span data-l="en">Be reborn</span><span data-l="de">Neu geboren werden</span></b><span data-l="es">Nace algo nuevo, «superior».</span><span data-l="en">Something new, “higher”, is born.</span><span data-l="de">Etwas Neues, „Höheres“ entsteht.</span></li>
+</ol>
+<button type="button" class="bk-btn" id="bk-deg">↓ <span data-l="es">Degradar</span><span data-l="en">Debase</span><span data-l="de">Erniedrigen</span></button>
+</div>
+<div class="bk-block">
+<span class="bk-k"><span data-l="es">Ejemplo</span><span data-l="en">Example</span><span data-l="de">Beispiel</span></span>
+<h3 class="bk-h"><span data-l="es">La panza de Sancho</span><span data-l="en">Sancho’s belly</span><span data-l="de">Sanchos Bauch</span></h3>
+<div class="prose" style="margin:0">
+<p data-l="es">Bajtín lee a Cervantes con esta clave. La panza, el apetito y la sed de Sancho son todavía profundamente carnavalescos: él es la «alegre tumba corporal» abierta para recibir el idealismo abstracto de Don Quijote, que necesita morir para renacer más grande. Molinos que son gigantes, ventas que son castillos, sangre que resulta ser vino: un carnaval grotesco que convierte el combate en cocina y banquete. Pero en Cervantes ya empieza la crisis: los cuerpos y las cosas se vuelven privados, se empequeñecen y pierden su fuerza regeneradora.</p>
+<p data-l="en">Bakhtin reads Cervantes in this key. Sancho’s belly, appetite and thirst are still deeply carnivalesque: he is the “joyful bodily grave” opened to receive Don Quixote’s abstract idealism, which has to die in order to be reborn greater. Windmills that are giants, inns that are castles, blood that turns out to be wine: a grotesque carnival that turns combat into kitchen and banquet. But the crisis has already begun in Cervantes: bodies and things become private, shrink and lose their regenerating power.</p>
+<p data-l="de">Bachtin liest Cervantes mit diesem Schlüssel. Sanchos Bauch, Hunger und Durst sind noch zutiefst karnevalesk: Er ist das „fröhliche leibliche Grab“, das sich öffnet, um Don Quijotes abstrakten Idealismus aufzunehmen, der sterben muss, um größer wiedergeboren zu werden. Windmühlen, die Riesen sind, Schenken, die Burgen sind, Blut, das sich als Wein erweist: ein grotesker Karneval, der den Kampf in Küche und Festmahl verwandelt. Doch schon bei Cervantes beginnt die Krise: Körper und Dinge werden privat, schrumpfen und verlieren ihre erneuernde Kraft.</p>
+</div>
+</div>
+</section>
+
+<!-- 08 ─────────────────────────────────────────── -->
+<section class="ch cg cg2" id="cuerpo">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 08</span><span data-l="en">Ch. 08</span><span data-l="de">Kap. 08</span></span><h2><span data-l="es">Dos cánones del cuerpo</span><span data-l="en">Two canons of the body</span><span data-l="de">Zwei Kanons des Körpers</span></h2></div>
+<div class="prose">
+<p data-l="es">En el museo del Ermitage hay unas figuras de terracota de Kerch: ancianas embarazadas que ríen. Para Bajtín resumen la concepción grotesca del cuerpo: «la muerte encinta», un cuerpo viejo y uno que aún no ha nacido, fundidos en uno solo. Nada en ellas es perfecto ni acabado. Frente a esta imagen está el <strong>canon clásico</strong>, base de la estética del Renacimiento y de la época moderna: un cuerpo acabado, cerrado y aislado, que al ojo clásico le hace ver el grotesco como monstruoso. Bajtín no quiere poner un canon por encima del otro, sino entender la lógica propia del grotesco.</p>
+<p data-l="en">The Hermitage Museum holds terracotta figurines from Kerch: pregnant old women who laugh. For Bakhtin they sum up the grotesque concept of the body: “pregnant death”, an old body and one not yet born, fused into one. Nothing in them is perfect or finished. Facing this image stands the <strong>classical canon</strong>, the basis of Renaissance and modern aesthetics: a finished, closed and isolated body, which makes the grotesque look monstrous to the classical eye. Bakhtin does not want to rank one canon above the other, but to understand the grotesque on its own terms.</p>
+<p data-l="de">In der Eremitage befinden sich Terrakottafiguren aus Kertsch: schwangere alte Frauen, die lachen. Für Bachtin fassen sie die groteske Auffassung des Körpers zusammen: „der schwangere Tod“, ein alter Körper und einer, der noch nicht geboren ist, zu einem verschmolzen. Nichts an ihnen ist vollkommen oder abgeschlossen. Diesem Bild steht der <strong>klassische Kanon</strong> gegenüber, Grundlage der Ästhetik der Renaissance und der Neuzeit: ein fertiger, geschlossener, vereinzelter Körper, durch den das Groteske dem klassischen Blick monströs erscheint. Bachtin will keinen Kanon über den anderen stellen, sondern die eigene Logik des Grotesken verstehen.</p>
+</div>
+<div class="bk-block bk-sw" data-sw="body" data-v="gr">
+<span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
+<h3 class="bk-h"><span data-l="es">Compare los dos cuerpos</span><span data-l="en">Compare the two bodies</span><span data-l="de">Vergleichen Sie die beiden Körper</span></h3>
+<div class="bk-tg" role="group"><button type="button" data-v="cl" aria-pressed="false"><span data-l="es">Canon clásico</span><span data-l="en">Classical canon</span><span data-l="de">Klassischer Kanon</span></button><button type="button" data-v="gr" aria-pressed="true"><span data-l="es">Cuerpo grotesco</span><span data-l="en">Grotesque body</span><span data-l="de">Grotesker Körper</span></button></div>
+<div class="bk-pair">
+<div class="bk-body">
+<svg class="bk-viz" viewBox="0 0 240 320" role="img" aria-label="Figura clásica cerrada o figura grotesca abierta">
+<g class="g-cl">
+<rect class="frm" x="58" y="14" width="124" height="292" rx="4"/>
+<circle class="stone" cx="120" cy="56" r="22"/>
+<path class="stone" d="M98 86 Q120 78 142 86 L148 176 Q120 186 92 176 Z"/>
+<path class="ink" d="M98 92 L84 164 M142 92 L156 164" style="stroke-width:9"/>
+<path class="stone" d="M98 178 L104 270 L117 270 L119 184 Z"/>
+<path class="stone" d="M142 178 L136 270 L123 270 L121 184 Z"/>
+<rect class="stone" x="84" y="272" width="72" height="18" rx="2"/>
+</g>
+<g class="g-gr">
+<path class="root" d="M0 292 H240"/>
+<path class="root" d="M96 286 C90 300 78 306 66 312 M98 288 C100 302 96 310 92 318 M146 286 C152 300 166 306 178 312 M144 288 C142 302 148 312 150 318"/>
+<path class="leaf" d="M26 292 C22 276 26 266 34 258 C36 270 34 282 26 292Z"/><path class="leaf" d="M210 292 C214 276 210 266 202 258 C200 270 202 282 210 292Z"/>
+<path class="flesh" d="M90 228 L84 286 L104 288 L108 236 Z"/><path class="flesh" d="M150 228 L156 286 L136 288 L132 236 Z"/>
+<ellipse class="flesh" cx="120" cy="186" rx="70" ry="62"/>
+<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:12;stroke:var(--ink)"/>
+<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:8;stroke:oklch(0.8 0.09 40)"/>
+<circle class="flesh" cx="120" cy="84" r="32"/>
+<path class="flesh" d="M116 76 C136 74 156 88 148 98 C140 104 126 98 120 92 Z"/>
+<ellipse cx="120" cy="104" rx="14" ry="9" fill="var(--ink)"/>
+<circle cx="106" cy="72" r="4" fill="var(--ink)"/><circle cx="134" cy="70" r="4" fill="var(--ink)"/>
+<circle class="baby" cx="168" cy="206" r="16"/><circle cx="163" cy="203" r="2" fill="var(--ink)"/><circle cx="173" cy="203" r="2" fill="var(--ink)"/><path d="M163 212 q5 4 10 0" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="120" cy="190" r="4" fill="var(--ink)"/>
+</g>
+</svg>
+<p class="bk-cap"><span data-l="es">Esquema didáctico, no una obra histórica: el cuerpo clásico, cerrado en su marco; el grotesco, abierto, con otro cuerpo naciendo y raíces que se hunden en la tierra.</span><span data-l="en">A teaching sketch, not a historical artwork: the classical body, closed in its frame; the grotesque one, open, with another body being born and roots sinking into the earth.</span><span data-l="de">Didaktische Skizze, kein historisches Werk: der klassische Körper, geschlossen in seinem Rahmen; der groteske, offen, mit einem weiteren Körper, der geboren wird, und Wurzeln, die in die Erde reichen.</span></p>
+</div>
+<div class="bk-cmp">
+<div class="bk-row hd"><span></span><span class="a"><span data-l="es">Canon clásico</span><span data-l="en">Classical</span><span data-l="de">Klassisch</span></span><span class="b"><span data-l="es">Grotesco</span><span data-l="en">Grotesque</span><span data-l="de">Grotesk</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Forma</span><span data-l="en">Form</span><span data-l="de">Form</span></span><span class="a"><span data-l="es">Acabado, perfecto</span><span data-l="en">Finished, perfect</span><span data-l="de">Fertig, vollkommen</span></span><span class="b"><span data-l="es">Inacabado, siempre en crecimiento</span><span data-l="en">Unfinished, always growing</span><span data-l="de">Unfertig, stets im Wachsen</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Límites</span><span data-l="en">Limits</span><span data-l="de">Grenzen</span></span><span class="a"><span data-l="es">Cerrado; orificios tapados</span><span data-l="en">Closed; orifices sealed</span><span data-l="de">Geschlossen; Öffnungen verdeckt</span></span><span class="b"><span data-l="es">Abierto: boca, nariz, vientre, sexo</span><span data-l="en">Open: mouth, nose, belly, genitals</span><span data-l="de">Offen: Mund, Nase, Bauch, Geschlecht</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Mundo</span><span data-l="en">World</span><span data-l="de">Welt</span></span><span class="a"><span data-l="es">Aislado de los demás cuerpos</span><span data-l="en">Isolated from other bodies</span><span data-l="de">Getrennt von anderen Körpern</span></span><span class="b"><span data-l="es">Mezclado con animales, cosas y cosmos</span><span data-l="en">Mixed with animals, things and cosmos</span><span data-l="de">Vermischt mit Tieren, Dingen, Kosmos</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Edad</span><span data-l="en">Age</span><span data-l="de">Alter</span></span><span class="a"><span data-l="es">Madurez, lejos de cuna y tumba</span><span data-l="en">Maturity, far from cradle and grave</span><span data-l="de">Reife, fern von Wiege und Grab</span></span><span class="b"><span data-l="es">Infancia y vejez: nacer y morir</span><span data-l="en">Infancy and old age: birth and death</span><span data-l="de">Kindheit und Alter: Geburt und Tod</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Actos</span><span data-l="en">Acts</span><span data-l="de">Akte</span></span><span class="a"><span data-l="es">Hacia fuera, con fronteras claras</span><span data-l="en">Outward, with clear borders</span><span data-l="de">Nach außen, mit klaren Grenzen</span></span><span class="b"><span data-l="es">Comer, beber, parir, agonizar</span><span data-l="en">Eating, drinking, giving birth, dying</span><span data-l="de">Essen, Trinken, Gebären, Sterben</span></span></div>
+<div class="bk-row"><span class="t"><span data-l="es">Sujeto</span><span data-l="en">Subject</span><span data-l="de">Subjekt</span></span><span class="a"><span data-l="es">Un individuo</span><span data-l="en">One individual</span><span data-l="de">Ein Individuum</span></span><span class="b"><span data-l="es">Dos cuerpos en uno; el cuerpo del pueblo</span><span data-l="en">Two bodies in one; the people’s body</span><span data-l="de">Zwei Körper in einem; der Volkskörper</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 09 ─────────────────────────────────────────── -->
+<section class="ch cg cg3" id="historia">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 09</span><span data-l="en">Ch. 09</span><span data-l="de">Kap. 09</span></span><h2><span data-l="es">Breve historia de lo grotesco</span><span data-l="en">A short history of the grotesque</span><span data-l="de">Kurze Geschichte des Grotesken</span></h2></div>
+<div class="prose">
+<p data-l="es">La palabra «grotesco» es renacentista, pero lo que designa es mucho más antiguo. En la introducción, Bajtín traza su historia como la de un vínculo que se va perdiendo: el de las imágenes grotescas con la plaza pública y la fiesta popular. Recorra las épocas; la barra indica, de forma esquemática, la fuerza de ese vínculo según su relato.</p>
+<p data-l="en">The word “grotesque” comes from the Renaissance, but what it names is far older. In the introduction, Bakhtin tells its history as that of a bond gradually lost: the bond between grotesque images and the public square and folk feast. Move through the periods; the bar shows, schematically, how strong that bond is in his account.</p>
+<p data-l="de">Das Wort „grotesk“ stammt aus der Renaissance, doch was es bezeichnet, ist viel älter. In der Einleitung erzählt Bachtin seine Geschichte als die einer Bindung, die allmählich verloren geht: der Bindung grotesker Bilder an den öffentlichen Platz und das Volksfest. Gehen Sie die Epochen durch; der Balken zeigt schematisch, wie stark diese Bindung in seiner Darstellung ist.</p>
+</div>
+<div class="bk-block">
+<span class="bk-k"><span data-l="es">Línea de tiempo</span><span data-l="en">Timeline</span><span data-l="de">Zeitleiste</span></span>
+<div class="bk-tl" role="tablist" id="bk-tl">
+<button type="button" role="tab" aria-selected="true"><span class="y"><span data-l="es">Antigüedad</span><span data-l="en">Antiquity</span><span data-l="de">Antike</span></span><span class="t"><span data-l="es">Saturnales</span><span data-l="en">Saturnalia</span><span data-l="de">Saturnalien</span></span></button>
+<button type="button" role="tab" aria-selected="false"><span class="y"><span data-l="es">Edad Media</span><span data-l="en">Middle Ages</span><span data-l="de">Mittelalter</span></span><span class="t"><span data-l="es">La plaza</span><span data-l="en">The square</span><span data-l="de">Der Platz</span></span></button>
+<button type="button" role="tab" aria-selected="false"><span class="y"><span data-l="es">Renacimiento</span><span data-l="en">Renaissance</span><span data-l="de">Renaissance</span></span><span class="t">Rabelais</span></button>
+<button type="button" role="tab" aria-selected="false"><span class="y"><span data-l="es">Siglos XVII–XVIII</span><span data-l="en">17th–18th c.</span><span data-l="de">17.–18. Jh.</span></span><span class="t"><span data-l="es">La reducción</span><span data-l="en">The narrowing</span><span data-l="de">Die Verengung</span></span></button>
+<button type="button" role="tab" aria-selected="false"><span class="y"><span data-l="es">Romanticismo</span><span data-l="en">Romanticism</span><span data-l="de">Romantik</span></span><span class="t"><span data-l="es">Grotesco de cámara</span><span data-l="en">Chamber grotesque</span><span data-l="de">Kammergroteske</span></span></button>
+<button type="button" role="tab" aria-selected="false"><span class="y"><span data-l="es">Siglo XX</span><span data-l="en">20th c.</span><span data-l="de">20. Jh.</span></span><span class="t"><span data-l="es">Dos líneas</span><span data-l="en">Two lines</span><span data-l="de">Zwei Linien</span></span></button>
+</div>
+<div class="bk-tlp on" role="tabpanel"><div><div class="bk-meter" style="--m:70%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">En las culturas más antiguas, los cultos serios convivían con cultos cómicos que se burlaban de los dioses, y ambos eran igual de sagrados. Con el Estado y las clases sociales, lo cómico pasa a ser no oficial. Las saturnales romanas se vivían como un regreso temporal a la edad de oro de Saturno; en el triunfo romano se celebraba y a la vez se escarnecía al vencedor.</p><p data-l="en">In the oldest cultures, serious cults coexisted with comic cults that mocked the gods, and both were equally sacred. With the state and social classes, the comic becomes unofficial. The Roman Saturnalia were lived as a temporary return to Saturn’s golden age; in the Roman triumph the victor was both celebrated and derided.</p><p data-l="de">In den ältesten Kulturen bestanden neben ernsten Kulten komische Kulte, die die Götter verspotteten, und beide waren gleichermaßen heilig. Mit Staat und Klassen wird das Komische inoffiziell. Die römischen Saturnalien wurden als zeitweilige Rückkehr in das Goldene Zeitalter Saturns erlebt; beim römischen Triumph wurde der Sieger gefeiert und zugleich verhöhnt.</p></div><ul><li><span data-l="es">Risa ritual y dobles paródicos de los héroes</span><span data-l="en">Ritual laughter and parodic doubles of heroes</span><span data-l="de">Rituelles Lachen und parodistische Doppelgänger der Helden</span></li><li><span data-l="es">Drama satírico, comedia ática, mimos</span><span data-l="en">Satyr play, Attic comedy, mimes</span><span data-l="de">Satyrspiel, attische Komödie, Mimen</span></li><li><span data-l="es">Terracotas de Kerch</span><span data-l="en">Kerch terracottas</span><span data-l="de">Terrakotten aus Kertsch</span></li></ul></div>
+<div class="bk-tlp" role="tabpanel"><div><div class="bk-meter" style="--m:100%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">El realismo grotesco alcanza su pleno desarrollo en la cultura cómica popular medieval. Carnavales, fiestas de los bobos, risa pascual y parodia sacra forman una segunda vida junto a la oficial. Hasta las catedrales se llenan de motivos grotescos en sus relieves y frescos.</p><p data-l="en">Grotesque realism reaches its full development in medieval folk humour. Carnivals, feasts of fools, Easter laughter and sacred parody form a second life alongside the official one. Even cathedrals fill with grotesque motifs in their reliefs and frescoes.</p><p data-l="de">Der groteske Realismus entfaltet sich voll in der mittelalterlichen Lachkultur. Karnevale, Narrenfeste, Osterlachen und Sakralparodie bilden ein zweites Leben neben dem offiziellen. Selbst Kathedralen füllen sich mit grotesken Motiven in Reliefs und Fresken.</p></div><ul><li>Coena Cypriani</li><li><span data-l="es">Diabluras en los misterios</span><span data-l="en">Devilries in mystery plays</span><span data-l="de">Teufelsszenen in Mysterienspielen</span></li><li>Adam de la Halle, <em>Le Jeu de la feuillée</em></li></ul></div>
+<div class="bk-tlp" role="tabpanel"><div><div class="bk-meter" style="--m:92%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">La cultura cómica popular entra en la gran literatura: Rabelais es su «enciclopedia», y Cervantes, Shakespeare, Erasmo o Quevedo usan su lengua. A finales del siglo XV, excavaciones en Roma sacan a la luz una pintura ornamental desconocida en la que plantas, animales y personas se transforman unos en otros; por las grutas donde se halló se la llama <em>grottesca</em>. Rafael y sus alumnos la imitan en el Vaticano.</p><p data-l="en">Folk humour enters great literature: Rabelais is its “encyclopaedia”, and Cervantes, Shakespeare, Erasmus and Quevedo use its language. At the end of the 15th century, excavations in Rome unearth an unknown kind of ornamental painting in which plants, animals and humans turn into one another; after the grottoes where it was found it is called <em>grottesca</em>. Raphael and his pupils imitate it in the Vatican.</p><p data-l="de">Die Lachkultur dringt in die große Literatur ein: Rabelais ist ihre „Enzyklopädie“, und Cervantes, Shakespeare, Erasmus oder Quevedo sprechen ihre Sprache. Ende des 15. Jahrhunderts bringen Ausgrabungen in Rom eine unbekannte Ornamentmalerei ans Licht, in der Pflanzen, Tiere und Menschen ineinander übergehen; nach den Grotten, in denen man sie fand, heißt sie <em>grottesca</em>. Raffael und seine Schüler ahmen sie im Vatikan nach.</p></div><ul><li><span data-l="es">Nace la palabra «grotesco»</span><span data-l="en">The word “grotesque” is born</span><span data-l="de">Das Wort „grotesk“ entsteht</span></li><li><span data-l="es">Bosco y Brueghel el Viejo</span><span data-l="en">Bosch and Bruegel the Elder</span><span data-l="de">Bosch und Bruegel der Ältere</span></li><li><span data-l="es">Vasari lo condena siguiendo a Vitruvio</span><span data-l="en">Vasari condemns it, following Vitruvius</span><span data-l="de">Vasari verurteilt es nach Vitruv</span></li></ul></div>
+<div class="bk-tlp" role="tabpanel"><div><div class="bk-meter" style="--m:45%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">Reina el canon clásico. Desde mediados del siglo XVII la fiesta popular se reduce: por un lado se estatiza y se vuelve gala; por otro se privatiza y se recluye en el hogar. El grotesco sobrevive sobre todo como tradición literaria, en la commedia dell’arte, Molière, Swift, Voltaire o Diderot. En 1761 Justus Möser hace hablar a Arlequín en defensa de lo grotesco-cómico, y en 1788 Flögel publica su <em>Historia de lo cómico-grotesco</em>.</p><p data-l="en">The classical canon reigns. From the mid-17th century the folk feast shrinks: on one side it is taken over by the state and becomes a gala; on the other it is privatised and confined to the home. The grotesque survives mainly as a literary tradition, in the commedia dell’arte, Molière, Swift, Voltaire or Diderot. In 1761 Justus Möser has Harlequin speak in defence of the comic grotesque, and in 1788 Flögel publishes his <em>History of the Comic Grotesque</em>.</p><p data-l="de">Der klassische Kanon herrscht. Seit Mitte des 17. Jahrhunderts schrumpft das Volksfest: Einerseits wird es verstaatlicht und zur Gala, andererseits privatisiert und ins Haus verbannt. Das Groteske überlebt vor allem als literarische Tradition, in der Commedia dell’arte, bei Molière, Swift, Voltaire oder Diderot. 1761 lässt Justus Möser Harlekin zur Verteidigung des Grotesk-Komischen sprechen, und 1788 veröffentlicht Flögel seine <em>Geschichte des Groteskekomischen</em>.</p></div><ul><li><span data-l="es">La fiesta se vuelve gala o asunto doméstico</span><span data-l="en">The feast becomes a gala or a domestic matter</span><span data-l="de">Das Fest wird Gala oder Privatsache</span></li><li><span data-l="es">Gottsched quiere echar a Arlequín de la escena; Lessing lo defiende</span><span data-l="en">Gottsched wants Harlequin off the stage; Lessing defends him</span><span data-l="de">Gottsched will Harlekin von der Bühne vertreiben; Lessing verteidigt ihn</span></li></ul></div>
+<div class="bk-tlp" role="tabpanel"><div><div class="bk-meter" style="--m:25%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">El grotesco resucita, pero cambia de sentido: expresa una visión subjetiva e individual. Bajtín lo llama un <strong>«grotesco de cámara»</strong>, un carnaval que el individuo vive a solas, consciente de su aislamiento. La risa se atenúa en humor, ironía y sarcasmo, y el mundo se vuelve terrible y ajeno. Aun así, los románticos buscaron las raíces populares del grotesco y descubrieron la profundidad del individuo.</p><p data-l="en">The grotesque comes back to life but changes its meaning: it now expresses a subjective, individual vision. Bakhtin calls it a <strong>“chamber grotesque”</strong>, a carnival the individual experiences alone, aware of their isolation. Laughter fades into humour, irony and sarcasm, and the world becomes terrible and alien. Even so, the Romantics looked for the folk roots of the grotesque and discovered the depth of the individual.</p><p data-l="de">Das Groteske lebt wieder auf, ändert aber seinen Sinn: Es drückt nun eine subjektive, individuelle Sicht aus. Bachtin nennt es eine <strong>„Kammergroteske“</strong>, einen Karneval, den der Einzelne allein erlebt, im Bewusstsein seiner Vereinzelung. Das Lachen verblasst zu Humor, Ironie und Sarkasmus, und die Welt wird schrecklich und fremd. Dennoch suchten die Romantiker die volkstümlichen Wurzeln des Grotesken und entdeckten die Tiefe des Individuums.</p></div><ul><li>Sterne, <em>Tristram Shandy</em></li><li>Hoffmann, Jean Paul, <em>Nachtwachen</em> (Bonaventura, 1804)</li><li>Victor Hugo, <span data-l="es">prólogo a</span><span data-l="en">preface to</span><span data-l="de">Vorwort zu</span> <em>Cromwell</em></li></ul></div>
+<div class="bk-tlp" role="tabpanel"><div><div class="bk-meter" style="--m:35%"><span data-l="es">Vínculo con la plaza</span><span data-l="en">Bond with the square</span><span data-l="de">Bindung an den Platz</span><i></i></div><p data-l="es">Un nuevo renacimiento del grotesco con dos líneas. La <strong>modernista</strong> (Jarry, surrealistas, expresionistas) prolonga el grotesco romántico; su teórico es Wolfgang Kayser, para quien lo grotesco es «el mundo vuelto extraño». La <strong>realista</strong> (Thomas Mann, Brecht, Neruda) continúa la tradición del realismo grotesco y de la cultura popular. Bajtín discute a Kayser: sin la risa regeneradora y sin el cuerpo, su teoría solo explica una parte de la historia.</p><p data-l="en">A new revival of the grotesque, along two lines. The <strong>modernist</strong> one (Jarry, the Surrealists, the Expressionists) extends the Romantic grotesque; its theorist is Wolfgang Kayser, for whom the grotesque is “the estranged world”. The <strong>realist</strong> one (Thomas Mann, Brecht, Neruda) continues the tradition of grotesque realism and folk culture. Bakhtin argues against Kayser: without regenerating laughter and without the body, his theory explains only part of the story.</p><p data-l="de">Eine neue Wiedergeburt des Grotesken in zwei Linien. Die <strong>modernistische</strong> (Jarry, Surrealisten, Expressionisten) setzt die romantische Groteske fort; ihr Theoretiker ist Wolfgang Kayser, für den das Groteske „die entfremdete Welt“ ist. Die <strong>realistische</strong> (Thomas Mann, Brecht, Neruda) führt die Tradition des grotesken Realismus und der Volkskultur weiter. Bachtin widerspricht Kayser: Ohne erneuerndes Lachen und ohne Körper erklärt seine Theorie nur einen Teil der Geschichte.</p></div><ul><li>Kayser, <em>Das Groteske in Malerei und Dichtung</em> (1957)</li><li><span data-l="es">Línea modernista: lo extraño, el «ello»</span><span data-l="en">Modernist line: the uncanny, the “it”</span><span data-l="de">Modernistische Linie: das Fremde, das „Es“</span></li><li><span data-l="es">Línea realista: la herencia carnavalesca</span><span data-l="en">Realist line: the carnival heritage</span><span data-l="de">Realistische Linie: das karnevaleske Erbe</span></li></ul></div>
+</div>
+</section>
+
+<!-- 10 ─────────────────────────────────────────── -->
+<section class="ch cg cg4" id="romantico">
+<div class="ch-head"><span class="n"><span data-l="es">Cap. 10</span><span data-l="en">Ch. 10</span><span data-l="de">Kap. 10</span></span><h2><span data-l="es">Grotesco popular y grotesco romántico</span><span data-l="en">Folk and Romantic grotesque</span><span data-l="de">Volkstümliches und romantisches Groteskes</span></h2></div>
+<div class="prose">
+<p data-l="es">Los mismos temas atraviesan los dos grotescos, pero cambian de signo. Bajtín reconoce que su comparación es «polémica»: quiere mostrar qué se pierde cuando lo grotesco se separa de la plaza. Elija un tema.</p>
+<p data-l="en">The same themes run through both kinds of grotesque, but their sign changes. Bakhtin admits that his comparison is “polemical”: he wants to show what is lost when the grotesque is cut off from the square. Choose a theme.</p>
+<p data-l="de">Dieselben Themen durchziehen beide Arten des Grotesken, doch ihr Vorzeichen ändert sich. Bachtin räumt ein, dass sein Vergleich „polemisch“ ist: Er will zeigen, was verloren geht, wenn sich das Groteske vom Platz löst. Wählen Sie ein Thema.</p>
+</div>
+<div class="bk-block">
+<div class="bk-tabs" role="tablist" id="bk-tabs">
+<button type="button" role="tab" aria-selected="true"><span data-l="es">Risa</span><span data-l="en">Laughter</span><span data-l="de">Lachen</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Lo terrible</span><span data-l="en">The terrible</span><span data-l="de">Das Schreckliche</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Locura</span><span data-l="en">Madness</span><span data-l="de">Wahnsinn</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Máscara</span><span data-l="en">Mask</span><span data-l="de">Maske</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Marionetas</span><span data-l="en">Puppets</span><span data-l="de">Marionetten</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Diablo</span><span data-l="en">Devil</span><span data-l="de">Teufel</span></button>
+<button type="button" role="tab" aria-selected="false"><span data-l="es">Noche y día</span><span data-l="en">Night and day</span><span data-l="de">Nacht und Tag</span></button>
+</div>
+<div class="bk-vs on" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">Una risa alegre, festiva y regeneradora, que lo abarca todo.</span><span data-l="en">A joyful, festive, regenerating laughter that embraces everything.</span><span data-l="de">Ein fröhliches, festliches, erneuerndes Lachen, das alles umfasst.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">La risa se atenúa en humor, ironía y sarcasmo; pierde su fuerza regeneradora.</span><span data-l="en">Laughter fades into humour, irony and sarcasm; it loses its regenerating force.</span><span data-l="de">Das Lachen verblasst zu Humor, Ironie und Sarkasmus und verliert seine erneuernde Kraft.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">Lo terrible se vuelve un «espantapájaros cómico» vencido por la risa. Rabelais no deja ni un rastro de miedo.</span><span data-l="en">The terrible becomes a “comic scarecrow” defeated by laughter. Rabelais leaves no trace of fear.</span><span data-l="de">Das Schreckliche wird zur „komischen Vogelscheuche“, die das Lachen besiegt. Bei Rabelais bleibt keine Spur von Angst.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">El mundo se vuelve terrible y ajeno; las imágenes buscan asustar al lector.</span><span data-l="en">The world becomes terrible and alien; the images aim to frighten the reader.</span><span data-l="de">Die Welt wird schrecklich und fremd; die Bilder wollen den Leser erschrecken.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">Una locura festiva: parodia feliz de la seriedad y de la «verdad» oficiales, para mirar el mundo con otros ojos.</span><span data-l="en">A festive madness: a happy parody of official seriousness and “truth”, a way to see the world with new eyes.</span><span data-l="de">Ein festlicher Wahnsinn: fröhliche Parodie offizieller Ernsthaftigkeit und „Wahrheit“, um die Welt mit anderen Augen zu sehen.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">La locura adquiere acentos sombríos y trágicos: la del individuo aislado.</span><span data-l="en">Madness takes on gloomy, tragic tones: that of the isolated individual.</span><span data-l="de">Der Wahnsinn bekommt düstere, tragische Töne: der des vereinzelten Individuums.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">La máscara expresa la alegría del cambio y las metamorfosis; niega que uno coincida para siempre consigo mismo. Cubre la naturaleza inagotable de la vida.</span><span data-l="en">The mask expresses the joy of change and metamorphosis; it denies that anyone coincides with themselves for ever. It covers the inexhaustible nature of life.</span><span data-l="de">Die Maske drückt die Freude an Wandel und Verwandlung aus; sie verneint, dass jemand für immer mit sich selbst übereinstimmt. Sie bedeckt die unerschöpfliche Natur des Lebens.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">La máscara disimula, encubre y engaña; detrás suele esconder un vacío, la nada.</span><span data-l="en">The mask conceals, hides and deceives; behind it there is often a void, nothingness.</span><span data-l="de">Die Maske verbirgt, verhüllt und täuscht; dahinter steckt oft eine Leere, das Nichts.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">Las marionetas existen, pero la idea de una fuerza oculta que maneja a los hombres le es totalmente ajena.</span><span data-l="en">Puppets exist, but the idea of a hidden force pulling people’s strings is entirely foreign to it.</span><span data-l="de">Marionetten gibt es, doch die Vorstellung einer verborgenen Macht, die die Menschen lenkt, ist ihm völlig fremd.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">Una fuerza sobrehumana y desconocida convierte a las personas en marionetas: la «tragedia de la marioneta».</span><span data-l="en">A superhuman, unknown force turns people into puppets: the “tragedy of the puppet”.</span><span data-l="de">Eine übermenschliche, unbekannte Macht macht Menschen zu Marionetten: die „Tragödie der Marionette“.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">El diablo es un portavoz alegre de opiniones no oficiales. En Rabelais, Epistemón vuelve del infierno asegurando que los diablos «eran buena gente».</span><span data-l="en">The devil is a cheerful spokesman for unofficial opinions. In Rabelais, Epistemon comes back from hell assuring everyone that the devils “were good fellows”.</span><span data-l="de">Der Teufel ist ein fröhlicher Sprecher inoffizieller Meinungen. Bei Rabelais kehrt Epistemon aus der Hölle zurück und versichert, die Teufel seien „gute Kerle“ gewesen.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">El diablo encarna el espanto, la melancolía y la tragedia; la risa infernal se vuelve sombría y maligna.</span><span data-l="en">The devil embodies dread, melancholy and tragedy; infernal laughter turns dark and malicious.</span><span data-l="de">Der Teufel verkörpert Grauen, Melancholie und Tragik; das höllische Lachen wird finster und bösartig.</span></p></div></div>
+<div class="bk-vs" role="tabpanel"><div class="pop"><h4><span data-l="es">Grotesco popular</span><span data-l="en">Folk grotesque</span><span data-l="de">Volkstümlich</span></h4><p><span data-l="es">Primaveral, matinal, auroral: refleja el instante en que la luz sucede a la oscuridad y la primavera al invierno.</span><span data-l="en">Spring-like, morning-like, dawn-like: it captures the moment when light follows darkness and spring follows winter.</span><span data-l="de">Frühlingshaft, morgendlich, auroral: Es zeigt den Augenblick, in dem das Licht auf die Dunkelheit und der Frühling auf den Winter folgt.</span></p></div><span class="vs">VS</span><div class="rom"><h4><span data-l="es">Grotesco romántico</span><span data-l="en">Romantic grotesque</span><span data-l="de">Romantisch</span></h4><p><span data-l="es">Predilección por la noche: las <em>Vigilias nocturnas</em> de Bonaventura, los <em>Nocturnos</em> de Hoffmann.</span><span data-l="en">A predilection for night: Bonaventura’s <em>Night Watches</em>, Hoffmann’s <em>Night Pieces</em>.</span><span data-l="de">Vorliebe für die Nacht: Bonaventuras <em>Nachtwachen</em>, Hoffmanns <em>Nachtstücke</em>.</span></p></div></div>
+</div>
+</section>
+
+<div class="bk-mask">
+<svg viewBox="0 0 180 140" aria-hidden="true"><path d="M10 30 C40 10 140 10 170 30 C176 70 150 120 90 130 C30 120 4 70 10 30Z" fill="var(--amber)"/><path d="M42 58 C52 48 70 48 78 58 C70 68 52 68 42 58Z M102 58 C110 48 128 48 138 58 C128 68 110 68 102 58Z" fill="#1c1a16"/><path d="M60 96 Q90 118 120 96" fill="none" stroke="#1c1a16" stroke-width="6" stroke-linecap="round"/><path d="M90 30 v-22 M76 32 l-10 -18 M104 32 l10 -18" stroke="var(--pink)" stroke-width="5" stroke-linecap="round"/></svg>
+<div>
+<div class="lbl"><span data-l="es">El tema más complejo de la cultura popular</span><span data-l="en">The most complex theme of folk culture</span><span data-l="de">Das vielschichtigste Thema der Volkskultur</span></div>
+<blockquote><span data-l="es">«La máscara nunca será una cosa más entre otras.»</span><span data-l="en">“The mask will never be just one thing among others.”</span><span data-l="de">„Die Maske wird nie ein Ding unter anderen sein.“</span></blockquote>
+<p><span data-l="es">Para Bajtín, la máscara encarna el principio de juego de la vida: las transferencias, las metamorfosis, la violación de las fronteras naturales, la burla y los apodos. De ella derivan la parodia, la caricatura y la mueca. Incluso hoy, cuando ha perdido buena parte de su sentido, sigue creando una atmósfera especial, como si viniera de otro mundo.</span><span data-l="en">For Bakhtin, the mask embodies the principle of life as play: transfers, metamorphoses, the breaking of natural boundaries, mockery and nicknames. Parody, caricature and the grimace all derive from it. Even today, when it has lost much of its meaning, it still creates a special atmosphere, as if it came from another world.</span><span data-l="de">Für Bachtin verkörpert die Maske das Spielprinzip des Lebens: Übertragungen, Verwandlungen, das Überschreiten natürlicher Grenzen, Spott und Spitznamen. Parodie, Karikatur und Grimasse leiten sich von ihr ab. Selbst heute, da sie viel von ihrem Sinn verloren hat, schafft sie noch eine besondere Atmosphäre, als käme sie aus einer anderen Welt.</span></p>
+<cite><span data-l="es">Bajtín, Introducción</span><span data-l="en">Bakhtin, Introduction · our translation</span><span data-l="de">Bachtin, Einleitung · eigene Übersetzung</span></cite>
+</div>
+</div>
+
+<!-- Prueba ─────────────────────────────────────── -->
+<section class="ch" id="prueba">
+<div class="ch-head"><span class="n"><span data-l="es">Prueba</span><span data-l="en">Quiz</span><span data-l="de">Quiz</span></span><h2><span data-l="es">¿Popular o moderno?</span><span data-l="en">Folk or modern?</span><span data-l="de">Volkstümlich oder modern?</span></h2></div>
+<div class="bk-quiz">
+<p class="bk-lead"><span data-l="es">Cada frase describe una forma de lo cómico o de lo grotesco. ¿Pertenece a la cultura carnavalesca popular o a la mirada moderna (romántica, satírica o modernista)?</span><span data-l="en">Each sentence describes a form of the comic or the grotesque. Does it belong to folk carnival culture or to the modern view (Romantic, satirical or modernist)?</span><span data-l="de">Jeder Satz beschreibt eine Form des Komischen oder Grotesken. Gehört er zur volkstümlichen Karnevalskultur oder zur modernen Sicht (romantisch, satirisch oder modernistisch)?</span></p>
+<p class="bk-score" aria-live="polite"><span data-l="es">Aciertos</span><span data-l="en">Correct</span><span data-l="de">Richtig</span>: <b id="bk-sc">0</b> / 8</p>
+<ul class="bk-qs" id="bk-qs">
+<li class="bk-q" data-a="p"><span class="s"><span data-l="es">«Quien ríe también forma parte de aquello de lo que se ríe.»</span><span data-l="en">“Whoever laughs is also part of what is laughed at.”</span><span data-l="de">„Wer lacht, gehört selbst zu dem, worüber gelacht wird.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">La risa carnavalesca escarnece a los propios burladores (cap. 05).</span><span data-l="en">Carnival laughter mocks the mockers themselves (ch. 05).</span><span data-l="de">Das Karnevalslachen verspottet die Spötter selbst (Kap. 05).</span></span></li>
+<li class="bk-q" data-a="m"><span class="s"><span data-l="es">«Detrás de la máscara no hay nada: solo el vacío.»</span><span data-l="en">“Behind the mask there is nothing: only emptiness.”</span><span data-l="de">„Hinter der Maske ist nichts: nur Leere.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Es la máscara romántica, que disimula una nada; la popular cubre la inagotable vida (cap. 10).</span><span data-l="en">That is the Romantic mask, hiding nothingness; the folk mask covers inexhaustible life (ch. 10).</span><span data-l="de">Das ist die romantische Maske, die ein Nichts verbirgt; die volkstümliche bedeckt das unerschöpfliche Leben (Kap. 10).</span></span></li>
+<li class="bk-q" data-a="p"><span class="s"><span data-l="es">«Los diablos eran buena gente.»</span><span data-l="en">“The devils were good fellows.”</span><span data-l="de">„Die Teufel waren gute Kerle.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Es lo que cuenta Epistemón en Rabelais: el diablo popular es un alegre espantapájaros.</span><span data-l="en">So says Epistemon in Rabelais: the folk devil is a merry scarecrow.</span><span data-l="de">So erzählt Epistemon bei Rabelais: Der volkstümliche Teufel ist eine lustige Vogelscheuche.</span></span></li>
+<li class="bk-q" data-a="m"><span class="s"><span data-l="es">«Una fuerza desconocida maneja a los hombres como a marionetas.»</span><span data-l="en">“An unknown force moves people like puppets.”</span><span data-l="de">„Eine unbekannte Macht lenkt die Menschen wie Marionetten.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Romántica y modernista: es el «ello» de Kayser. Bajtín dice que esta idea es ajena a la cultura popular.</span><span data-l="en">Romantic and modernist: it is Kayser’s “it”. Bakhtin says this idea is foreign to folk culture.</span><span data-l="de">Romantisch und modernistisch: das „Es“ bei Kayser. Bachtin sagt, diese Idee sei der Volkskultur fremd.</span></span></li>
+<li class="bk-q" data-a="p"><span class="s"><span data-l="es">«Rebajar algo es enterrarlo y sembrarlo a la vez.»</span><span data-l="en">“To debase something is to bury and sow it at once.”</span><span data-l="de">„Etwas erniedrigen heißt, es zugleich zu begraben und zu säen.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Es la degradación ambivalente del realismo grotesco (cap. 07).</span><span data-l="en">It is the ambivalent degradation of grotesque realism (ch. 07).</span><span data-l="de">Das ist die ambivalente Erniedrigung des grotesken Realismus (Kap. 07).</span></span></li>
+<li class="bk-q" data-a="m"><span class="s"><span data-l="es">«El satírico señala el vicio desde fuera y lo condena.»</span><span data-l="en">“The satirist points at vice from outside and condemns it.”</span><span data-l="de">„Der Satiriker zeigt von außen auf das Laster und verurteilt es.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Es la risa satírica moderna, puramente negativa (cap. 05).</span><span data-l="en">It is modern satirical laughter, purely negative (ch. 05).</span><span data-l="de">Das ist das moderne satirische Lachen, rein negativ (Kap. 05).</span></span></li>
+<li class="bk-q" data-a="p"><span class="s"><span data-l="es">«Lo terrible se convierte en un alegre espantapájaros.»</span><span data-l="en">“The terrible turns into a merry scarecrow.”</span><span data-l="de">„Das Schreckliche wird zu einer lustigen Vogelscheuche.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">En el carnaval, el miedo es vencido por la risa (cap. 10).</span><span data-l="en">At carnival, fear is defeated by laughter (ch. 10).</span><span data-l="de">Im Karneval wird die Angst vom Lachen besiegt (Kap. 10).</span></span></li>
+<li class="bk-q" data-a="m"><span class="s"><span data-l="es">«En lo grotesco no tememos a la muerte, sino a la vida.»</span><span data-l="en">“In the grotesque we fear not death but life.”</span><span data-l="de">„Im Grotesken fürchten wir nicht den Tod, sondern das Leben.“</span></span><span class="o"><button type="button" data-c="p"><span data-l="es">Popular</span><span data-l="en">Folk</span><span data-l="de">Volkstümlich</span></button><button type="button" data-c="m"><span data-l="es">Moderno</span><span data-l="en">Modern</span><span data-l="de">Modern</span></button></span><span class="x"><span data-l="es">Es una tesis de Kayser. Para el grotesco popular, muerte y nacimiento son fases de una misma vida.</span><span data-l="en">It is a thesis of Kayser’s. For the folk grotesque, death and birth are phases of one and the same life.</span><span data-l="de">Das ist eine These Kaysers. Für das volkstümliche Groteske sind Tod und Geburt Phasen ein und desselben Lebens.</span></span></li>
+</ul>
+</div>
+</section>
+
+<!-- Hoy ─────────────────────────────────────────── -->
+<section class="ch cg cg5" id="hoy">
+<div class="ch-head"><span class="n"><span data-l="es">Epílogo</span><span data-l="en">Epilogue</span><span data-l="de">Epilog</span></span><h2><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></h2></div>
+<div class="prose">
+<p data-l="es">Bajtín escribía sobre la Edad Media y el Renacimiento, no sobre los carnavales actuales. Aun así, muchos de los elementos que recoge Carnavarium se dejan leer con sus conceptos. Estas son algunas pistas para seguir explorando.</p>
+<p data-l="en">Bakhtin was writing about the Middle Ages and the Renaissance, not about present-day carnivals. Even so, many of the elements gathered in Carnavarium can be read through his concepts. Here are some leads for further exploring.</p>
+<p data-l="de">Bachtin schrieb über Mittelalter und Renaissance, nicht über heutige Karnevale. Dennoch lassen sich viele der in Carnavarium gesammelten Elemente mit seinen Begriffen lesen. Hier einige Spuren zum Weiterforschen.</p>
+</div>
+<div class="bk-cards">
+<a class="bk-card" href="element.html?e=rey-momo"><span class="k"><span data-l="es">Coronar y derrocar</span><span data-l="en">Crowning and uncrowning</span><span data-l="de">Krönen und entthronen</span></span><b><span data-l="es">Rey Momo</span><span data-l="en">King Momo</span><span data-l="de">König Momo</span></b><span class="d"><span data-l="es">Un rey de la risa, elegido solo para la fiesta: la tradición medieval de las reinas y reyes de la risa.</span><span data-l="en">A king of laughter, chosen only for the feast: the medieval tradition of kings and queens of laughter.</span><span data-l="de">Ein König des Lachens, nur für das Fest gewählt: die mittelalterliche Tradition der Könige und Königinnen des Lachens.</span></span><span class="w"><span>Barranquilla</span><i>→</i></span></a>
+<a class="bk-card" href="element.html?e=entierro-del-carnaval"><span class="k"><span data-l="es">La muerte que renueva</span><span data-l="en">Death that renews</span><span data-l="de">Der Tod, der erneuert</span></span><b><span data-l="es">Entierro del carnaval</span><span data-l="en">Burial of carnival</span><span data-l="de">Karnevalsbegräbnis</span></b><span class="d"><span data-l="es">El carnaval muere entre risas para volver al año siguiente: la tumba es también un seno.</span><span data-l="en">Carnival dies amid laughter to return the following year: the grave is also a womb.</span><span data-l="de">Der Karneval stirbt unter Gelächter, um im nächsten Jahr wiederzukehren: Das Grab ist auch ein Schoß.</span></span><span class="w"><span><span data-l="es">Barranquilla · Cádiz · Colonia</span><span data-l="en">Barranquilla · Cádiz · Cologne</span><span data-l="de">Barranquilla · Cádiz · Köln</span></span><i>→</i></span></a>
+<a class="bk-card" href="element.html?e=joselito-carnaval"><span class="k"><span data-l="es">Muertos alegres</span><span data-l="en">Merry dead</span><span data-l="de">Fröhliche Tote</span></span><b>Joselito Carnaval</b><span class="d"><span data-l="es">Muere el martes de carnaval y sus «viudas» lo lloran entre risas: el muerto alegre que Bajtín encuentra en Rabelais.</span><span data-l="en">He “dies” on Carnival Tuesday and his “widows” mourn him amid laughter: the merry dead Bakhtin finds in Rabelais.</span><span data-l="de">Er „stirbt“ am Karnevalsdienstag, und seine „Witwen“ beweinen ihn lachend: der fröhliche Tote, den Bachtin bei Rabelais findet.</span></span><span class="w"><span>Barranquilla</span><i>→</i></span></a>
+<a class="bk-card" href="element.html?e=mascara"><span class="k"><span data-l="es">Metamorfosis</span><span data-l="en">Metamorphosis</span><span data-l="de">Verwandlung</span></span><b><span data-l="es">Máscara</span><span data-l="en">Mask</span><span data-l="de">Maske</span></b><span class="d"><span data-l="es">El tema «más complejo y lleno de sentido» de la cultura popular, según Bajtín.</span><span data-l="en">The “most complex and meaningful” theme of folk culture, according to Bakhtin.</span><span data-l="de">Das „vielschichtigste und bedeutungsvollste“ Thema der Volkskultur, so Bachtin.</span></span><span class="w"><span><span data-l="es">Venecia · Binche · Oruro</span><span data-l="en">Venice · Binche · Oruro</span><span data-l="de">Venedig · Binche · Oruro</span></span><i>→</i></span></a>
+<a class="bk-card" href="element.html?e=marimonda"><span class="k"><span data-l="es">Burla de la autoridad</span><span data-l="en">Mocking authority</span><span data-l="de">Spott über Autorität</span></span><b>Marimonda</b><span class="d"><span data-l="es">Un disfraz que se burla de la élite con un cuerpo exagerado: trompa y orejas enormes, fuera de toda proporción clásica.</span><span data-l="en">A costume that mocks the elite with an exaggerated body: a trunk and huge ears, beyond any classical proportion.</span><span data-l="de">Ein Kostüm, das die Elite mit einem übersteigerten Körper verspottet: Rüssel und riesige Ohren, jenseits aller klassischen Proportion.</span></span><span class="w"><span>Barranquilla</span><i>→</i></span></a>
+<a class="bk-card" href="element.html?e=arlecchino"><span class="k"><span data-l="es">Defensa de lo grotesco</span><span data-l="en">Defence of the grotesque</span><span data-l="de">Verteidigung des Grotesken</span></span><b><span data-l="es">Arlequín</span><span data-l="en">Harlequin</span><span data-l="de">Harlekin</span></b><span class="d"><span data-l="es">En 1761, Justus Möser lo hizo hablar en defensa de lo grotesco-cómico: la primera apología del grotesco.</span><span data-l="en">In 1761, Justus Möser had him speak in defence of the comic grotesque: the first apology of the grotesque.</span><span data-l="de">1761 ließ Justus Möser ihn zur Verteidigung des Grotesk-Komischen sprechen: die erste Apologie des Grotesken.</span></span><span class="w"><span><span data-l="es">Venecia</span><span data-l="en">Venice</span><span data-l="de">Venedig</span></span><i>→</i></span></a>
+</div>
+<div class="bk-crit">
+<h3><span data-l="es">Para pensar</span><span data-l="en">Food for thought</span><span data-l="de">Zum Nachdenken</span></h3>
+<p data-l="es">El propio Bajtín advierte que, desde el siglo XVII, la fiesta popular se fue estatizando y privatizando, y que dar a las fiestas un contenido cotidiano, aunque se conserve su aspecto exterior, hace perder su sentido profundo. Muchos carnavales actuales tienen palcos, jurados, patrocinadores y transmisiones por televisión: vuelve a aparecer la frontera entre quienes actúan y quienes miran.</p>
+<p data-l="es">¿Son entonces fiestas oficiales disfrazadas de carnaval, o sobrevive en ellos la «segunda vida»? Bajtín ofrece una pista: el principio carnavalesco, escribió, es indestructible; reducido y debilitado, sigue fecundando la vida y la cultura.</p>
+<p data-l="en">Bakhtin himself warns that, from the 17th century on, the folk feast was increasingly taken over by the state and privatised, and that giving feasts an everyday content, even while keeping their outward form, makes them lose their deeper meaning. Many carnivals today have grandstands, juries, sponsors and television broadcasts: the boundary between those who perform and those who watch reappears.</p>
+<p data-l="en">Are they, then, official feasts dressed up as carnival, or does the “second life” survive in them? Bakhtin offers a clue: the carnival principle, he wrote, is indestructible; reduced and weakened, it keeps fertilising life and culture.</p>
+<p data-l="de">Bachtin selbst warnt, dass das Volksfest seit dem 17. Jahrhundert zunehmend verstaatlicht und privatisiert wurde und dass Feste ihren tieferen Sinn verlieren, wenn man ihnen einen alltäglichen Inhalt gibt, auch wenn ihre äußere Form erhalten bleibt. Viele heutige Karnevale haben Tribünen, Jurys, Sponsoren und Fernsehübertragungen: Die Grenze zwischen Mitwirkenden und Zuschauenden taucht wieder auf.</p>
+<p data-l="de">Sind sie also offizielle Feste im Karnevalskostüm, oder überlebt in ihnen das „zweite Leben“? Bachtin gibt einen Hinweis: Das karnevaleske Prinzip, schrieb er, ist unzerstörbar; verkleinert und geschwächt, befruchtet es weiterhin Leben und Kultur.</p>
+</div>
+<div class="bk-cta"><a href="constelacion.html"><span data-l="es">Explorar la constelación del carnaval</span><span data-l="en">Explore the carnival constellation</span><span data-l="de">Die Karnevalskonstellation erkunden</span> →</a><a href="the-carnival.html"><span data-l="es">¿Qué es el carnaval?</span><span data-l="en">What is carnival?</span><span data-l="de">Was ist Karneval?</span></a></div>
+</section>
+
+<section class="ch refs" id="referencias">
+<details class="refs-d"><summary><span class="refs-sum"><span data-l="es">Referencias</span><span data-l="en">References</span><span data-l="de">Quellen</span></span><span class="refs-ic" aria-hidden="true">+</span></summary>
+<div class="refs-g">
+<div class="refs-b"><h3><span data-l="es">Fuente principal</span><span data-l="en">Main source</span><span data-l="de">Hauptquelle</span></h3><ol><li>Bajtin, Mijail (1987). «Introducción. Planteamiento del problema». En <em>La cultura popular en la Edad Media y en el Renacimiento. El contexto de François Rabelais</em>. Trad. de Julio Forcat y César Conroy. Madrid: Alianza Editorial. [Orig. ruso: Moscú, 1965].</li></ol></div>
+<div class="refs-b"><h3><span data-l="es">Otras ediciones</span><span data-l="en">Other editions</span><span data-l="de">Weitere Ausgaben</span></h3><ol><li>Bakhtin, Mikhail (1968). <em>Rabelais and His World</em>. Cambridge, MA: MIT Press.</li><li>Bachtin, Michail (1987). <em>Rabelais und seine Welt. Volkskultur als Gegenkultur</em>. Frankfurt am Main: Suhrkamp.</li></ol></div>
+<div class="refs-b"><h3><span data-l="es">Sobre las citas</span><span data-l="en">About the quotations</span><span data-l="de">Zu den Zitaten</span></h3><p><span data-l="es">Las citas en español proceden de la traducción de Forcat y Conroy. Los esquemas y visualizaciones de esta página son interpretaciones didácticas de Carnavarium, no figuras del libro.</span><span data-l="en">Quotations are translated by Carnavarium from the Spanish edition (Forcat and Conroy), not taken from the published English translation. The diagrams and visualisations on this page are Carnavarium’s teaching interpretations, not figures from the book.</span><span data-l="de">Die Zitate sind von Carnavarium aus der spanischen Ausgabe (Forcat und Conroy) übersetzt, nicht der deutschen Ausgabe entnommen. Die Schemata und Visualisierungen dieser Seite sind didaktische Deutungen von Carnavarium, keine Abbildungen aus dem Buch.</span></p></div>
+<div class="refs-b"><h3><span data-l="es">Obras citadas por Bajtín en la introducción</span><span data-l="en">Works cited by Bakhtin in the introduction</span><span data-l="de">Von Bachtin in der Einleitung zitierte Werke</span></h3><ol><li>Möser, Justus (1761). <em>Harlekin oder die Verteidigung des Groteske-Komischen</em>.</li><li>Flögel, Karl Friedrich (1788). <em>Geschichte des Groteskekomischen</em>.</li><li>Schneegans, Heinrich (1894). <em>Geschichte der grotesken Satire</em>.</li><li>Reich, Hermann (1903). <em>Der Mimus</em>. Berlín.</li><li>Burdach, Konrad (1918). <em>Reformation, Renaissance, Humanismus</em>. Berlín.</li><li>Kayser, Wolfgang (1957). <em>Das Groteske in Malerei und Dichtung</em>.</li></ol></div>
+</div>
+</details>
+</section>
+
+<div class="sp-end">
+<div class="lbl"><span data-l="es">Sobre esta página</span><span data-l="en">About this page</span><span data-l="de">Über diese Seite</span></div>
+<p data-l="es">Una explicación didáctica de la teoría del carnaval de Mijaíl Bajtín, basada en la introducción de <em>La cultura popular en la Edad Media y en el Renacimiento</em>. Forma parte de la sección de investigación de Carnavarium.</p>
+<p data-l="en">A teaching guide to Mikhail Bakhtin’s theory of carnival, based on the introduction to <em>Rabelais and His World</em>. It is part of Carnavarium’s research section.</p>
+<p data-l="de">Eine didaktische Erklärung von Michail Bachtins Karnevalstheorie, nach der Einleitung von <em>Rabelais und seine Welt</em>. Sie gehört zum Forschungsbereich von Carnavarium.</p>
+<div class="sp-others">
+<a class="sp-other" href="special-cumbia.html"><img src="images/cumbia-card.png" alt="" /><span class="sp-other-t"><span class="k"><span data-l="es">Especial</span><span data-l="en">Special</span><span data-l="de">Spezial</span></span><b><span data-l="es">Ruta de la cumbia</span><span data-l="en">The Cumbia Route</span><span data-l="de">Die Route der Cumbia</span></b><span class="d"><span data-l="es">Los imaginarios de la cumbia y su lugar en el Carnaval de Barranquilla.</span><span data-l="en">The imaginaries of cumbia and its place in the Barranquilla Carnival.</span><span data-l="de">Die Imaginarien der Cumbia und ihr Platz im Karneval von Barranquilla.</span></span><span class="go">→</span></span></a>
+<a class="sp-other" href="special-calypso.html"><img src="images/calypso-card.png" alt="" /><span class="sp-other-t"><span class="k"><span data-l="es">Especial</span><span data-l="en">Special</span><span data-l="de">Spezial</span></span><b><span data-l="es">Ruta del calipso</span><span data-l="en">The Calypso Route</span><span data-l="de">Die Route des Calypso</span></b><span class="d"><span data-l="es">Historia, rasgos musicales y referentes del calipso, y su aporte al imaginario caribeño.</span><span data-l="en">History, musical traits and key figures of calypso, and its contribution to the Caribbean imaginary.</span><span data-l="de">Geschichte, musikalische Merkmale und Bezugsgrößen des Calypso und sein Beitrag zum karibischen Imaginären.</span></span><span class="go">→</span></span></a>
+</div>
+<a class="sp-back" href="workshop.html"><span data-l="es">← Volver a Investigación</span><span data-l="en">← Back to Research</span><span data-l="de">← Zurück zur Forschung</span></a>
+</div>
+</div>
+
+<footer class="footer">
+<div class="shell footer-grid">
+<div class="brand">
+<img src="images/logo-mark.png" alt="" aria-hidden="true" class="footer-mark" style="height:64px;width:auto" />
+<div class="big">Carnavarium</div>
+<div class="slogan">"Where carnival world goes digital unfurled."</div>
+</div>
+<div class="col">
+<h5>Sections</h5>
+<ul>
+<li><a href="index.html#project">Project &amp; Me</a></li>
+<li><a href="index.html#carnival">The Carnival</a></li>
+<li><a href="index.html#world">Atlas</a></li>
+<li><a href="archive.html">Archive</a></li>
+</ul>
+</div>
+<div class="col">
+<h5>Legal</h5>
+<ul>
+<li><a href="impressum.html">Impressum</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+</ul>
+</div>
+<div class="col">
+<h5>Contact</h5>
+<ul>
+<li>oscaraquite.x@gmail.com</li>
+<li>Luitpoldstraße 10<br />93047 Regensburg, DE</li>
+</ul>
+</div>
+<div class="legal">
+<span>© 2026 Carnavarium · A Digital Humanities Project</span>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+</div>
+</div>
+</footer>
+<script>(function(){var T={es:"El carnaval según Bajtín — Teoría · Carnavarium",en:"Carnival according to Bakhtin — Theory · Carnavarium",de:"Der Karneval nach Bachtin — Theorie · Carnavarium"};function set(l,save){var d=document.documentElement;d.lang=l;d.dataset.lang=l;document.title=T[l];document.querySelectorAll(".lang-sw button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.set===l)});if(save){try{localStorage.setItem("carnavarium-lang",l)}catch(e){}var u=new URL(location);u.searchParams.set("lang",l);history.replaceState(null,"",u)}}document.querySelectorAll(".lang-sw button").forEach(function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});set(document.documentElement.dataset.lang,false)})();</script>
+<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('rv');var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.5});document.querySelectorAll('.ch-fact').forEach(function(el){io.observe(el);});})();</script>
+<script>
+/* Carnavarium — piezas interactivas de «El carnaval según Bajtín» */
+(function(){
+var NS="http://www.w3.org/2000/svg";
+function sunflower(n,cx,cy,rx,ry,rot){var out=[];for(var k=0;k<n;k++){var r=Math.sqrt((k+.5)/n),t=k*2.39996+(rot||0);out.push([cx+Math.cos(t)*r*rx,cy+Math.sin(t)*r*ry])}return out}
+function makeDots(svg,n,cls){var gs=[];for(var i=0;i<n;i++){var g=document.createElementNS(NS,"g");g.setAttribute("class","d");g.style.setProperty("--i",i);var b=document.createElementNS(NS,"g");b.setAttribute("class","bob");b.style.setProperty("--i",i);var c=document.createElementNS(NS,"circle");c.setAttribute("r","8");c.setAttribute("class",cls(i));b.appendChild(c);g.appendChild(b);svg.appendChild(g);gs.push(g)}return gs}
+function place(gs,pos){gs.forEach(function(g,i){var p=pos[i];g.style.transform="translate("+p[0].toFixed(1)+"px,"+p[1].toFixed(1)+"px) scale("+(p[2]||1)+")"})}
+function fade(svg,sel,on){svg.querySelectorAll(sel).forEach(function(e){e.style.opacity=on?1:0})}
+
+/* 1 · Dos mundos: pirámide jerárquica ↔ círculo de iguales */
+var W=document.getElementById("bk-v-worlds"),wRank=[],wOf=[],wCv=[];
+(function(){var rows=[1,2,3,4,5,6],sc=[1.9,1.5,1.25,1.05,.95,.85],i=0;rows.forEach(function(n,r){for(var j=0;j<n;j++){wRank.push(r);wOf.push([200+(j-(n-1)/2)*42,52+r*44,sc[r]]);i++}});var sf=sunflower(21,200,158,112,112),perm=[13,4,18,0,9,16,2,11,20,6,14,1,8,19,3,12,17,5,10,15,7];perm.forEach(function(p,k){wCv[p]=[sf[k][0],sf[k][1],1.05]})})();
+var wD=makeDots(W,21,function(i){return "r"+wRank[i]});
+
+/* 2 · Escenario: teatro ↔ plaza */
+var S=document.getElementById("bk-v-stage"),sOf=[],sCv=sunflower(24,200,152,175,128,.7);
+[[160,58],[190,50],[215,64],[244,54]].forEach(function(p){sOf.push(p)});for(var r=0;r<4;r++)for(var j=0;j<5;j++)sOf.push([110+j*45,150+r*36]);
+var sD=makeDots(S,24,function(i){return i<4?"pk":"r4"});
+
+/* 3 · Risa: el satírico fuera ↔ todos dentro */
+var Lv=document.getElementById("bk-v-laugh"),ring=document.createElementNS(NS,"circle");ring.setAttribute("r","100");ring.setAttribute("class","bk-ring");ring.setAttribute("vector-effect","non-scaling-stroke");Lv.insertBefore(ring,Lv.firstChild);
+var lOf=[[60,150,1.3]].concat(sunflower(12,290,150,52,52)),lCv=sunflower(13,200,150,96,96,.4);lCv[0][2]=1.3;
+var lD=makeDots(Lv,13,function(i){return i===0?"pk":"r3"});
+
+var hooks={
+worlds:function(v){place(wD,v==="cv"?wCv:wOf);fade(W,".pyr",v!=="cv");fade(W,".plaza",v==="cv")},
+stage:function(v){place(sD,v==="cv"?sCv:sOf);fade(S,".stg",v!=="cv")},
+laugh:function(v){place(lD,v==="cv"?lCv:lOf);fade(Lv,".arw",v!=="cv");ring.style.transform=v==="cv"?"translate(200px,150px) scale(1.25)":"translate(290px,150px) scale(.78)"},
+body:function(){}
+};
+document.querySelectorAll(".bk-sw").forEach(function(root){var h=hooks[root.dataset.sw];var bs=[].slice.call(root.querySelectorAll(".bk-tg button"));function go(v){root.dataset.v=v;bs.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===v)});if(h)h(v)}bs.forEach(function(b){b.addEventListener("click",function(){go(b.dataset.v)})});go(root.dataset.v)});
+
+/* 4 · La rueda */
+var wh=document.getElementById("bk-wheel"),rot=0,turns=0,busy=false,cnt=document.querySelector(".bk-wcount");
+var CN={es:["La rueda ha girado "," vez"," veces"],en:["The wheel has turned "," time"," times"],de:["Das Rad hat sich "," Mal gedreht"," Mal gedreht"]};
+function spin(){if(busy)return;busy=true;rot+=180;turns++;wh.style.setProperty("--rot",rot+"deg");setTimeout(function(){wh.dataset.up=wh.dataset.up==="h"?"l":"h"},850);setTimeout(function(){busy=false},1700);var l=document.documentElement.dataset.lang||"es",c=CN[l]||CN.es;cnt.textContent=c[0]+turns+(turns===1?c[1]:c[2])}
+document.getElementById("bk-spin").addEventListener("click",spin);wh.querySelectorAll(".bk-wl").forEach(function(b){b.addEventListener("click",spin)});
+
+/* 5 · Degradar: corona → tierra → semilla → brote → flor */
+var tp=document.getElementById("bk-topo"),st=[].slice.call(document.querySelectorAll("#bk-steps li")),db=document.getElementById("bk-deg"),tm=[];
+function setSt(n){tp.dataset.st=n;st.forEach(function(li,i){li.classList.toggle("on",i<n)})}
+db.addEventListener("click",function(){tm.forEach(clearTimeout);tm=[];setSt(0);var red=matchMedia("(prefers-reduced-motion: reduce)").matches,dt=red?0:1;[1,2,3,4].forEach(function(n,i){tm.push(setTimeout(function(){setSt(n)},dt*(80+i*1250)))})});
+
+/* 6 · Pestañas (línea de tiempo y popular/romántico) */
+function tabs(list,panels){var bs=[].slice.call(list.querySelectorAll("button")),ps=[].slice.call(panels);bs.forEach(function(b,i){b.addEventListener("click",function(){bs.forEach(function(x,j){x.setAttribute("aria-selected",j===i)});ps.forEach(function(p,j){p.classList.toggle("on",j===i)})})})}
+tabs(document.getElementById("bk-tl"),document.querySelectorAll("#historia .bk-tlp"));
+tabs(document.getElementById("bk-tabs"),document.querySelectorAll("#romantico .bk-vs"));
+
+/* 7 · Prueba */
+var sc=0,scEl=document.getElementById("bk-sc");
+document.querySelectorAll("#bk-qs .bk-q").forEach(function(q){q.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){if(q.classList.contains("done"))return;b.classList.add("pick");var ok=b.dataset.c===q.dataset.a;q.classList.add("done",ok?"ok":"no");if(ok){sc++;scEl.textContent=sc}})})});
+})();
+</script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=1" defer></script>
+<script src="js/read-left.js" defer></script>
+</body>
+</html>
