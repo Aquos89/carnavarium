@@ -15,6 +15,11 @@
 <link rel="stylesheet" href="css/styles.css?v=2">
 <link rel="stylesheet" href="css/especial.css">
 <style>
+/* ---- Índice: 10 capítulos en 5×2 (2×5 en estrecho) y el epílogo a todo lo ancho ---- */
+.sp-index{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sp-index a.idx-annex{grid-column:1/-1;padding-block:16px}
+@media(max-width:1000px){.sp-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* ---- Portada ---- */
 .bk-cover{background:var(--ink);color:#f4ecdc;overflow:hidden}
 .bk-cover .shell{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;padding-block:clamp(48px,7vw,104px)}
@@ -304,7 +309,7 @@
 <a href="#cuerpo"><span class="n">08</span><span class="t"><span data-l="es">Dos cánones del cuerpo</span><span data-l="en">Two canons of the body</span><span data-l="de">Zwei Kanons des Körpers</span></span></a>
 <a href="#historia"><span class="n">09</span><span class="t"><span data-l="es">Breve historia de lo grotesco</span><span data-l="en">A short history of the grotesque</span><span data-l="de">Kurze Geschichte des Grotesken</span></span></a>
 <a href="#romantico"><span class="n">10</span><span class="t"><span data-l="es">Grotesco popular y grotesco romántico</span><span data-l="en">Folk and Romantic grotesque</span><span data-l="de">Volkstümliches und romantisches Groteskes</span></span></a>
-<a href="#hoy"><span class="n">→</span><span class="t"><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></span></a>
+<a href="#hoy" class="idx-annex"><span class="n">→</span><span class="t"><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></span></a>
 </nav>
 
 <!-- 01 ─────────────────────────────────────────── -->
