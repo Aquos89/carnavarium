@@ -152,10 +152,11 @@
 [data-v="gr"] .bk-body .g-cl,[data-v="cl"] .bk-body .g-gr{opacity:0;transform:scale(.92)}
 .bk-body .ink{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bk-body .stone{fill:oklch(0.9 0.01 80);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
-.bk-body .flesh{fill:oklch(0.8 0.09 40);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
-.bk-body .baby{fill:oklch(0.86 0.08 20);stroke:var(--ink);stroke-width:2}
 .bk-body .root{fill:none;stroke:oklch(0.45 0.06 60);stroke-width:2;stroke-linecap:round}
 .bk-body .leaf{fill:oklch(0.62 0.15 145)}
+.bk-body .clay{fill:oklch(0.66 0.11 45);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .cloak{fill:oklch(0.52 0.09 38);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .fetus{fill:none;stroke:oklch(0.35 0.06 40);stroke-width:1.6;stroke-dasharray:3 3;stroke-linecap:round}
 .bk-body .frm{fill:none;stroke:var(--ink-faint);stroke-width:1.2;stroke-dasharray:5 5}
 
 /* ---- Línea de tiempo ---- */
@@ -548,7 +549,7 @@
 <div class="bk-tg" role="group"><button type="button" data-v="cl" aria-pressed="true"><span data-l="es">Canon clásico</span><span data-l="en">Classical canon</span><span data-l="de">Klassischer Kanon</span></button><button type="button" data-v="gr" aria-pressed="false"><span data-l="es">Cuerpo grotesco</span><span data-l="en">Grotesque body</span><span data-l="de">Grotesker Körper</span></button></div>
 <div class="bk-pair">
 <div class="bk-body">
-<svg class="bk-viz" viewBox="0 0 240 320" role="img" aria-label="Figura clásica cerrada o figura grotesca abierta">
+<svg class="bk-viz" viewBox="0 0 240 320" role="img" aria-label="Figura clásica cerrada o anciana embarazada que ríe, al modo de las terracotas de Kerch">
 <g class="g-cl">
 <rect class="frm" x="58" y="14" width="124" height="292" rx="4"/>
 <circle class="stone" cx="120" cy="56" r="22"/>
@@ -560,21 +561,27 @@
 </g>
 <g class="g-gr">
 <path class="root" d="M0 292 H240"/>
-<path class="root" d="M96 286 C90 300 78 306 66 312 M98 288 C100 302 96 310 92 318 M146 286 C152 300 166 306 178 312 M144 288 C142 302 148 312 150 318"/>
-<path class="leaf" d="M26 292 C22 276 26 266 34 258 C36 270 34 282 26 292Z"/><path class="leaf" d="M210 292 C214 276 210 266 202 258 C200 270 202 282 210 292Z"/>
-<path class="flesh" d="M90 228 L84 286 L104 288 L108 236 Z"/><path class="flesh" d="M150 228 L156 286 L136 288 L132 236 Z"/>
-<ellipse class="flesh" cx="120" cy="186" rx="70" ry="62"/>
-<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:12;stroke:var(--ink)"/>
-<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:8;stroke:oklch(0.8 0.09 40)"/>
-<circle class="flesh" cx="120" cy="84" r="32"/>
-<ellipse cx="120" cy="107" rx="15" ry="8" fill="var(--ink)"/>
-<ellipse class="flesh" cx="120" cy="88" rx="10" ry="11"/>
-<circle cx="106" cy="72" r="4" fill="var(--ink)"/><circle cx="134" cy="70" r="4" fill="var(--ink)"/>
-<circle class="baby" cx="168" cy="206" r="16"/><circle cx="163" cy="203" r="2" fill="var(--ink)"/><circle cx="173" cy="203" r="2" fill="var(--ink)"/><path d="M163 212 q5 4 10 0" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
-<circle cx="120" cy="190" r="4" fill="var(--ink)"/>
+<path class="root" d="M88 290 C82 302 70 308 58 314 M96 291 C98 303 94 311 90 318 M182 291 C188 302 200 308 212 313 M176 291 C174 303 178 312 180 318"/>
+<path class="leaf" d="M22 292 C18 276 22 266 30 258 C32 270 30 282 22 292Z"/><path class="leaf" d="M222 292 C226 278 222 268 214 262 C212 272 214 284 222 292Z"/>
+<path class="cloak" d="M178 92 C174 70 142 64 128 84 C112 108 92 124 70 156 C50 196 52 248 70 286 L92 286 C74 246 72 200 92 164 C108 138 128 120 142 104 C152 96 166 92 178 92 Z"/>
+<path class="clay" d="M104 250 C140 236 182 230 200 244 C210 254 204 274 198 288 L176 288 C180 276 182 268 176 264 C156 272 128 282 104 284 Z"/>
+<path class="clay" d="M86 284 C62 252 62 192 94 154 C110 136 134 138 142 158 C148 176 140 190 132 196 L124 284 Z"/>
+<ellipse class="clay" cx="186" cy="289" rx="16" ry="5"/>
+<ellipse class="clay" cx="142" cy="226" rx="44" ry="42"/>
+<circle class="fetus" cx="134" cy="220" r="8"/><path class="fetus" d="M141 216 C156 210 168 226 162 242 C156 256 136 256 128 244"/>
+<path class="clay" d="M124 168 C150 166 164 182 154 198 C146 206 130 198 126 188 Z"/>
+<path d="M112 152 C98 176 100 200 150 214" fill="none" stroke="var(--ink)" stroke-width="13" stroke-linecap="round"/>
+<path d="M112 152 C98 176 100 200 150 214" fill="none" stroke="oklch(0.66 0.11 45)" stroke-width="8.5" stroke-linecap="round"/>
+<ellipse class="clay" cx="154" cy="214" rx="8" ry="6"/>
+<path class="clay" d="M116 156 C122 138 134 128 150 126 L156 132 C142 140 128 148 116 156 Z"/>
+<ellipse class="clay" cx="158" cy="110" rx="27" ry="29"/>
+<path class="cloak" d="M184 96 C178 72 140 68 130 92 C128 104 134 116 140 124 C142 108 150 96 164 94 C172 93 180 94 184 96 Z"/>
+<ellipse class="clay" cx="186" cy="107" rx="8" ry="9"/>
+<path d="M164 122 Q176 118 182 120 Q178 134 164 132 Z" fill="var(--ink)"/>
+<path class="ink" d="M160 102 q6 -6 13 -1 M152 112 q-5 9 1 18 M128 136 q8 5 16 2" style="stroke-width:1.8"/>
 </g>
 </svg>
-<p class="bk-cap"><span data-l="es">Esquema didáctico, no una obra histórica: el cuerpo clásico, cerrado en su marco; el grotesco, abierto, con otro cuerpo naciendo y raíces que se hunden en la tierra.</span><span data-l="en">A teaching sketch, not a historical artwork: the classical body, closed in its frame; the grotesque one, open, with another body being born and roots sinking into the earth.</span><span data-l="de">Didaktische Skizze, kein historisches Werk: der klassische Körper, geschlossen in seinem Rahmen; der groteske, offen, mit einem weiteren Körper, der geboren wird, und Wurzeln, die in die Erde reichen.</span></p>
+<p class="bk-cap"><span data-l="es">Esquema didáctico, no una obra histórica: el cuerpo clásico, cerrado en su marco; el grotesco, inspirado en las terracotas de Kerch: una anciana embarazada que ríe, con otro cuerpo dentro y raíces que se hunden en la tierra.</span><span data-l="en">A teaching sketch, not a historical artwork: the classical body, closed in its frame; the grotesque one, inspired by the Kerch terracottas: a laughing pregnant old woman, with another body inside her and roots sinking into the earth.</span><span data-l="de">Didaktische Skizze, kein historisches Werk: der klassische Körper, geschlossen in seinem Rahmen; der groteske, nach dem Vorbild der Terrakotten aus Kertsch: eine lachende schwangere Alte, mit einem weiteren Körper in sich und Wurzeln, die in die Erde reichen.</span></p>
 </div>
 <div class="bk-cmp">
 <div class="bk-row hd"><span></span><span class="a"><span data-l="es">Canon clásico</span><span data-l="en">Classical</span><span data-l="de">Klassisch</span></span><span class="b"><span data-l="es">Grotesco</span><span data-l="en">Grotesque</span><span data-l="de">Grotesk</span></span></div>
