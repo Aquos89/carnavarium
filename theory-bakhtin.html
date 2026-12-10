@@ -15,6 +15,11 @@
 <link rel="stylesheet" href="css/styles.css?v=2">
 <link rel="stylesheet" href="css/especial.css">
 <style>
+/* ---- Índice: 10 capítulos en 5×2 (2×5 en estrecho) y el epílogo a todo lo ancho ---- */
+.sp-index{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sp-index a.idx-annex{grid-column:1/-1;padding-block:16px}
+@media(max-width:1000px){.sp-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* ---- Portada ---- */
 .bk-cover{background:var(--ink);color:#f4ecdc;overflow:hidden}
 .bk-cover .shell{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;padding-block:clamp(48px,7vw,104px)}
@@ -37,7 +42,7 @@
 /* ---- Bandas de color por capítulo ---- */
 .cg{--cgb:transparent;background:var(--cgb);box-shadow:0 0 0 100vmax var(--cgb);clip-path:inset(0 -100vmax);padding-top:clamp(40px,5vw,72px)}
 .cg1{--cgb:oklch(0.95 0.025 75)}.cg2{--cgb:oklch(0.94 0.03 20)}.cg3{--cgb:oklch(0.94 0.03 150)}.cg4{--cgb:oklch(0.94 0.025 250)}.cg5{--cgb:oklch(0.94 0.03 320)}.cg6{--cgb:oklch(0.94 0.035 60)}
-.cg .ch-fact{background:transparent}
+.cg .ch-fact{background-color:transparent}
 
 /* ---- Piezas comunes ---- */
 .bk-block{margin:clamp(32px,4vw,56px) 0 0 144px;border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,36px)}
@@ -152,10 +157,11 @@
 [data-v="gr"] .bk-body .g-cl,[data-v="cl"] .bk-body .g-gr{opacity:0;transform:scale(.92)}
 .bk-body .ink{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bk-body .stone{fill:oklch(0.9 0.01 80);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
-.bk-body .flesh{fill:oklch(0.8 0.09 40);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
-.bk-body .baby{fill:oklch(0.86 0.08 20);stroke:var(--ink);stroke-width:2}
 .bk-body .root{fill:none;stroke:oklch(0.45 0.06 60);stroke-width:2;stroke-linecap:round}
 .bk-body .leaf{fill:oklch(0.62 0.15 145)}
+.bk-body .clay{fill:oklch(0.66 0.11 45);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .cloak{fill:oklch(0.52 0.09 38);stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+.bk-body .fetus{fill:none;stroke:oklch(0.35 0.06 40);stroke-width:1.6;stroke-dasharray:3 3;stroke-linecap:round}
 .bk-body .frm{fill:none;stroke:var(--ink-faint);stroke-width:1.2;stroke-dasharray:5 5}
 
 /* ---- Línea de tiempo ---- */
@@ -241,7 +247,7 @@
 .refs{padding-top:clamp(32px,4vw,56px)}.refs-d{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}.refs-d summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 0}.refs-d summary::-webkit-details-marker{display:none}.refs-sum{font-family:var(--serif);font-size:clamp(24px,2.6vw,36px);font-weight:600}.refs-ic{font-family:var(--mono);font-size:1.4rem;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;transition:transform .25s}.refs-d[open] .refs-ic{transform:rotate(45deg)}.refs-d summary:hover .refs-ic{background:var(--ink);color:var(--canvas-soft)}.refs-d summary:focus-visible{outline:2px solid var(--pink-text);outline-offset:4px}
 .refs-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,44px) clamp(28px,4vw,56px);padding-bottom:clamp(24px,3vw,40px)}.refs-b h3{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-text);margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}.refs-b ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.refs-b li{font-size:.9rem;line-height:1.5;padding-left:1.4em;text-indent:-1.4em;text-wrap:pretty;overflow-wrap:anywhere}.refs-b p{font-size:.9rem;line-height:1.55;margin:0}
 @media(max-width:900px){.refs-g{grid-template-columns:1fr}}
-.sp-other{display:grid;grid-template-columns:1fr;gap:clamp(16px,2.5vw,32px);align-items:start;color:var(--ink);text-decoration:none}.sp-other img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.sp-other-t{display:grid;gap:8px}.sp-other .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}.sp-other b{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.1}.sp-other .d{line-height:1.5;max-width:56ch}.sp-other .go{font-size:1.4rem;transition:transform .2s}.sp-other:hover .go{transform:translateX(6px)}.sp-other:hover b{text-decoration:underline;text-underline-offset:4px}
+.sp-other{display:grid;grid-template-columns:1fr;align-content:start;gap:clamp(16px,2.5vw,32px);align-items:start;color:var(--ink);text-decoration:none}.sp-other img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.sp-other-t{display:grid;gap:8px}.sp-other .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}.sp-other b{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.1}.sp-other .d{line-height:1.5;max-width:56ch}.sp-other .go{font-size:1.4rem;transition:transform .2s}.sp-other:hover .go{transform:translateX(6px)}.sp-other:hover b{text-decoration:underline;text-underline-offset:4px}
 .sp-others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin:clamp(28px,3vw,44px) 0 24px;padding-top:24px;border-top:1px solid var(--rule)}
 @media(max-width:760px){.sp-others{grid-template-columns:1fr}}
 </style>
@@ -277,7 +283,7 @@
 <circle cx="200" cy="200" r="186" fill="none" stroke="#4b4640"/>
 <circle cx="200" cy="200" r="146" fill="none" stroke="#4b4640" stroke-dasharray="2 6"/>
 <g class="ring"><text data-l="es"><textPath href="#bkc1">rey · bufón · cielo · tierra · cabeza · vientre · cuaresma · carnaval · muerte · nacimiento ·</textPath></text><text data-l="en"><textPath href="#bkc1">king · fool · heaven · earth · head · belly · lent · carnival · death · birth ·</textPath></text><text data-l="de"><textPath href="#bkc1">könig · narr · himmel · erde · kopf · bauch · fastenzeit · fastnacht · tod · geburt ·</textPath></text></g>
-<g class="ring2"><text data-l="es"><textPath href="#bkc2">coronar · derrocar · degradar · renovar · reír ·</textPath></text><text data-l="en"><textPath href="#bkc2">crown · uncrown · degrade · renew · laugh · crown · uncrown ·</textPath></text><text data-l="de"><textPath href="#bkc2">krönen · stürzen · erniedrigen · erneuern · lachen ·</textPath></text></g>
+<g class="ring2"><text data-l="es"><textPath href="#bkc2" textLength="796" lengthAdjust="spacing">coronar · derrocar · degradar · renovar · reír · coronar · derrocar ·</textPath></text><text data-l="en"><textPath href="#bkc2" textLength="796" lengthAdjust="spacing">crown · uncrown · degrade · renew · laugh · crown · uncrown ·</textPath></text><text data-l="de"><textPath href="#bkc2" textLength="796" lengthAdjust="spacing">krönen · stürzen · erniedrigen · erneuern · lachen ·</textPath></text></g>
 <g class="face">
 <path d="M200 105 a95 95 0 0 1 0 190 z" fill="var(--amber)"/>
 <path d="M200 105 a95 95 0 0 0 0 190 z" fill="#f4ecdc"/>
@@ -296,14 +302,14 @@
 <a href="#segunda-vida"><span class="n">01</span><span class="t"><span data-l="es">La segunda vida del pueblo</span><span data-l="en">The people’s second life</span><span data-l="de">Das zweite Leben des Volkes</span></span></a>
 <a href="#dos-mundos"><span class="n">02</span><span class="t"><span data-l="es">Dos mundos, dos fiestas</span><span data-l="en">Two worlds, two feasts</span><span data-l="de">Zwei Welten, zwei Feste</span></span></a>
 <a href="#sin-escenario"><span class="n">03</span><span class="t"><span data-l="es">Un espectáculo sin escenario</span><span data-l="en">A spectacle without a stage</span><span data-l="de">Ein Schauspiel ohne Bühne</span></span></a>
-<a href="#tres-formas"><span class="n">04</span><span class="t"><span data-l="es">Las tres formas de la risa</span><span data-l="en">The three forms of laughter</span><span data-l="de">Die drei Formen des Lachens</span></span></a>
+<a href="#tres-formas"><span class="n">04</span><span class="t"><span data-l="es">Las tres formas de la cultura cómica popular</span><span data-l="en">The three forms of folk humour</span><span data-l="de">Die drei Formen der volkstümlichen Lachkultur</span></span></a>
 <a href="#risa"><span class="n">05</span><span class="t"><span data-l="es">Una risa que incluye al que ríe</span><span data-l="en">Laughter that includes the laugher</span><span data-l="de">Ein Lachen, das den Lachenden einschließt</span></span></a>
 <a href="#al-reves"><span class="n">06</span><span class="t"><span data-l="es">El mundo al revés</span><span data-l="en">The world upside down</span><span data-l="de">Die verkehrte Welt</span></span></a>
 <a href="#grotesco"><span class="n">07</span><span class="t"><span data-l="es">Realismo grotesco</span><span data-l="en">Grotesque realism</span><span data-l="de">Grotesker Realismus</span></span></a>
 <a href="#cuerpo"><span class="n">08</span><span class="t"><span data-l="es">Dos cánones del cuerpo</span><span data-l="en">Two canons of the body</span><span data-l="de">Zwei Kanons des Körpers</span></span></a>
 <a href="#historia"><span class="n">09</span><span class="t"><span data-l="es">Breve historia de lo grotesco</span><span data-l="en">A short history of the grotesque</span><span data-l="de">Kurze Geschichte des Grotesken</span></span></a>
 <a href="#romantico"><span class="n">10</span><span class="t"><span data-l="es">Grotesco popular y grotesco romántico</span><span data-l="en">Folk and Romantic grotesque</span><span data-l="de">Volkstümliches und romantisches Groteskes</span></span></a>
-<a href="#hoy"><span class="n">→</span><span class="t"><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></span></a>
+<a href="#hoy" class="idx-annex"><span class="n">→</span><span class="t"><span data-l="es">Bajtín en los carnavales de hoy</span><span data-l="en">Bakhtin in today’s carnivals</span><span data-l="de">Bachtin in den Karnevalen von heute</span></span></a>
 </nav>
 
 <!-- 01 ─────────────────────────────────────────── -->
@@ -542,13 +548,13 @@
 <p data-l="en">The Hermitage Museum holds terracotta figurines from Kerch: pregnant old women who laugh. For Bakhtin they sum up the grotesque concept of the body: “pregnant death”, an old body and one not yet born, fused into one. Nothing in them is perfect or finished. Facing this image stands the <strong>classical canon</strong>, the basis of Renaissance and modern aesthetics: a finished, closed and isolated body, which makes the grotesque look monstrous to the classical eye. Bakhtin does not want to rank one canon above the other, but to understand the grotesque on its own terms.</p>
 <p data-l="de">In der Eremitage befinden sich Terrakottafiguren aus Kertsch: schwangere alte Frauen, die lachen. Für Bachtin fassen sie die groteske Auffassung des Körpers zusammen: „der schwangere Tod“, ein alter Körper und einer, der noch nicht geboren ist, zu einem verschmolzen. Nichts an ihnen ist vollkommen oder abgeschlossen. Diesem Bild steht der <strong>klassische Kanon</strong> gegenüber, Grundlage der Ästhetik der Renaissance und der Neuzeit: ein fertiger, geschlossener, vereinzelter Körper, durch den das Groteske dem klassischen Blick monströs erscheint. Bachtin will keinen Kanon über den anderen stellen, sondern die eigene Logik des Grotesken verstehen.</p>
 </div>
-<div class="bk-block bk-sw" data-sw="body" data-v="gr">
+<div class="bk-block bk-sw" data-sw="body" data-v="cl">
 <span class="bk-k"><span data-l="es">Interactivo</span><span data-l="en">Interactive</span><span data-l="de">Interaktiv</span></span>
 <h3 class="bk-h"><span data-l="es">Compare los dos cuerpos</span><span data-l="en">Compare the two bodies</span><span data-l="de">Vergleichen Sie die beiden Körper</span></h3>
-<div class="bk-tg" role="group"><button type="button" data-v="cl" aria-pressed="false"><span data-l="es">Canon clásico</span><span data-l="en">Classical canon</span><span data-l="de">Klassischer Kanon</span></button><button type="button" data-v="gr" aria-pressed="true"><span data-l="es">Cuerpo grotesco</span><span data-l="en">Grotesque body</span><span data-l="de">Grotesker Körper</span></button></div>
+<div class="bk-tg" role="group"><button type="button" data-v="cl" aria-pressed="true"><span data-l="es">Canon clásico</span><span data-l="en">Classical canon</span><span data-l="de">Klassischer Kanon</span></button><button type="button" data-v="gr" aria-pressed="false"><span data-l="es">Cuerpo grotesco</span><span data-l="en">Grotesque body</span><span data-l="de">Grotesker Körper</span></button></div>
 <div class="bk-pair">
 <div class="bk-body">
-<svg class="bk-viz" viewBox="0 0 240 320" role="img" aria-label="Figura clásica cerrada o figura grotesca abierta">
+<svg class="bk-viz" viewBox="0 0 240 320" role="img" aria-label="Figura clásica cerrada o anciana embarazada que ríe, al modo de las terracotas de Kerch">
 <g class="g-cl">
 <rect class="frm" x="58" y="14" width="124" height="292" rx="4"/>
 <circle class="stone" cx="120" cy="56" r="22"/>
@@ -560,21 +566,27 @@
 </g>
 <g class="g-gr">
 <path class="root" d="M0 292 H240"/>
-<path class="root" d="M96 286 C90 300 78 306 66 312 M98 288 C100 302 96 310 92 318 M146 286 C152 300 166 306 178 312 M144 288 C142 302 148 312 150 318"/>
-<path class="leaf" d="M26 292 C22 276 26 266 34 258 C36 270 34 282 26 292Z"/><path class="leaf" d="M210 292 C214 276 210 266 202 258 C200 270 202 282 210 292Z"/>
-<path class="flesh" d="M90 228 L84 286 L104 288 L108 236 Z"/><path class="flesh" d="M150 228 L156 286 L136 288 L132 236 Z"/>
-<ellipse class="flesh" cx="120" cy="186" rx="70" ry="62"/>
-<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:12;stroke:var(--ink)"/>
-<path class="flesh" d="M54 160 C34 150 22 128 14 104 M186 160 C208 148 220 124 230 98" style="fill:none;stroke-width:8;stroke:oklch(0.8 0.09 40)"/>
-<circle class="flesh" cx="120" cy="84" r="32"/>
-<path class="flesh" d="M116 76 C136 74 156 88 148 98 C140 104 126 98 120 92 Z"/>
-<ellipse cx="120" cy="104" rx="14" ry="9" fill="var(--ink)"/>
-<circle cx="106" cy="72" r="4" fill="var(--ink)"/><circle cx="134" cy="70" r="4" fill="var(--ink)"/>
-<circle class="baby" cx="168" cy="206" r="16"/><circle cx="163" cy="203" r="2" fill="var(--ink)"/><circle cx="173" cy="203" r="2" fill="var(--ink)"/><path d="M163 212 q5 4 10 0" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
-<circle cx="120" cy="190" r="4" fill="var(--ink)"/>
+<path class="root" d="M88 290 C82 302 70 308 58 314 M96 291 C98 303 94 311 90 318 M182 291 C188 302 200 308 212 313 M176 291 C174 303 178 312 180 318"/>
+<path class="leaf" d="M22 292 C18 276 22 266 30 258 C32 270 30 282 22 292Z"/><path class="leaf" d="M222 292 C226 278 222 268 214 262 C212 272 214 284 222 292Z"/>
+<path class="cloak" d="M178 92 C174 70 142 64 128 84 C112 108 92 124 70 156 C50 196 52 248 70 286 L92 286 C74 246 72 200 92 164 C108 138 128 120 142 104 C152 96 166 92 178 92 Z"/>
+<path class="clay" d="M104 250 C140 236 182 230 200 244 C210 254 204 274 198 288 L176 288 C180 276 182 268 176 264 C156 272 128 282 104 284 Z"/>
+<path class="clay" d="M86 284 C62 252 62 192 94 154 C110 136 134 138 142 158 C148 176 140 190 132 196 L124 284 Z"/>
+<ellipse class="clay" cx="186" cy="289" rx="16" ry="5"/>
+<ellipse class="clay" cx="142" cy="226" rx="44" ry="42"/>
+<circle class="fetus" cx="134" cy="220" r="8"/><path class="fetus" d="M141 216 C156 210 168 226 162 242 C156 256 136 256 128 244"/>
+<path class="clay" d="M124 168 C150 166 164 182 154 198 C146 206 130 198 126 188 Z"/>
+<path d="M112 152 C98 176 100 200 150 214" fill="none" stroke="var(--ink)" stroke-width="13" stroke-linecap="round"/>
+<path d="M112 152 C98 176 100 200 150 214" fill="none" stroke="oklch(0.66 0.11 45)" stroke-width="8.5" stroke-linecap="round"/>
+<ellipse class="clay" cx="154" cy="214" rx="8" ry="6"/>
+<path class="clay" d="M116 156 C122 138 134 128 150 126 L156 132 C142 140 128 148 116 156 Z"/>
+<ellipse class="clay" cx="158" cy="110" rx="27" ry="29"/>
+<path class="cloak" d="M184 96 C178 72 140 68 130 92 C128 104 134 116 140 124 C142 108 150 96 164 94 C172 93 180 94 184 96 Z"/>
+<ellipse class="clay" cx="186" cy="107" rx="8" ry="9"/>
+<path d="M164 122 Q176 118 182 120 Q178 134 164 132 Z" fill="var(--ink)"/>
+<path class="ink" d="M160 102 q6 -6 13 -1 M152 112 q-5 9 1 18 M128 136 q8 5 16 2" style="stroke-width:1.8"/>
 </g>
 </svg>
-<p class="bk-cap"><span data-l="es">Esquema didáctico, no una obra histórica: el cuerpo clásico, cerrado en su marco; el grotesco, abierto, con otro cuerpo naciendo y raíces que se hunden en la tierra.</span><span data-l="en">A teaching sketch, not a historical artwork: the classical body, closed in its frame; the grotesque one, open, with another body being born and roots sinking into the earth.</span><span data-l="de">Didaktische Skizze, kein historisches Werk: der klassische Körper, geschlossen in seinem Rahmen; der groteske, offen, mit einem weiteren Körper, der geboren wird, und Wurzeln, die in die Erde reichen.</span></p>
+<p class="bk-cap"><span data-l="es">Esquema didáctico, no una obra histórica: el cuerpo clásico, cerrado en su marco; el grotesco, inspirado en las terracotas de Kerch: una anciana embarazada que ríe, con otro cuerpo dentro y raíces que se hunden en la tierra.</span><span data-l="en">A teaching sketch, not a historical artwork: the classical body, closed in its frame; the grotesque one, inspired by the Kerch terracottas: a laughing pregnant old woman, with another body inside her and roots sinking into the earth.</span><span data-l="de">Didaktische Skizze, kein historisches Werk: der klassische Körper, geschlossen in seinem Rahmen; der groteske, nach dem Vorbild der Terrakotten aus Kertsch: eine lachende schwangere Alte, mit einem weiteren Körper in sich und Wurzeln, die in die Erde reichen.</span></p>
 </div>
 <div class="bk-cmp">
 <div class="bk-row hd"><span></span><span class="a"><span data-l="es">Canon clásico</span><span data-l="en">Classical</span><span data-l="de">Klassisch</span></span><span class="b"><span data-l="es">Grotesco</span><span data-l="en">Grotesque</span><span data-l="de">Grotesk</span></span></div>
@@ -733,12 +745,12 @@
 <div class="slogan">"Where carnival world goes digital unfurled."</div>
 </div>
 <div class="col">
-<h5>Sections</h5>
+<h5><span data-l="es">Secciones</span><span data-l="en">Sections</span><span data-l="de">Rubriken</span></h5>
 <ul>
-<li><a href="index.html#project">Project &amp; Me</a></li>
-<li><a href="index.html#carnival">The Carnival</a></li>
-<li><a href="index.html#world">Atlas</a></li>
-<li><a href="archive.html">Archive</a></li>
+<li><a href="index.html#project"><span data-l="es">El proyecto y yo</span><span data-l="en">Project &amp; Me</span><span data-l="de">Projekt und ich</span></a></li>
+<li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
+<li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
+<li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
 </ul>
 </div>
 <div class="col">
@@ -749,14 +761,14 @@
 </ul>
 </div>
 <div class="col">
-<h5>Contact</h5>
+<h5><span data-l="es">Contacto</span><span data-l="en">Contact</span><span data-l="de">Kontakt</span></h5>
 <ul>
 <li>oscaraquite.x@gmail.com</li>
 <li>Luitpoldstraße 10<br />93047 Regensburg, DE</li>
 </ul>
 </div>
 <div class="legal">
-<span>© 2026 Carnavarium · A Digital Humanities Project</span>
+<span>© 2026 Carnavarium · <span data-l="es">Un proyecto de humanidades digitales</span><span data-l="en">A Digital Humanities Project</span><span data-l="de">Ein Digital-Humanities-Projekt</span></span>
 <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
 </div>
 </div>
@@ -816,7 +828,7 @@ var sc=0,scEl=document.getElementById("bk-sc");
 document.querySelectorAll("#bk-qs .bk-q").forEach(function(q){q.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){if(q.classList.contains("done"))return;b.classList.add("pick");var ok=b.dataset.c===q.dataset.a;q.classList.add("done",ok?"ok":"no");if(ok){sc++;scEl.textContent=sc}})})});
 })();
 </script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=2" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=3" defer></script>
 <script src="js/read-left.js" defer></script>
 </body>
 </html>
