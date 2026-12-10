@@ -1006,7 +1006,7 @@ function HeroHighlights() {
         var r = document.createRange();
         r.selectNodeContents(hl);
         var Gl = lg.offsetWidth,
-          Gh = r.getBoundingClientRect().width,
+          Gh = hlWidth(hl) || r.getBoundingClientRect().width,
           G = Math.max(Gl, Gh),
           C = mn.clientWidth;
         /* logo y titular centrados entre sí: el más estrecho se desplaza al centro del más ancho */
@@ -1238,6 +1238,249 @@ function HeroHighlights() {
     }, it.ext ? "↗" : "→"));
   }))));
 }
+
+/* Lema con «digital» como bisagra: «digital» no cambia nunca; el resto se descifra.
+   Mientras el titular se desliza hacia el centro (transición de «left» en .hero-main), sus letras se revuelven
+   con letras sacadas de las tres versiones del lema y van encajando de izquierda a derecha, al ritmo del
+   deslizamiento, hasta leerse en el idioma elegido justo al llegar. Donde no hay deslizamiento (≤1180 px),
+   el descifrado ocurre al cargar. El texto real del <h1> (para buscadores y lectores de pantalla) es solo
+   el del idioma elegido; la capa animada es aria-hidden. */
+var HL = {
+  en: {
+    l1: "Where carnival",
+    pre: "world goes",
+    post: "",
+    l3: "unfurled."
+  },
+  es: {
+    l1: "Donde el carnaval",
+    pre: "del mundo,",
+    post: ",",
+    l3: "se despliega."
+  },
+  de: {
+    l1: "Wo die Karnevalswelt",
+    pre: "sich schon",
+    post: "",
+    l3: "entfaltet."
+  }
+};
+var HL_ORDER = ["es", "en", "de"];
+/* Ancho del lema en el idioma elegido (para centrarlo bajo el logo); no cuenta las otras versiones ni el texto oculto */
+var hlWidth = function hlWidth(hl) {
+  var vis = hl.querySelector(".hl-vis");
+  if (!vis) return 0;
+  if (hl.classList.contains("hl-scr")) return +hl.dataset.w || 0; /* mientras se descifra, el ancho del texto final */
+  var L = vis.getBoundingClientRect().left,
+    l = getLang();
+  return Math.max.apply(Math, _toConsumableArray(_toConsumableArray(vis.querySelectorAll(".hl-line")).map(function (line) {
+    return Math.max.apply(Math, _toConsumableArray(_toConsumableArray(line.querySelectorAll(".hl-v[data-hl=\"".concat(l, "\"], em"))).map(function (e) {
+      return e.getBoundingClientRect().right;
+    }))) - L;
+  })));
+};
+/* Letras para revolver: las de las tres versiones del lema, más ñ ä ö ü ß é aunque no aparezcan en él */
+var isLetter = function isLetter(c) {
+  return c.toLowerCase() !== c.toUpperCase();
+};
+var HL_POOL = _toConsumableArray(new Set([].concat(_toConsumableArray(Object.values(HL).flatMap(function (h) {
+  return _toConsumableArray((h.l1 + h.pre + h.l3).toLowerCase());
+})), _toConsumableArray("ñäöüßé")).filter(isLetter)));
+/* cada letra se cambia por otra de anchura parecida (estrecha, media o ancha), para que las líneas apenas cambien de ancho */
+var hlCls = function hlCls(c) {
+  var l = c.toLowerCase();
+  return "ijlftr".includes(l) ? 0 : "mw".includes(l) ? 2 : 1;
+};
+var HL_POOLS = [0, 1, 2].map(function (k) {
+  return HL_POOL.filter(function (c) {
+    return hlCls(c) === k;
+  });
+});
+var hlRand = function hlRand(c) {
+  var p = HL_POOLS[hlCls(c)].length ? HL_POOLS[hlCls(c)] : HL_POOL,
+    r = p[Math.random() * p.length | 0];
+  return c === c.toLowerCase() || r === "ß" ? r : r.toUpperCase();
+}; /* ß en mayúscula sería «SS» (dos letras) */
+var HL_PARTS = ["l1", "pre", "l3"];
+/* cubic-bezier(.7,0,.2,1), la misma curva del deslizamiento de .hero-main */
+var hlEase = function hlEase(t) {
+  var bx = function bx(u) {
+    return 3 * u * (1 - u) * (1 - u) * .7 + 3 * u * u * (1 - u) * .2 + u * u * u;
+  };
+  var by = function by(u) {
+    return 3 * u * u * (1 - u) + u * u * u;
+  };
+  var lo = 0,
+    hi = 1;
+  for (var k = 0; k < 24; k++) {
+    var m = (lo + hi) / 2;
+    if (bx(m) < t) lo = m;else hi = m;
+  }
+  return by((lo + hi) / 2);
+};
+var hlFull = function hlFull(l) {
+  var h = HL[l];
+  return "".concat(h.l1, " ").concat(h.pre, " digital").concat(h.post, " ").concat(h.l3);
+};
+function HeroHeadline() {
+  var _useState1 = useState(getLang()),
+    _useState10 = _slicedToArray(_useState1, 2),
+    show = _useState10[0],
+    setShow = _useState10[1];
+  var _useState11 = useState(null),
+    _useState12 = _slicedToArray(_useState11, 2),
+    out = _useState12[0],
+    setOut = _useState12[1];
+  var _useState13 = useState(null),
+    _useState14 = _slicedToArray(_useState13, 2),
+    scr = _useState14[0],
+    setScr = _useState14[1];
+  var cur = React.useRef(show);
+  var h1 = React.useRef(null);
+  React.useEffect(function () {
+    var timers = [];
+    var clear = function clear() {
+      while (timers.length) clearTimeout(timers.pop());
+    };
+    var step = function step(l) {
+      if (l === cur.current) return;
+      setOut(cur.current);
+      cur.current = l;
+      setShow(l);
+      timers.push(setTimeout(function () {
+        return setOut(null);
+      }, 900));
+    };
+    /* si el lector cambia de idioma, se corta la vuelta, el lema pasa a su idioma y el titular se recentra con una transición */
+    var mo = new MutationObserver(function () {
+      clear();
+      stopScr();
+      step(getLang());
+      var h = h1.current;
+      if (h) {
+        h.classList.add("hl-move");
+        timers.push(setTimeout(function () {
+          return h.classList.remove("hl-move");
+        }, 1000));
+      }
+      window.dispatchEvent(new Event("resize"));
+    });
+    mo.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-lang"]
+    });
+    /* descifrado: las letras aún no encajadas cambian ~20 veces por segundo; encajan de izquierda a derecha según
+       el avance del deslizamiento (misma curva y duración), y la última encaja al llegar */
+    var h = h1.current,
+      main = h && h.closest(".hero-main");
+    var raf = 0,
+      spun = false;
+    function stopScr() {
+      cancelAnimationFrame(raf);
+      raf = 0;
+      setScr(null);
+      if (h) {
+        h.classList.remove("hl-scr");
+        var p = h.querySelector(".hl-pre");
+        if (p) {
+          p.style.width = "";
+          p.style.gridTemplateColumns = "";
+        }
+      }
+    }
+    var scramble = function scramble(dur) {
+      if (spun || !h) return;
+      spun = true;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var txt = HL[getLang()],
+        N = HL_PARTS.reduce(function (n, p) {
+          return n + txt[p].length;
+        }, 0);
+      /* se fija el ancho del texto final y el de la columna antes de «digital», para que nada se mueva */
+      h.dataset.w = hlWidth(h);
+      h.classList.add("hl-scr");
+      /* si las letras revueltas salen más anchas, desbordan hacia la izquierda y no pisan «digital» */
+      var pre = h.querySelector(".hl-pre");
+      if (pre) {
+        pre.style.width = pre.getBoundingClientRect().width + "px";
+        pre.style.gridTemplateColumns = "100%";
+      }
+      var t0 = performance.now();
+      var last = 0;
+      var _frame = function frame(now) {
+        var t = Math.min(1, (now - t0) / dur);
+        /* la curva es muy lenta al final: el titular llega a la vista hacia el 97 % del recorrido */
+        var fixed = Math.floor(Math.min(1, hlEase(t) / .97) * N);
+        if (t >= 1 || fixed >= N) {
+          stopScr();
+          return;
+        }
+        if (now - last > 48) {
+          last = now;
+          var k = 0;
+          var o = {};
+          HL_PARTS.forEach(function (p) {
+            o[p] = _toConsumableArray(txt[p]).map(function (c) {
+              return k++ < fixed || !isLetter(c) ? c : hlRand(c);
+            }).join("");
+          });
+          setScr(o);
+        }
+        raf = requestAnimationFrame(_frame);
+      };
+      raf = requestAnimationFrame(_frame);
+    };
+    var onRun = function onRun(e) {
+      if (e.target === main && e.propertyName === "left") scramble((parseFloat(getComputedStyle(main).transitionDuration) || .6) * 1000);
+    };
+    if (main) main.addEventListener("transitionrun", onRun);
+    /* sin deslizamiento (pantallas estrechas): el descifrado ocurre al cargar */
+    if (window.innerWidth <= 1180) timers.push(setTimeout(function () {
+      return scramble(700);
+    }, 250));
+    return function () {
+      clear();
+      stopScr();
+      mo.disconnect();
+      if (main) main.removeEventListener("transitionrun", onRun);
+    };
+  }, []);
+  var stack = function stack(part, cls) {
+    return /*#__PURE__*/React.createElement("span", {
+      className: "hl-stack" + (cls ? " " + cls : "")
+    }, HL_ORDER.map(function (l) {
+      return /*#__PURE__*/React.createElement("span", {
+        key: l,
+        "data-hl": l,
+        className: "hl-v" + (l === show ? " on" : "") + (l === out ? " out" : "")
+      }, (scr && l === show && scr[part] != null ? scr[part] : HL[l][part]).split(" ").filter(Boolean).map(function (w, k, a) {
+        return /*#__PURE__*/React.createElement(React.Fragment, {
+          key: k
+        }, /*#__PURE__*/React.createElement("span", {
+          className: "w",
+          style: {
+            "--i": k
+          }
+        }, w), k < a.length - 1 ? " " : "");
+      }));
+    }));
+  };
+  return /*#__PURE__*/React.createElement("h1", {
+    ref: h1,
+    className: "hero-headline hl-hinge"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "hl-sr"
+  }, T(hlFull("es"), hlFull("en"), hlFull("de"))), /*#__PURE__*/React.createElement("span", {
+    className: "hl-vis",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "hl-line"
+  }, stack("l1")), /*#__PURE__*/React.createElement("span", {
+    className: "hl-line hl-mid"
+  }, stack("pre", "hl-pre"), /*#__PURE__*/React.createElement("em", null, "digital"), stack("post")), /*#__PURE__*/React.createElement("span", {
+    className: "hl-line"
+  }, stack("l3"))));
+}
 function Hero() {
   return /*#__PURE__*/React.createElement("section", {
     className: "hero"
@@ -1249,9 +1492,7 @@ function Hero() {
     className: "hero-main"
   }, /*#__PURE__*/React.createElement("div", {
     className: "hero-logo-wrap"
-  }, /*#__PURE__*/React.createElement(window.LogoAnimation, null)), /*#__PURE__*/React.createElement("h1", {
-    className: "hero-headline"
-  }, "Where carnival", /*#__PURE__*/React.createElement("br", null), "world goes ", /*#__PURE__*/React.createElement("em", null, "digital"), /*#__PURE__*/React.createElement("br", null), "unfurled.")), /*#__PURE__*/React.createElement(HeroHighlights, null)), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(window.LogoAnimation, null)), /*#__PURE__*/React.createElement(HeroHeadline, null)), /*#__PURE__*/React.createElement(HeroHighlights, null)), /*#__PURE__*/React.createElement("div", {
     className: "hero-meta"
   }, /*#__PURE__*/React.createElement("p", {
     className: "lede"
@@ -1414,13 +1655,13 @@ var WORLD_BANNERS = {
 function WorldCarousel(_ref3) {
   var children = _ref3.children;
   var ref = React.useRef(null);
-  var _useState1 = useState({
+  var _useState15 = useState({
       page: 0,
       pages: 1
     }),
-    _useState10 = _slicedToArray(_useState1, 2),
-    st = _useState10[0],
-    setSt = _useState10[1];
+    _useState16 = _slicedToArray(_useState15, 2),
+    st = _useState16[0],
+    setSt = _useState16[1];
   var update = function update() {
     var el = ref.current;
     if (!el) return;
@@ -2007,10 +2248,10 @@ var ARCHIVE_TYPES = {
   Music: T("Música", "Music", "Musik")
 };
 function Archive() {
-  var _useState11 = useState("All"),
-    _useState12 = _slicedToArray(_useState11, 2),
-    filter = _useState12[0],
-    setFilter = _useState12[1];
+  var _useState17 = useState("All"),
+    _useState18 = _slicedToArray(_useState17, 2),
+    filter = _useState18[0],
+    setFilter = _useState18[1];
   /* Solo los objetos que de verdad están en el archivo (los mismos de archive.jsx). */
   var items = [{
     id: "AR-1303",
@@ -2292,14 +2533,14 @@ var RESEARCH_LINES = {
   data: T("Datos abiertos y metadatos", "Open data and metadata", "Offene Daten und Metadaten")
 };
 function Research() {
-  var _useState13 = useState("All"),
-    _useState14 = _slicedToArray(_useState13, 2),
-    cat = _useState14[0],
-    setCat = _useState14[1];
-  var _useState15 = useState(null),
-    _useState16 = _slicedToArray(_useState15, 2),
-    hover = _useState16[0],
-    setHover = _useState16[1];
+  var _useState19 = useState("All"),
+    _useState20 = _slicedToArray(_useState19, 2),
+    cat = _useState20[0],
+    setCat = _useState20[1];
+  var _useState21 = useState(null),
+    _useState22 = _slicedToArray(_useState21, 2),
+    hover = _useState22[0],
+    setHover = _useState22[1];
   var list = [{
     date: "2026-10-19",
     cat: "Datasets",
@@ -2397,10 +2638,10 @@ function Research() {
     });
   });
   // newest first; the newest item with a feature card is the default featured one
-  var _useState17 = useState(null),
-    _useState18 = _slicedToArray(_useState17, 2),
-    line = _useState18[0],
-    setLine = _useState18[1];
+  var _useState23 = useState(null),
+    _useState24 = _slicedToArray(_useState23, 2),
+    line = _useState24[0],
+    setLine = _useState24[1];
   var lineKeys = Object.keys(RESEARCH_LINES).filter(function (k) {
     return list.some(function (a) {
       return (a.lines || []).includes(k);
@@ -2550,12 +2791,12 @@ function Research() {
     body: FEATURES.samba.deck,
     figs: ["csec"]
   }];
-  var _useState19 = useState({
+  var _useState25 = useState({
       music: true
     }),
-    _useState20 = _slicedToArray(_useState19, 2),
-    openL = _useState20[0],
-    setOpenL = _useState20[1];
+    _useState26 = _slicedToArray(_useState25, 2),
+    openL = _useState26[0],
+    setOpenL = _useState26[1];
   var toggleL = function toggleL(k) {
     return setOpenL(function (o) {
       return o[k] ? {} : _defineProperty({}, k, true);

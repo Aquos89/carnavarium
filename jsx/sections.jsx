@@ -109,7 +109,7 @@ function HeroHighlights() {
         const tb = top.getBoundingClientRect(), railL = wideRef.current ? (+el.dataset.hl || 0) : el.getBoundingClientRect().left;
         if (railL) top.style.setProperty("--gmax", Math.floor(Math.max(320, 2 * (railL - 24 - (tb.left + tb.width / 2)))) + "px");
         const r = document.createRange(); r.selectNodeContents(hl);
-        const Gl = lg.offsetWidth, Gh = r.getBoundingClientRect().width, G = Math.max(Gl, Gh), C = mn.clientWidth;
+        const Gl = lg.offsetWidth, Gh = hlWidth(hl) || r.getBoundingClientRect().width, G = Math.max(Gl, Gh), C = mn.clientWidth;
         /* logo y titular centrados entre sí: el más estrecho se desplaza al centro del más ancho */
         top.style.setProperty("--lgo", Math.round((G - Gl) / 2) + "px");
         top.style.setProperty("--hlo", Math.round((G - Gh) / 2) + "px");
@@ -183,6 +183,122 @@ function HeroHighlights() {
   );
 }
 
+/* Lema con «digital» como bisagra: «digital» no cambia nunca; el resto se descifra.
+   Mientras el titular se desliza hacia el centro (transición de «left» en .hero-main), sus letras se revuelven
+   con letras sacadas de las tres versiones del lema y van encajando de izquierda a derecha, al ritmo del
+   deslizamiento, hasta leerse en el idioma elegido justo al llegar. Donde no hay deslizamiento (≤1180 px),
+   el descifrado ocurre al cargar. El texto real del <h1> (para buscadores y lectores de pantalla) es solo
+   el del idioma elegido; la capa animada es aria-hidden. */
+const HL = {
+  en: { l1: "Where carnival", pre: "world goes", post: "", l3: "unfurled." },
+  es: { l1: "Donde el carnaval", pre: "del mundo,", post: ",", l3: "se despliega." },
+  de: { l1: "Wo die Karnevalswelt", pre: "sich schon", post: "", l3: "entfaltet." },
+};
+const HL_ORDER = ["es", "en", "de"];
+/* Ancho del lema en el idioma elegido (para centrarlo bajo el logo); no cuenta las otras versiones ni el texto oculto */
+const hlWidth = (hl) => {
+  const vis = hl.querySelector(".hl-vis"); if (!vis) return 0;
+  if (hl.classList.contains("hl-scr")) return +hl.dataset.w || 0; /* mientras se descifra, el ancho del texto final */
+  const L = vis.getBoundingClientRect().left, l = getLang();
+  return Math.max(...[...vis.querySelectorAll(".hl-line")].map(line => Math.max(...[...line.querySelectorAll(`.hl-v[data-hl="${l}"], em`)].map(e => e.getBoundingClientRect().right)) - L));
+};
+/* Letras para revolver: las de las tres versiones del lema, más ñ ä ö ü ß é aunque no aparezcan en él */
+const isLetter = (c) => c.toLowerCase() !== c.toUpperCase();
+const HL_POOL = [...new Set([...Object.values(HL).flatMap(h => [...(h.l1 + h.pre + h.l3).toLowerCase()]), ..."ñäöüßé"].filter(isLetter))];
+/* cada letra se cambia por otra de anchura parecida (estrecha, media o ancha), para que las líneas apenas cambien de ancho */
+const hlCls = (c) => { const l = c.toLowerCase(); return "ijlftr".includes(l) ? 0 : "mw".includes(l) ? 2 : 1; };
+const HL_POOLS = [0, 1, 2].map(k => HL_POOL.filter(c => hlCls(c) === k));
+const hlRand = (c) => { const p = HL_POOLS[hlCls(c)].length ? HL_POOLS[hlCls(c)] : HL_POOL, r = p[Math.random() * p.length | 0]; return c === c.toLowerCase() || r === "ß" ? r : r.toUpperCase(); }; /* ß en mayúscula sería «SS» (dos letras) */
+const HL_PARTS = ["l1", "pre", "l3"];
+/* cubic-bezier(.7,0,.2,1), la misma curva del deslizamiento de .hero-main */
+const hlEase = (t) => {
+  const bx = (u) => 3 * u * (1 - u) * (1 - u) * .7 + 3 * u * u * (1 - u) * .2 + u * u * u;
+  const by = (u) => 3 * u * u * (1 - u) + u * u * u;
+  let lo = 0, hi = 1;
+  for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (bx(m) < t) lo = m; else hi = m; }
+  return by((lo + hi) / 2);
+};
+const hlFull = (l) => { const h = HL[l]; return `${h.l1} ${h.pre} digital${h.post} ${h.l3}`; };
+
+function HeroHeadline() {
+  const [show, setShow] = useState(getLang());
+  const [out, setOut] = useState(null);
+  const [scr, setScr] = useState(null);
+  const cur = React.useRef(show);
+  const h1 = React.useRef(null);
+  React.useEffect(() => {
+    const timers = [];
+    const clear = () => { while (timers.length) clearTimeout(timers.pop()); };
+    const step = (l) => {
+      if (l === cur.current) return;
+      setOut(cur.current); cur.current = l; setShow(l);
+      timers.push(setTimeout(() => setOut(null), 900));
+    };
+    /* si el lector cambia de idioma, se corta la vuelta, el lema pasa a su idioma y el titular se recentra con una transición */
+    const mo = new MutationObserver(() => {
+      clear(); stopScr(); step(getLang());
+      const h = h1.current; if (h) { h.classList.add("hl-move"); timers.push(setTimeout(() => h.classList.remove("hl-move"), 1000)); }
+      window.dispatchEvent(new Event("resize"));
+    });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+    /* descifrado: las letras aún no encajadas cambian ~20 veces por segundo; encajan de izquierda a derecha según
+       el avance del deslizamiento (misma curva y duración), y la última encaja al llegar */
+    const h = h1.current, main = h && h.closest(".hero-main");
+    let raf = 0, spun = false;
+    function stopScr() {
+      cancelAnimationFrame(raf); raf = 0; setScr(null);
+      if (h) { h.classList.remove("hl-scr"); const p = h.querySelector(".hl-pre"); if (p) { p.style.width = ""; p.style.gridTemplateColumns = ""; } }
+    }
+    const scramble = (dur) => {
+      if (spun || !h) return; spun = true;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const txt = HL[getLang()], N = HL_PARTS.reduce((n, p) => n + txt[p].length, 0);
+      /* se fija el ancho del texto final y el de la columna antes de «digital», para que nada se mueva */
+      h.dataset.w = hlWidth(h); h.classList.add("hl-scr");
+      /* si las letras revueltas salen más anchas, desbordan hacia la izquierda y no pisan «digital» */
+      const pre = h.querySelector(".hl-pre"); if (pre) { pre.style.width = pre.getBoundingClientRect().width + "px"; pre.style.gridTemplateColumns = "100%"; }
+      const t0 = performance.now(); let last = 0;
+      const frame = (now) => {
+        const t = Math.min(1, (now - t0) / dur);
+        /* la curva es muy lenta al final: el titular llega a la vista hacia el 97 % del recorrido */
+        const fixed = Math.floor(Math.min(1, hlEase(t) / .97) * N);
+        if (t >= 1 || fixed >= N) { stopScr(); return; }
+        if (now - last > 48) {
+          last = now; let k = 0; const o = {};
+          HL_PARTS.forEach(p => { o[p] = [...txt[p]].map(c => (k++ < fixed || !isLetter(c)) ? c : hlRand(c)).join(""); });
+          setScr(o);
+        }
+        raf = requestAnimationFrame(frame);
+      };
+      raf = requestAnimationFrame(frame);
+    };
+    const onRun = (e) => { if (e.target === main && e.propertyName === "left") scramble((parseFloat(getComputedStyle(main).transitionDuration) || .6) * 1000); };
+    if (main) main.addEventListener("transitionrun", onRun);
+    /* sin deslizamiento (pantallas estrechas): el descifrado ocurre al cargar */
+    if (window.innerWidth <= 1180) timers.push(setTimeout(() => scramble(700), 250));
+    return () => { clear(); stopScr(); mo.disconnect(); if (main) main.removeEventListener("transitionrun", onRun); };
+  }, []);
+  const stack = (part, cls) => (
+    <span className={"hl-stack" + (cls ? " " + cls : "")}>
+      {HL_ORDER.map(l => (
+        <span key={l} data-hl={l} className={"hl-v" + (l === show ? " on" : "") + (l === out ? " out" : "")}>
+          {((scr && l === show && scr[part] != null) ? scr[part] : HL[l][part]).split(" ").filter(Boolean).map((w, k, a) => <React.Fragment key={k}><span className="w" style={{ "--i": k }}>{w}</span>{k < a.length - 1 ? " " : ""}</React.Fragment>)}
+        </span>
+      ))}
+    </span>
+  );
+  return (
+    <h1 ref={h1} className="hero-headline hl-hinge">
+      <span className="hl-sr">{T(hlFull("es"), hlFull("en"), hlFull("de"))}</span>
+      <span className="hl-vis" aria-hidden="true">
+        <span className="hl-line">{stack("l1")}</span>
+        <span className="hl-line hl-mid">{stack("pre", "hl-pre")}<em>digital</em>{stack("post")}</span>
+        <span className="hl-line">{stack("l3")}</span>
+      </span>
+    </h1>
+  );
+}
+
 function Hero() {
   return (
     <section className="hero">
@@ -195,11 +311,7 @@ function Hero() {
         <window.LogoAnimation />
         </div>
 
-        <h1 className="hero-headline">
-          Where carnival<br/>
-          world goes <em>digital</em><br/>
-          unfurled.
-        </h1>
+        <HeroHeadline />
         </div>
         <HeroHighlights />
         </div>
