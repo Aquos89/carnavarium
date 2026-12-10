@@ -202,13 +202,13 @@ const hlWidth = (hl) => {
   const L = vis.getBoundingClientRect().left, l = getLang();
   return Math.max(...[...vis.querySelectorAll(".hl-line")].map(line => Math.max(...[...line.querySelectorAll(`.hl-v[data-hl="${l}"], em`)].map(e => e.getBoundingClientRect().right)) - L));
 };
-/* Letras para revolver: las de las tres versiones del lema (con ñ, ä, ü…) */
+/* Letras para revolver: las de las tres versiones del lema, más ñ ä ö ü ß é aunque no aparezcan en él */
 const isLetter = (c) => c.toLowerCase() !== c.toUpperCase();
-const HL_POOL = [...new Set(Object.values(HL).flatMap(h => [...(h.l1 + h.pre + h.l3).toLowerCase()]).filter(isLetter))];
+const HL_POOL = [...new Set([...Object.values(HL).flatMap(h => [...(h.l1 + h.pre + h.l3).toLowerCase()]), ..."ñäöüßé"].filter(isLetter))];
 /* cada letra se cambia por otra de anchura parecida (estrecha, media o ancha), para que las líneas apenas cambien de ancho */
 const hlCls = (c) => { const l = c.toLowerCase(); return "ijlftr".includes(l) ? 0 : "mw".includes(l) ? 2 : 1; };
 const HL_POOLS = [0, 1, 2].map(k => HL_POOL.filter(c => hlCls(c) === k));
-const hlRand = (c) => { const p = HL_POOLS[hlCls(c)].length ? HL_POOLS[hlCls(c)] : HL_POOL, r = p[Math.random() * p.length | 0]; return c === c.toLowerCase() ? r : r.toUpperCase(); };
+const hlRand = (c) => { const p = HL_POOLS[hlCls(c)].length ? HL_POOLS[hlCls(c)] : HL_POOL, r = p[Math.random() * p.length | 0]; return c === c.toLowerCase() || r === "ß" ? r : r.toUpperCase(); }; /* ß en mayúscula sería «SS» (dos letras) */
 const HL_PARTS = ["l1", "pre", "l3"];
 /* cubic-bezier(.7,0,.2,1), la misma curva del deslizamiento de .hero-main */
 const hlEase = (t) => {

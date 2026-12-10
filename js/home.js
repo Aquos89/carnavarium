@@ -1279,13 +1279,13 @@ var hlWidth = function hlWidth(hl) {
     }))) - L;
   })));
 };
-/* Letras para revolver: las de las tres versiones del lema (con ñ, ä, ü…) */
+/* Letras para revolver: las de las tres versiones del lema, más ñ ä ö ü ß é aunque no aparezcan en él */
 var isLetter = function isLetter(c) {
   return c.toLowerCase() !== c.toUpperCase();
 };
-var HL_POOL = _toConsumableArray(new Set(Object.values(HL).flatMap(function (h) {
+var HL_POOL = _toConsumableArray(new Set([].concat(_toConsumableArray(Object.values(HL).flatMap(function (h) {
   return _toConsumableArray((h.l1 + h.pre + h.l3).toLowerCase());
-}).filter(isLetter)));
+})), _toConsumableArray("ñäöüßé")).filter(isLetter)));
 /* cada letra se cambia por otra de anchura parecida (estrecha, media o ancha), para que las líneas apenas cambien de ancho */
 var hlCls = function hlCls(c) {
   var l = c.toLowerCase();
@@ -1299,8 +1299,8 @@ var HL_POOLS = [0, 1, 2].map(function (k) {
 var hlRand = function hlRand(c) {
   var p = HL_POOLS[hlCls(c)].length ? HL_POOLS[hlCls(c)] : HL_POOL,
     r = p[Math.random() * p.length | 0];
-  return c === c.toLowerCase() ? r : r.toUpperCase();
-};
+  return c === c.toLowerCase() || r === "ß" ? r : r.toUpperCase();
+}; /* ß en mayúscula sería «SS» (dos letras) */
 var HL_PARTS = ["l1", "pre", "l3"];
 /* cubic-bezier(.7,0,.2,1), la misma curva del deslizamiento de .hero-main */
 var hlEase = function hlEase(t) {
