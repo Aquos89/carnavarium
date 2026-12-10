@@ -542,7 +542,7 @@ secs.forEach(function(s){var h2=s.querySelector("h2");if(!h2)return;var c=h2.clo
 
 function upd(){var y=innerHeight*.35,rb=r.getBoundingClientRect(),hd=document.querySelector(".ec-head"),hb=hd?hd.getBoundingClientRect().bottom:0,last=secs[secs.length-1].getBoundingClientRect().bottom,mq=matchMedia("(min-width:1200px) and (hover:hover) and (pointer:fine)").matches;r.classList.toggle("on",mq&&hb<innerHeight*.5&&last>200+rb.height);var cur=null;links.forEach(function(l){var b=l.s.getBoundingClientRect();if(b.top<=y&&b.bottom>y)cur=l;l.a.classList.remove("on")});if(cur){cur.a.classList.add("on");var b=cur.s.getBoundingClientRect();cur.a.style.setProperty("--p",Math.max(.04,Math.min(1,(y-b.top)/b.height)).toFixed(3))}}
 var it;function wake(){r.classList.remove("idle");clearTimeout(it);var dl=window.__ecRailDelay;if(dl===0)return;it=setTimeout(function(){r.classList.add("idle")},(dl||2.5)*1000)}addEventListener("scroll",function(){upd();wake()},{passive:true});r.addEventListener("mouseenter",function(){clearTimeout(it);r.classList.remove("idle")});r.addEventListener("mouseleave",wake);wake();addEventListener("resize",upd);upd()})()</script>
-<script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="js/recognition.js?v=17"></script><script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=3" defer></script>
+<script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="js/recognition.js?v=17"></script><script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=4" defer></script>
 <div id="ecTweaks"></div>
 <script>window.EC_TWEAKS = /*EDITMODE-BEGIN*/{
   "fondos": "color",
