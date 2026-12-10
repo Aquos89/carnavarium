@@ -1,17 +1,116 @@
 {
-  "descripcion": "Conceptos clave de las páginas de teoría del carnaval de Carnavarium. Generado por tools/build-conceptos.mjs; no editar a mano.",
+  "descripcion": "Conceptos clave de las páginas de teoría del carnaval de Carnavarium y sus relaciones. Generado por tools/build-conceptos.mjs a partir de theory-*.html; no editar a mano.",
   "teorias": [
     {
       "id": "bakhtin",
       "href": "theory-bakhtin.html",
-      "titulo": "El carnaval según Bajtín"
+      "titulo": {
+        "es": "El carnaval según Bajtín",
+        "en": "Carnival according to Bakhtin",
+        "de": "Der Karneval nach Bachtin"
+      },
+      "autor": {
+        "es": "Bajtín",
+        "en": "Bakhtin",
+        "de": "Bachtin"
+      },
+      "nombre": "Mijaíl Bajtín",
+      "obra": "La cultura popular en la Edad Media y en el Renacimiento",
+      "anio": 1965,
+      "color": "#f0b429"
     },
     {
       "id": "bernstein",
       "href": "theory-bernstein.html",
-      "titulo": "El carnaval amargo según Bernstein"
+      "titulo": {
+        "es": "El carnaval amargo según Bernstein",
+        "en": "The bitter carnival according to Bernstein",
+        "de": "Der bittere Karneval nach Bernstein"
+      },
+      "autor": {
+        "es": "Bernstein",
+        "en": "Bernstein",
+        "de": "Bernstein"
+      },
+      "nombre": "Michael André Bernstein",
+      "obra": "Bitter Carnival: Ressentiment and the Abject Hero",
+      "anio": 1992,
+      "color": "#e2604c"
     }
   ],
+  "tipos": {
+    "parte-de": {
+      "es": "forma parte de",
+      "en": "is part of",
+      "de": "ist Teil von",
+      "inv": {
+        "es": "incluye",
+        "en": "includes",
+        "de": "umfasst"
+      }
+    },
+    "produce": {
+      "es": "produce",
+      "en": "produces",
+      "de": "bringt hervor",
+      "inv": {
+        "es": "surge de",
+        "en": "arises from",
+        "de": "entsteht aus"
+      }
+    },
+    "encarna": {
+      "es": "encarna",
+      "en": "embodies",
+      "de": "verkörpert",
+      "inv": {
+        "es": "encarnado en",
+        "en": "embodied in",
+        "de": "verkörpert durch"
+      }
+    },
+    "precede": {
+      "es": "precede a",
+      "en": "precedes",
+      "de": "geht voraus",
+      "inv": {
+        "es": "tiene como antecedente",
+        "en": "is preceded by",
+        "de": "hat als Vorläufer"
+      }
+    },
+    "limita": {
+      "es": "pone límite a",
+      "en": "limits",
+      "de": "begrenzt",
+      "inv": {
+        "es": "limitado por",
+        "en": "limited by",
+        "de": "begrenzt durch"
+      }
+    },
+    "opuesto": {
+      "es": "se opone a",
+      "en": "is opposed to",
+      "de": "steht gegenüber",
+      "inv": {
+        "es": "se opone a",
+        "en": "is opposed to",
+        "de": "steht gegenüber"
+      },
+      "simetrica": true
+    },
+    "cuestiona": {
+      "es": "cuestiona",
+      "en": "questions",
+      "de": "hinterfragt",
+      "inv": {
+        "es": "cuestionado por",
+        "en": "questioned by",
+        "de": "hinterfragt durch"
+      }
+    }
+  },
   "conceptos": [
     {
       "id": "cultura-comica-popular",
@@ -1314,6 +1413,320 @@
           }
         }
       ]
+    }
+  ],
+  "relaciones": [
+    {
+      "de": "cultura-comica-popular",
+      "a": "segunda-vida",
+      "tipo": "produce",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "fiesta-oficial",
+      "a": "segunda-vida",
+      "tipo": "opuesto",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "suspension-de-jerarquias",
+      "a": "segunda-vida",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "sin-candilejas",
+      "a": "segunda-vida",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "frontera-arte-vida",
+      "a": "segunda-vida",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "bufon",
+      "a": "principio-carnavalesco",
+      "tipo": "encarna",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "parodia-sacra",
+      "a": "cultura-comica-popular",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "lenguaje-de-plaza",
+      "a": "cultura-comica-popular",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "risa-carnavalesca",
+      "a": "cultura-comica-popular",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "risa-carnavalesca",
+      "a": "segunda-vida",
+      "tipo": "produce",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "ambivalencia",
+      "a": "risa-carnavalesca",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "mundo-al-reves",
+      "a": "segunda-vida",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "coronar-y-derrocar",
+      "a": "mundo-al-reves",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "realismo-grotesco",
+      "a": "cultura-comica-popular",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "principio-material-corporal",
+      "a": "realismo-grotesco",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "degradacion",
+      "a": "realismo-grotesco",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "degradacion",
+      "a": "muerte-renovadora",
+      "tipo": "produce",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "alto-y-bajo",
+      "a": "degradacion",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "muerte-renovadora",
+      "a": "ambivalencia",
+      "tipo": "encarna",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "cuerpo-grotesco",
+      "a": "realismo-grotesco",
+      "tipo": "parte-de",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "cuerpo-grotesco",
+      "a": "canon-clasico",
+      "tipo": "opuesto",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "saturnales",
+      "a": "cultura-comica-popular",
+      "tipo": "precede",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "grotesco-romantico",
+      "a": "realismo-grotesco",
+      "tipo": "opuesto",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "mascara",
+      "a": "principio-carnavalesco",
+      "tipo": "encarna",
+      "teoria": "bakhtin"
+    },
+    {
+      "de": "saturnales",
+      "a": "dialogo-saturnal",
+      "tipo": "precede",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "utopia-carnavalesca",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "lado-amargo",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "licencia",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "amo-y-esclavo",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "marco-festivo",
+      "a": "licencia",
+      "tipo": "limita",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "saturnal-permanente",
+      "a": "marco-festivo",
+      "tipo": "opuesto",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "saturnal-permanente",
+      "a": "violencia-carnavalesca",
+      "tipo": "produce",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "saturno-doble",
+      "a": "lado-amargo",
+      "tipo": "produce",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "saturno-doble",
+      "a": "ambivalencia",
+      "tipo": "cuestiona",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "carnavalizacion",
+      "a": "principio-carnavalesco",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "post-festum",
+      "a": "segunda-vida",
+      "tipo": "cuestiona",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "post-festum",
+      "a": "sin-candilejas",
+      "tipo": "cuestiona",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "violencia-carnavalesca",
+      "a": "risa-carnavalesca",
+      "tipo": "cuestiona",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "bufon",
+      "a": "heroe-abyecto",
+      "tipo": "precede",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "heroe-abyecto",
+      "a": "dialogo-saturnal",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "abyeccion",
+      "a": "heroe-abyecto",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "resentimiento",
+      "a": "heroe-abyecto",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "dialogo-saturnal",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "fascinacion-por-lo-ilicito",
+      "a": "dialogo-saturnal",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "fascinacion-por-lo-ilicito",
+      "a": "violencia-carnavalesca",
+      "tipo": "produce",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "contencion",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "novedad",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "novedad",
+      "a": "lo-prosaico",
+      "tipo": "opuesto",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "heterogeneidad",
+      "a": "saturnales",
+      "tipo": "parte-de",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "lo-prosaico",
+      "a": "saturnal-permanente",
+      "tipo": "opuesto",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "lo-prosaico",
+      "a": "utopia-carnavalesca",
+      "tipo": "cuestiona",
+      "teoria": "bernstein"
+    },
+    {
+      "de": "mundo-al-reves",
+      "a": "violencia-carnavalesca",
+      "tipo": "produce",
+      "teoria": "bernstein"
     }
   ]
 }

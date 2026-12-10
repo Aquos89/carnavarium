@@ -271,6 +271,6 @@ document.addEventListener("click",function(e){var a=e.target.closest("a[data-typ
 var M={es:["Completa todos los campos y acepta la política de datos.","Se abrirá tu programa de correo con el mensaje listo para enviar."],en:["Please fill in all fields and accept the data policy.","Your email app will open with the message ready to send."],de:["Bitte fülle alle Felder aus und akzeptiere die Datenschutzerklärung.","Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht."]};
 f.addEventListener("submit",function(e){e.preventDefault();var l=lang();if(!f.checkValidity()){hint.textContent=M[l][0];hint.className="hint err";return}var t=sel.options[sel.selectedIndex].dataset[l];var body=f.elements.msg.value+"\n\n— "+f.elements.name.value+" <"+f.elements.email.value+">\n"+t;location.href="mailto:oscaraquite.x@gmail.com?subject="+encodeURIComponent("Carnavarium — "+t)+"&body="+encodeURIComponent(body);hint.textContent=M[l][1];hint.className="hint"});
 })()</script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=3" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=4" defer></script>
 </body>
 </html>

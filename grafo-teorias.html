@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Carnival Theories Graph — Carnavarium</title>
+<meta name="description" content="Grafo interactivo de las teorías del carnaval en Carnavarium: los conceptos clave de Bajtín, Bernstein y otras teorías, y cómo se relacionan." />
+<link rel="icon" href="images/logo-mark.png" type="image/png" />
+<link rel="apple-touch-icon" href="images/favicon-180.png" />
+<script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=84">
+<style>
+a{color:inherit}a:hover{color:var(--pink-text)}
+.legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
+.legal-nav .row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.nav-right{display:flex;align-items:center;gap:20px}
+.lang-sw{display:flex;gap:2px;border:1px solid var(--ink);border-radius:999px;padding:3px}
+.lang-sw button{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;color:var(--ink-soft);padding:7px 11px;border-radius:999px;cursor:pointer}
+.lang-sw button:hover{color:var(--ink)}
+.lang-sw button[aria-pressed="true"]{background:var(--ink);color:var(--canvas)}
+@media(max-width:720px){.legal-nav .row{height:62px}}
+[data-l]{display:none}html[data-lang="es"] [data-l="es"],html[data-lang="en"] [data-l="en"],html[data-lang="de"] [data-l="de"]{display:revert}
+
+.gr-head{padding-block:clamp(40px,6vw,80px) clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
+.gr-tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.gr-tag b{font-weight:400;background:var(--pink);color:var(--ink);padding:3px 8px;border-radius:3px}
+.gr-head h1{font-size:clamp(42px,7.5vw,100px);font-weight:600;letter-spacing:-.03em;line-height:.95}
+.gr-intro{font-family:var(--serif);font-size:clamp(18px,1.5vw,21px);line-height:1.55;max-width:56ch;margin-top:20px;color:var(--ink-soft);text-wrap:pretty}
+.gr-nums{display:flex;gap:clamp(18px,3vw,36px)}
+.gr-nums>span{display:flex;flex-direction:column;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.gr-nums b{font-family:var(--serif);font-size:clamp(30px,3.4vw,46px);font-weight:500;letter-spacing:0;line-height:1;color:var(--ink);margin-bottom:6px}
+@media(max-width:820px){.gr-head{grid-template-columns:1fr}}
+
+.gr-ctrl{display:flex;flex-direction:column;gap:12px;padding-block:18px;border-top:1px solid var(--ink)}
+.gr-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.gr-row .k{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);min-width:86px}
+.gr-chip{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);background:none;border:1px solid var(--rule);border-radius:999px;padding:6px 12px;cursor:pointer;transition:background .15s,color .15s,border-color .15s,opacity .15s}
+.gr-chip i{width:9px;height:9px;border-radius:50%;flex:none}
+.gr-chip .n{opacity:.55}
+.gr-chip:hover{border-color:var(--ink-soft);color:var(--ink)}
+.gr-chip.active{background:var(--ink);border-color:var(--ink);color:var(--canvas)}
+.gr-chip.off{opacity:.38;text-decoration:line-through}
+.gr-search{position:relative;flex:1 1 240px;max-width:360px}
+.gr-search input{width:100%;font-family:var(--serif);font-size:1.02rem;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule);padding:8px 0;outline:none}
+.gr-search input:focus{border-color:var(--ink)}
+.gr-sugg{position:absolute;left:0;right:0;top:100%;z-index:5;background:var(--canvas);border:1px solid var(--ink);max-height:260px;overflow:auto;display:none}
+.gr-sugg.on{display:block}
+.gr-sugg button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);padding:9px 12px;font-family:var(--serif);font-size:.98rem;cursor:pointer;color:var(--ink)}
+.gr-sugg button:hover,.gr-sugg button:focus{background:var(--canvas-soft)}
+.gr-sugg i{width:9px;height:9px;border-radius:50%;flex:none}
+
+.gr-stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;background:var(--ink);background-image:radial-gradient(rgba(241,233,214,.12) 1px,transparent 1.2px);background-size:18px 18px;border-radius:6px;overflow:hidden;margin-bottom:clamp(48px,6vw,90px);color:var(--canvas)}
+.gr-svg{display:block;width:100%;height:min(76vh,760px);min-height:440px;cursor:grab;touch-action:none}
+.gr-svg:active{cursor:grabbing}
+.gr-svg .lk{stroke:rgba(241,233,214,.2);stroke-width:1}
+.gr-svg .lk.cls{stroke:rgba(241,233,214,.05)}
+.gr-svg .lk.cls.hi{stroke:rgba(241,233,214,.55);stroke-width:1}
+.gr-svg .nd.ty text{font-size:11.5px;font-weight:600}
+.gr-svg .lk.mem{stroke-dasharray:2 4;stroke:rgba(241,233,214,.12)}
+.gr-svg .nd .sh{stroke:var(--ink);stroke-width:1.5;cursor:pointer;transition:opacity .2s}
+.gr-svg .nd.ty .sh{stroke-width:3.5}
+.gr-svg .nd.ty .in{pointer-events:none}
+.gr-svg .nd.cv .sh{stroke:var(--canvas);stroke-width:2}
+.gr-svg .nd text{font-family:var(--serif);font-size:11px;fill:var(--canvas);pointer-events:none;paint-order:stroke;stroke:var(--ink);stroke-width:4px;stroke-linejoin:round;opacity:0;transition:opacity .2s}
+.gr-svg .nd.lbl text,.gr-svg .nd.cv text,.gr-svg .nd.ty text,.gr-svg .nd.hi text,.gr-svg .nd.sel text{opacity:1}
+.gr-svg .nd.cv text,.gr-svg .nd.ty text{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.gr-svg.focus .nd:not(.hi):not(.sel){opacity:.14}
+.gr-svg.focus .lk:not(.hi){opacity:.06}
+.gr-svg.focus .nd.half:not(.hi){opacity:.42}
+.gr-svg.focus .lk.half:not(.hi){opacity:.3}
+.gr-svg .lk.hi{stroke:var(--pink);stroke-width:1.6;opacity:1}
+.gr-svg .nd.sel .sh{stroke:var(--pink);stroke-width:3}
+.gr-svg .nd.match .sh{stroke:var(--pink);stroke-width:3}
+.gr-zoom{position:absolute;left:12px;top:12px;display:flex;flex-direction:column;border:1px solid rgba(241,233,214,.3);border-radius:4px;overflow:hidden;background:rgba(28,26,22,.8)}
+.gr-zoom button{width:34px;height:34px;border:0;background:none;color:var(--canvas);font-family:var(--mono);font-size:1rem;cursor:pointer}
+.gr-zoom button+button{border-top:1px solid rgba(241,233,214,.2)}
+.gr-zoom button:hover{background:rgba(241,233,214,.1)}
+.gr-hint{position:absolute;left:58px;top:16px;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,233,214,.5);pointer-events:none}
+
+.gr-panel{border-left:1px solid rgba(241,233,214,.14);padding:22px 22px 24px;overflow:auto;max-height:min(76vh,760px);min-height:440px;background:rgba(0,0,0,.18)}
+.gr-panel .ty{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(241,233,214,.75)}
+.gr-panel .ty i{width:10px;height:10px;border-radius:50%}
+.gr-panel h2{font-family:var(--serif);font-size:1.7rem;font-weight:500;line-height:1.15;color:#fff;margin:10px 0 8px}
+.gr-panel .cv{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,233,214,.6);margin-bottom:14px}
+.gr-panel p{font-family:var(--serif);font-size:.98rem;line-height:1.55;color:rgba(241,233,214,.85);margin:0 0 16px}
+.gr-panel .rh{font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(241,233,214,.5);margin:14px 0 6px;padding-top:12px;border-top:1px solid rgba(241,233,214,.14)}
+.gr-panel .rl{display:flex;flex-wrap:wrap;gap:6px}
+.gr-panel .rl button{display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-size:.9rem;color:var(--canvas);background:rgba(241,233,214,.06);border:1px solid rgba(241,233,214,.18);border-radius:999px;padding:4px 11px 4px 8px;cursor:pointer}
+.gr-panel .rl button:hover{border-color:var(--pink)}
+.gr-panel .rl button .n{font-family:var(--mono);font-size:.62rem;opacity:.6}
+.gr-panel .rl i{width:8px;height:8px;border-radius:50%}
+.gr-panel .go{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;background:var(--pink);color:var(--ink);border-radius:999px;padding:9px 16px}
+.gr-panel .go:hover{background:var(--canvas);color:var(--ink)}
+.gr-panel .empty{font-family:var(--serif);font-size:1rem;line-height:1.55;color:rgba(241,233,214,.7)}
+.gr-panel .empty b{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:rgba(241,233,214,.5);margin-bottom:10px}
+.gr-legend{display:flex;flex-direction:column;gap:7px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(241,233,214,.14);font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(241,233,214,.7)}
+.gr-legend>span{display:flex;align-items:center;gap:8px}
+.gr-legend i{width:10px;height:10px;border-radius:50%;flex:none}
+.gr-legend .dia{border-radius:0;transform:rotate(45deg) scale(.9);background:var(--canvas);border:2px solid var(--canvas);box-shadow:inset 0 0 0 2px #1c1a16}
+.gr-legend .dia.sm{transform:rotate(45deg) scale(.62);border:0;box-shadow:none}
+.gr-legend .dot{background:var(--canvas)}
+.gr-legend .ring{background:none;border:2px solid var(--canvas)}
+.gr-legend .dash{width:18px;height:0;border-radius:0;border-top:1px dashed rgba(241,233,214,.6)}
+@media(max-width:900px){.gr-stage{grid-template-columns:1fr}.gr-svg{height:64vh;min-height:380px}.gr-panel{border-left:0;border-top:1px solid rgba(241,233,214,.14);max-height:none;min-height:0}.gr-hint{display:none}.gr-row .k{min-width:0;width:100%}}
+/* grafo de teorías: lo que cambia respecto a la constelación */
+.gr-svg .lk.mem{stroke:rgba(241,233,214,.13);stroke-dasharray:2 4}
+.gr-svg .lk.rel{stroke-width:1.4;opacity:.72}
+.gr-svg .lk.ty-cuestiona{stroke-dasharray:1 4;stroke-linecap:round;stroke-width:1.9}
+.gr-svg .lk.ty-opuesto{stroke-dasharray:6 4}
+.gr-svg.focus .lk.rel.hi{opacity:1;stroke-width:2.2}
+.gr-svg.focus .lk.mem.hi{stroke:rgba(241,233,214,.5)}
+.gr-svg .nd .sh{cursor:pointer}
+.gr-svg .nd .rim{stroke:var(--ink);stroke-width:1.5}
+.gr-svg .nd.sel .rim{stroke:var(--canvas);stroke-width:3}
+.gr-svg .nd.match .rim{stroke:var(--pink);stroke-width:3}
+.gr-svg .nd.th text{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:1}
+.gr-chip .ls,.gr-legend .ls{width:26px;height:8px;flex:none;overflow:visible}
+.gr-panel .ty i{display:inline-block}
+.gr-panel .rh{display:flex;align-items:center;gap:8px}
+.gr-panel .rh .sw{width:8px;height:8px;border-radius:50%}
+.gr-panel p.qt{font-style:italic;margin:6px 0 8px}
+.gr-panel a.rd{display:inline-block;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,233,214,.7);text-decoration:none;margin-bottom:4px}
+.gr-panel a.rd:hover{color:var(--pink)}
+.gr-panel .cv em{font-style:italic;text-transform:none;letter-spacing:.02em;font-family:var(--serif);font-size:.95rem}
+.gr-legend .ring{background:var(--ink);border:2px solid var(--canvas)}
+</style>
+</head>
+<body>
+<nav class="legal-nav">
+<div class="shell row">
+<a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html" class="is-current" aria-current="page"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-right">
+<div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
+</div>
+</div>
+</nav>
+
+
+<main>
+<header class="shell gr-head">
+<div>
+<div class="gr-tag"><b><span data-l="es">Laboratorio</span><span data-l="en">Lab</span><span data-l="de">Labor</span></b><span data-l="es">Teoría del carnaval · datos enlazados</span><span data-l="en">Carnival theory · linked data</span><span data-l="de">Karnevalstheorie · verknüpfte Daten</span></div>
+<h1><span data-l="es">Grafo de las teorías del carnaval</span><span data-l="en">Carnival Theories Graph</span><span data-l="de">Graph der Karnevalstheorien</span></h1>
+<p class="gr-intro"><span data-l="es">Los conceptos clave de cada teoría del carnaval que explica Carnavarium y cómo se relacionan: qué incluye cada uno, qué produce, a qué se opone y qué cuestiona una teoría de la otra. El grafo se construye a partir de las páginas de teoría, así que crece con cada nueva.</span><span data-l="en">The key concepts of each carnival theory explained in Carnavarium, and how they relate: what each one includes, what it produces, what it opposes, and what one theory questions in another. The graph is built from the theory pages, so it grows with every new one.</span><span data-l="de">Die Schlüsselbegriffe jeder Karnevalstheorie, die Carnavarium erklärt, und wie sie zusammenhängen: was jeder umfasst, was er hervorbringt, wem er gegenübersteht und was eine Theorie an der anderen hinterfragt. Der Graph entsteht aus den Theorieseiten und wächst mit jeder neuen.</span></p>
+</div>
+<div class="gr-nums" id="gr-nums"></div>
+</header>
+
+<div class="shell">
+<div class="gr-ctrl">
+<div class="gr-row">
+<span class="k"><span data-l="es">Buscar</span><span data-l="en">Search</span><span data-l="de">Suchen</span></span>
+<div class="gr-search"><input type="search" id="gr-q" autocomplete="off" /><div class="gr-sugg" id="gr-sugg"></div></div>
+</div>
+<div class="gr-row" id="gr-th"></div>
+<div class="gr-row" id="gr-rel"></div>
+</div>
+
+<div class="gr-stage">
+<div style="position:relative">
+<svg class="gr-svg" id="gr-svg" role="img"></svg>
+<div class="gr-zoom" role="group" aria-label="Zoom"><button type="button" data-z="+" aria-label="+">+</button><button type="button" data-z="-" aria-label="−">−</button><button type="button" data-z="0" aria-label="⟲">⟲</button></div>
+<div class="gr-hint"><span data-l="es">Arrastre para moverse · rueda o +/− para acercar</span><span data-l="en">Drag to pan · wheel or +/− to zoom</span><span data-l="de">Ziehen zum Verschieben · Mausrad oder +/− zum Zoomen</span></div>
+</div>
+<aside class="gr-panel" id="gr-panel" aria-live="polite"></aside>
+</div>
+</div>
+</main>
+
+
+<footer class="footer">
+<div class="shell footer-grid">
+<div class="brand">
+<img src="images/logo-mark.png" alt="" aria-hidden="true" class="footer-mark" style="height:64px;width:auto" />
+<div class="big">Carnavarium</div>
+<div class="slogan">"Where carnival world goes digital unfurled."</div>
+</div>
+<div class="col">
+<h5><span data-l="es">Secciones</span><span data-l="en">Sections</span><span data-l="de">Rubriken</span></h5>
+<ul>
+<li><a href="index.html#project"><span data-l="es">El proyecto y yo</span><span data-l="en">Project &amp; Me</span><span data-l="de">Projekt und ich</span></a></li>
+<li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
+<li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
+<li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
+</ul>
+</div>
+<div class="col">
+<h5>Legal</h5>
+<ul>
+<li><a href="impressum.html">Impressum</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+</ul>
+</div>
+<div class="col">
+<h5><span data-l="es">Contacto</span><span data-l="en">Contact</span><span data-l="de">Kontakt</span></h5>
+<ul>
+<li>oscaraquite.x@gmail.com</li>
+<li>Luitpoldstraße 10<br />93047 Regensburg, DE</li>
+</ul>
+</div>
+<div class="legal">
+<span>© 2026 Carnavarium · <span data-l="es">Un proyecto de humanidades digitales</span><span data-l="en">A Digital Humanities Project</span><span data-l="de">Ein Digital-Humanities-Projekt</span></span>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+</div>
+</div>
+</footer>
+
+
+<script src="js/conceptos-teoria.js?v=1"></script>
+<script src="vendor/d3.min.js"></script>
+<script>(function(){
+var LS=["es","en","de"],D=window.CONCEPTOS_TEORIA||{teorias:[],conceptos:[],relaciones:[],tipos:{}};
+var TH=D.teorias,CP=D.conceptos,RL=D.relaciones,TY=D.tipos;
+function L(){return document.documentElement.getAttribute("data-lang")||"en"}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function t(o){return LS.map(function(l){return '<span data-l="'+l+'">'+esc(o[l])+"</span>"}).join("")}
+var QM={es:["«","»"],en:["“","”"],de:["„","“"]};
+function tq(o){return LS.map(function(l){return '<span data-l="'+l+'">'+(o[l]||[]).map(function(x){return QM[l][0]+esc(x.replace(/^[«»“”„"]+|[«»“”„"]+$/g,""))+QM[l][1]}).join(" · ")+"</span>"}).join("")}
+
+/* ---- datos del grafo ---- */
+var thById={},cpById={};TH.forEach(function(x){thById[x.id]=x});CP.forEach(function(c){cpById[c.id]=c});
+function thsOf(c){return c.teorias.map(function(x){return x.teoria})}
+var nodes=TH.map(function(x,i){return {id:"t:"+x.id,th:x,kind:"th",deg:0,i:i}}).concat(CP.map(function(c){return {id:c.id,c:c,kind:"cp",deg:0}}));
+var nById={};nodes.forEach(function(n){nById[n.id]=n});
+var links=[];
+CP.forEach(function(c){thsOf(c).forEach(function(tid){links.push({source:c.id,target:"t:"+tid,kind:"mem",th:tid});nById["t:"+tid].deg++})});
+RL.forEach(function(r){links.push({source:r.de,target:r.a,kind:"rel",tipo:r.tipo,th:r.teoria});nById[r.de].deg++;nById[r.a].deg++});
+var nShared=CP.filter(function(c){return c.teorias.length>1}).length;
+
+/* ---- textos ---- */
+var LBL={cp:{es:"conceptos",en:"concepts",de:"Begriffe"},rel:{es:"relaciones",en:"relations",de:"Relationen"},th:{es:"teorías",en:"theories",de:"Theorien"},sh:{es:"compartidos",en:"shared",de:"gemeinsam"},
+ theories:{es:"Teorías",en:"Theories",de:"Theorien"},rels:{es:"Relaciones",en:"Relations",de:"Relationen"},
+ theory:{es:"Teoría",en:"Theory",de:"Theorie"},concept:{es:"Concepto",en:"Concept",de:"Begriff"},shared:{es:"Compartido",en:"Shared",de:"Gemeinsam"},
+ inT:{es:"En ",en:"In ",de:"Bei "},read:{es:"Leer el capítulo →",en:"Read the chapter →",de:"Kapitel lesen →"},open:{es:"Abrir la página →",en:"Open the page →",de:"Seite öffnen →"},
+ per:{es:"según ",en:"according to ",de:"nach "},cps:{es:"conceptos clave",en:"key concepts",de:"Schlüsselbegriffe"},
+ emptyH:{es:"Cómo leer el grafo",en:"How to read the graph",de:"So liest man den Graphen"},
+ empty:{es:"Los anillos grandes son las teorías; los puntos, sus conceptos clave, del color de la teoría que los usa. Los puntos de dos colores son conceptos compartidos: el lugar donde las teorías se encuentran. Las líneas son relaciones entre conceptos, del color de la teoría que las afirma; la flecha indica el sentido. Pase el cursor sobre un punto para ver sus vecinos o haga clic para leer qué dice cada teoría.",en:"The large rings are the theories; the dots are their key concepts, coloured by the theory that uses them. Two-coloured dots are shared concepts: where the theories meet. The lines are relations between concepts, coloured by the theory that makes the claim; the arrow shows the direction. Hover over a dot to see its neighbours, or click to read what each theory says.",de:"Die großen Ringe sind die Theorien, die Punkte ihre Schlüsselbegriffe in der Farbe der Theorie, die sie verwendet. Zweifarbige Punkte sind gemeinsame Begriffe: Hier begegnen sich die Theorien. Die Linien sind Relationen zwischen Begriffen in der Farbe der Theorie, die sie behauptet; der Pfeil zeigt die Richtung. Fahren Sie über einen Punkt, um seine Nachbarn zu sehen, oder klicken Sie, um zu lesen, was jede Theorie sagt."},
+ q:{es:"Risa, máscara, resentimiento…",en:"Laughter, mask, ressentiment…",de:"Lachen, Maske, Ressentiment…"}};
+document.getElementById("gr-nums").innerHTML=[[CP.length,LBL.cp],[RL.length,LBL.rel],[TH.length,LBL.th],[nShared,LBL.sh]].map(function(x){return '<span><b>'+x[0]+'</b>'+t(x[1])+'</span>'}).join("");
+
+/* ---- filtros ---- */
+var params=new URLSearchParams(location.search),offTh={},offTy={},selId=null,hovId=null;
+var tyKeys=Object.keys(TY).filter(function(k){return RL.some(function(r){return r.tipo===k})});
+function lineSample(k,c){var da=k==="cuestiona"?"1 4":k==="opuesto"?"6 4":"";return '<svg class="ls" viewBox="0 0 26 8" aria-hidden="true"><line x1="1" y1="4" x2="'+(TY[k].simetrica?25:19)+'" y2="4" stroke="'+(c||"currentColor")+'" stroke-width="1.6" stroke-linecap="round"'+(da?' stroke-dasharray="'+da+'"':'')+'/>'+(TY[k].simetrica?'':'<path d="M19 1 L25 4 L19 7Z" fill="'+(c||"currentColor")+'"/>')+'</svg>'}
+function drawFilters(){
+ document.getElementById("gr-th").innerHTML='<span class="k">'+t(LBL.theories)+'</span>'+TH.map(function(x){var n=CP.filter(function(c){return thsOf(c).indexOf(x.id)>-1}).length;return '<button type="button" class="gr-chip'+(offTh[x.id]?" off":"")+'" data-th="'+x.id+'"><i style="background:'+x.color+'"></i>'+t(x.autor)+' <span class="n">'+n+'</span></button>'}).join("");
+ document.getElementById("gr-rel").innerHTML='<span class="k">'+t(LBL.rels)+'</span>'+tyKeys.map(function(k){var n=RL.filter(function(r){return r.tipo===k}).length;return '<button type="button" class="gr-chip'+(offTy[k]?" off":"")+'" data-ty="'+k+'">'+lineSample(k)+t(TY[k])+' <span class="n">'+n+'</span></button>'}).join("");
+ [].forEach.call(document.querySelectorAll("#gr-th .gr-chip"),function(b){b.onclick=function(){offTh[b.dataset.th]=!offTh[b.dataset.th];drawFilters();build()}});
+ [].forEach.call(document.querySelectorAll("#gr-rel .gr-chip"),function(b){b.onclick=function(){offTy[b.dataset.ty]=!offTy[b.dataset.ty];drawFilters();build()}});
+}
+
+/* ---- dibujo ---- */
+var svg=d3.select("#gr-svg"),defs=svg.append("defs"),root=svg.append("g"),gL=root.append("g"),gN=root.append("g"),sim=null,zt=d3.zoomIdentity,lsel,nsel,vis={},nbr={};
+/* una punta de flecha por teoría, de su color */
+TH.forEach(function(x){defs.append("marker").attr("id","ar-"+x.id).attr("viewBox","0 0 10 10").attr("refX",9).attr("refY",5).attr("markerWidth",7).attr("markerHeight",7).attr("orient","auto-start-reverse").append("path").attr("d","M0,1 L10,5 L0,9 Z").attr("fill",x.color)});
+var zoom=d3.zoom().scaleExtent([.3,5]).on("zoom",function(ev){zt=ev.transform;root.attr("transform",zt);nsel&&nsel.classed("lbl",showLbl)});
+svg.call(zoom).on("dblclick.zoom",null);
+function SZ(d){return d.kind==="th"?24:5+Math.sqrt(d.deg)*2.4}
+function name(d){var l=L();return d.kind==="th"?d.th.autor[l]:d.c.etiqueta[l]}
+/* son pocos nodos: todas las etiquetas a la vista, salvo las de los conceptos con menos relaciones cuando se aleja mucho */
+function showLbl(d){return d.kind==="th"||zt.k>=.75||d.deg>=3}
+var pie=d3.pie().sort(null).value(1);
+function build(){
+ var el=document.getElementById("gr-svg"),W=el.clientWidth,H=el.clientHeight;
+ svg.attr("viewBox","0 0 "+W+" "+H);
+ vis={};nodes.forEach(function(n){vis[n.id]=n.kind==="th"?!offTh[n.th.id]:thsOf(n.c).some(function(x){return !offTh[x]})});
+ var N=nodes.filter(function(n){return vis[n.id]}),Lk=links.filter(function(l){var s=l.source.id||l.source,g=l.target.id||l.target;return vis[s]&&vis[g]&&!offTh[l.th]&&!(l.kind==="rel"&&offTy[l.tipo])});
+ nbr={};Lk.forEach(function(l){var s=l.source.id||l.source,g=l.target.id||l.target;(nbr[s]=nbr[s]||{})[g]=1;(nbr[g]=nbr[g]||{})[s]=1});
+ /* cada teoría tiene su ancla (en fila; en columna si la pantalla es estrecha); los conceptos tienden hacia la media de sus teorías */
+ var vert=W<600,onTh=TH.filter(function(x){return !offTh[x.id]}),ax={};onTh.forEach(function(x,i){ax[x.id]=(vert?H:W)*(i+1)/(onTh.length+1)});
+ function anchor(d){if(d.kind==="th")return ax[d.th.id];var xs=thsOf(d.c).filter(function(x){return ax[x]!=null}).map(function(x){return ax[x]});return d3.mean(xs)}
+ N.forEach(function(n){if(n.x==null){var a=anchor(n);n.x=vert?W/2+(Math.random()-.5)*W*.5:a+(Math.random()-.5)*W*.25;n.y=vert?a+(Math.random()-.5)*H*.25:H/2+(Math.random()-.5)*H*.5}});
+ lsel=gL.selectAll("line").data(Lk,function(l){return (l.source.id||l.source)+"|"+(l.target.id||l.target)+"|"+l.kind+"|"+(l.tipo||"")+"|"+l.th}).join("line")
+  .attr("class",function(l){return "lk"+(l.kind==="mem"?" mem":" rel ty-"+l.tipo)})
+  .style("stroke",function(l){return l.kind==="rel"?thById[l.th].color:null})
+  .attr("marker-end",function(l){return l.kind==="rel"&&!TY[l.tipo].simetrica?"url(#ar-"+l.th+")":null});
+ nsel=gN.selectAll("g.nd").data(N,function(d){return d.id}).join(function(en){var g=en.append("g").attr("class",function(d){return "nd"+(d.kind==="th"?" th":"")});g.append("g").attr("class","sh");g.append("text").attr("text-anchor","middle");return g});
+ nsel.select(".sh").each(function(d){
+  var g=d3.select(this),r=SZ(d);g.selectAll("*").remove();
+  if(d.kind==="th"){g.append("circle").attr("r",r).attr("fill","var(--ink)").attr("stroke",d.th.color).attr("stroke-width",3.5);g.append("circle").attr("r",r*.38).attr("fill",d.th.color);return}
+  var cs=thsOf(d.c).map(function(x){return thById[x].color});
+  if(cs.length===1){g.append("circle").attr("r",r).attr("fill",cs[0])}
+  else{var arc=d3.arc().innerRadius(0).outerRadius(r);g.selectAll("path").data(pie(cs)).join("path").attr("d",arc).attr("fill",function(a){return a.data})}
+  g.append("circle").attr("class","rim").attr("r",r).attr("fill","none");
+ });
+ nsel.select("text").attr("dy",function(d){return -(SZ(d)+6)}).text(name);
+ nsel.classed("lbl",showLbl).classed("sel",function(d){return d.id===selId});
+ nsel.on("mouseenter",function(ev,d){hovId=d.id;focus()}).on("mouseleave",function(){hovId=null;focus()}).on("click",function(ev,d){ev.stopPropagation();selId=d.id;focus();panel()});
+ nsel.call(d3.drag().on("start",function(ev,d){if(!ev.active)sim.alphaTarget(.25).restart();d.fx=d.x;d.fy=d.y}).on("drag",function(ev,d){d.fx=ev.x;d.fy=ev.y}).on("end",function(ev,d){if(!ev.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
+ if(sim)sim.stop();
+ sim=d3.forceSimulation(N)
+  .force("link",d3.forceLink(Lk).id(function(d){return d.id}).distance(function(l){return l.kind==="mem"?150:82}).strength(function(l){return l.kind==="mem"?.035:.35}))
+  .force("charge",d3.forceManyBody().strength(function(d){return d.kind==="th"?-800:-250}))
+  .force("collide",d3.forceCollide().radius(function(d){return SZ(d)+(d.kind==="th"?22:13)}))
+  .force("x",d3.forceX(vert?W/2:anchor).strength(function(d){return d.kind==="th"?.4:.07})).force("y",d3.forceY(vert?anchor:H/2).strength(function(d){return d.kind==="th"?.4:.07}))
+  .on("tick",function(){
+   lsel.each(function(l){var s=l.source,g=l.target,dx=g.x-s.x,dy=g.y-s.y,len=Math.sqrt(dx*dx+dy*dy)||1,a=l.kind==="rel"?SZ(s)+2:0,b=l.kind==="rel"?SZ(g)+3:0;
+    this.setAttribute("x1",s.x+dx/len*a);this.setAttribute("y1",s.y+dy/len*a);this.setAttribute("x2",g.x-dx/len*b);this.setAttribute("y2",g.y-dy/len*b)});
+   nsel.attr("transform",function(d){return "translate("+d.x+","+d.y+")"})});
+ focus();
+ clearTimeout(fitT);fitT=setTimeout(function(){if(!selId)fit(N,W,H)},2400);
+}
+var fitT;
+function fit(N,W,H){
+ if(!N.length)return;
+ var x0=d3.min(N,function(d){return d.x}),x1=d3.max(N,function(d){return d.x}),y0=d3.min(N,function(d){return d.y-SZ(d)-18}),y1=d3.max(N,function(d){return d.y+SZ(d)});
+ var k=Math.max(.3,Math.min(1.4,.94*Math.min(W/Math.max(1,x1-x0+120),H/Math.max(1,y1-y0+40))));
+ svg.transition().duration(800).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,H/2-k*(y0+y1)/2).scale(k));
+}
+function focus(){
+ var f=hovId||selId;
+ svg.classed("focus",!!f);
+ if(!f){nsel.classed("hi",false);lsel.classed("hi",false);return}
+ var nb=nbr[f]||{};
+ nsel.classed("hi",function(d){return d.id===f||nb[d.id]}).classed("sel",function(d){return d.id===selId});
+ lsel.classed("hi",function(l){return l.source.id===f||l.target.id===f});
+}
+svg.on("click",function(){if(selId){selId=null;focus();panel()}});
+
+/* ---- panel lateral ---- */
+function dot(c){var cs=thsOf(c).map(function(x){return thById[x].color});return '<i style="background:'+(cs.length>1?"conic-gradient("+cs.map(function(x,i){return x+" "+(i*360/cs.length)+"deg "+((i+1)*360/cs.length)+"deg"}).join(",")+")":cs[0])+'"></i>'}
+function legend(){return '<div class="gr-legend">'+TH.map(function(x){return '<span><i style="background:'+x.color+'"></i>'+t(x.autor)+'</span>'}).join("")+
+ '<span><i style="background:conic-gradient('+TH.map(function(x,i){return x.color+" "+(i*360/TH.length)+"deg "+((i+1)*360/TH.length)+"deg"}).join(",")+')"></i>'+t(LBL.shared)+'</span>'+
+ '<span><i class="ring"></i>'+t(LBL.theory)+'</span>'+tyKeys.map(function(k){return '<span>'+lineSample(k,"#f1e9d6")+t(TY[k])+'</span>'}).join("")+'</div>'}
+function relGroups(id){
+ var groups=[],gi={};
+ RL.forEach(function(r){var out=r.de===id,inn=r.a===id;if(!out&&!inn)return;var sym=TY[r.tipo].simetrica,k=r.tipo+(out||sym?"":"~"),o=out?r.a:r.de;
+  if(!(k in gi)){gi[k]=groups.length;groups.push({lab:out||sym?TY[r.tipo]:TY[r.tipo].inv,items:[]})}groups[gi[k]].items.push({c:cpById[o],th:r.teoria})});
+ return groups;
+}
+function panel(){
+ var p=document.getElementById("gr-panel"),d=selId&&nById[selId];
+ if(!d){p.innerHTML='<div class="empty"><b>'+t(LBL.emptyH)+'</b>'+t(LBL.empty)+'</div>'+legend();return}
+ if(d.kind==="th"){var x=d.th,mem=CP.filter(function(c){return thsOf(c).indexOf(x.id)>-1});
+  p.innerHTML='<div class="ty"><i style="background:'+x.color+'"></i>'+t(LBL.theory)+'</div><h2>'+esc(x.nombre)+'</h2><div class="cv"><em>'+esc(x.obra)+'</em>'+(x.anio?' · '+x.anio:'')+'</div><p>'+t(x.titulo)+'</p><div class="rh">'+mem.length+' '+t(LBL.cps)+'</div><div class="rl">'+mem.map(function(c){return '<button type="button" data-go="'+c.id+'">'+dot(c)+t(c.etiqueta)+'</button>'}).join("")+'</div><a class="go" href="'+x.href+'">'+t(LBL.open)+'</a>'+legend();
+  [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});return}
+ var c=d.c,shared=c.teorias.length>1;
+ p.innerHTML='<div class="ty">'+dot(c)+t(shared?LBL.shared:LBL.concept)+' · '+c.teorias.map(function(x){return t(thById[x.teoria].autor)}).join(" · ")+'</div><h2>'+t(c.etiqueta)+'</h2>'+
+  c.teorias.map(function(x){var th=thById[x.teoria];return '<div class="rh"><i class="sw" style="background:'+th.color+'"></i>'+t(LBL.inT)+t(th.autor)+'</div><p class="qt">'+tq(x.texto)+'</p><a class="rd" href="'+x.href+'">'+t(LBL.read)+'</a>'}).join("")+
+  relGroups(c.id).map(function(g){return '<div class="rh">'+t(g.lab)+'</div><div class="rl">'+g.items.map(function(o){return '<button type="button" data-go="'+o.c.id+'" title="">'+dot(o.c)+t(o.c.etiqueta)+' <span class="n">'+t(LBL.per)+t(thById[o.th].autor)+'</span></button>'}).join("")+'</div>'}).join("")+legend();
+ [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});
+}
+function goTo(id){
+ var n=nById[id];if(!n)return;
+ if(!vis[id]){offTh={};offTy={};drawFilters();build()}
+ selId=id;focus();panel();
+ setTimeout(function(){var el=document.getElementById("gr-svg"),W=el.clientWidth,H=el.clientHeight,k=Math.max(zt.k,1.4);svg.transition().duration(650).call(zoom.transform,d3.zoomIdentity.translate(W/2-n.x*k,H/2-n.y*k).scale(k))},vis[id]?0:900);
+}
+[].forEach.call(document.querySelectorAll(".gr-zoom button"),function(b){b.addEventListener("click",function(){var z=b.dataset.z;if(z==="0")fit(nodes.filter(function(n){return vis[n.id]}),document.getElementById("gr-svg").clientWidth,document.getElementById("gr-svg").clientHeight);else svg.transition().duration(300).call(zoom.scaleBy,z==="+"?1.6:1/1.6)})});
+
+/* ---- búsqueda ---- */
+var q=document.getElementById("gr-q"),sg=document.getElementById("gr-sugg");
+function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+q.addEventListener("input",function(){var v=norm(q.value.trim());if(!v){sg.classList.remove("on");nsel.classed("match",false);return}
+ var hits=CP.filter(function(c){return LS.some(function(l){return norm(c.etiqueta[l]).indexOf(v)>-1})}).slice(0,12);
+ nsel.classed("match",function(d){return d.kind==="cp"&&hits.indexOf(d.c)>-1});
+ sg.innerHTML=hits.map(function(c){return '<button type="button" data-id="'+c.id+'">'+dot(c)+esc(c.etiqueta[L()])+'</button>'}).join("");
+ sg.classList.toggle("on",hits.length>0);
+ [].forEach.call(sg.querySelectorAll("button"),function(b){b.onclick=function(){sg.classList.remove("on");q.value=cpById[b.dataset.id].etiqueta[L()];nsel.classed("match",false);goTo(b.dataset.id)}});
+});
+q.addEventListener("keydown",function(ev){if(ev.key==="Enter"){var b=sg.querySelector("button");b&&b.click()}if(ev.key==="Escape"){sg.classList.remove("on")}});
+document.addEventListener("click",function(ev){if(!ev.target.closest(".gr-search"))sg.classList.remove("on")});
+
+/* ---- idioma ---- */
+var TT={es:"Grafo de las teorías del carnaval — Carnavarium",en:"Carnival Theories Graph — Carnavarium",de:"Graph der Karnevalstheorien — Carnavarium"};
+function set(l,save){document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l;document.title=TT[l];q.placeholder=LBL.q[l];nsel&&nsel.select("text").text(name);document.getElementById("gr-svg").setAttribute("aria-label",TT[l]);[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.setAttribute("aria-pressed",b.dataset.set===l?"true":"false")});if(save){try{localStorage.setItem("carnavarium-lang",l)}catch(x){}var u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u)}}
+[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});
+
+drawFilters();build();set(L(),false);panel();
+var start=params.get("c");if(start&&nById[start])setTimeout(function(){goTo(start)},1400);
+var rt,lastW=document.getElementById("gr-svg").clientWidth;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){var w=document.getElementById("gr-svg").clientWidth;if(w!==lastW){lastW=w;build()}},200)});
+})()</script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=4" defer></script>
+</body>
+</html>

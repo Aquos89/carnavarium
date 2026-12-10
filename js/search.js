@@ -36,6 +36,8 @@
       t: { es: "Samba-Enredo Corpus (SEC)", en: "Samba-Enredo Corpus (SEC)", de: "Samba-Enredo Corpus (SEC)" }, kw: "sec rio de janeiro escolas letras lyrics liedtexte corpus korpus" },
     { href: "theory-bakhtin.html", img: "images/thumbs/bakhtin-card.webp", k: { es: "Teoría", en: "Theory", de: "Theorie" },
       t: { es: "El carnaval según Bajtín", en: "Carnival according to Bakhtin", de: "Der Karneval nach Bachtin" }, kw: "bajtin bajtín bakhtin bachtin rabelais teoria theory theorie carnavalesco carnivalesque karnevalesk grotesco grotesque groteske mundo al reves verkehrte welt risa laughter lachen" },
+    { href: "grafo-teorias.html", img: "images/thumbs/grafo-teorias.webp", k: { es: "Visualización", en: "Visualization", de: "Visualisierung" },
+      t: { es: "Grafo de las teorías del carnaval", en: "Carnival Theories Graph", de: "Graph der Karnevalstheorien" }, kw: "grafo graph graph teorias theories theorien conceptos concepts begriffe bajtin bakhtin bachtin bernstein red netz datos enlazados linked data" },
     { href: "theory-bernstein.html", img: "images/thumbs/bernstein-card.webp", k: { es: "Teoría", en: "Theory", de: "Theorie" },
       t: { es: "El carnaval amargo según Bernstein", en: "The bitter carnival according to Bernstein", de: "Der bittere Karneval nach Bernstein" }, kw: "bernstein bitter carnival amargo bitterer ressentiment resentimiento abject abyecto abjekt saturnales saturnalia saturnalien horacio horace horaz diderot rameau dostoievski dostoevsky dostojewski celine manson teoria theory theorie" },
     { href: "special-calypso.html", img: "images/thumbs/calypso-card.webp", k: { es: "Especial", en: "Special", de: "Spezial" },
