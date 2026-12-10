@@ -181,3 +181,16 @@ a.who{display:inline-flex;align-items:center}
 .bq-intro-fig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
 @media(max-width:1180px){.bq-intro-split{grid-template-columns:minmax(0,1fr) minmax(190px,36%);gap:clamp(24px,3.5vw,48px)}}
 @media(max-width:720px){.bq-intro-split{grid-template-columns:1fr}}
+
+/* Conceptos clave de las páginas de teoría: <dfn class="cpt" data-c="id"> en el texto y lista .cpt-list
+   (los data-c sirven también de etiquetas para el grafo de teorías del carnaval) */
+:root{--cpt-hl:oklch(0.9 0.1 85)}
+dfn.cpt{font-style:normal;font-weight:600;color:inherit;background:linear-gradient(to top,var(--cpt-hl) 0 .4em,transparent .4em);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cpt-list{list-style:none;margin:clamp(20px,2.4vw,32px) 0 0 144px;padding:0;display:flex;flex-wrap:wrap;gap:10px;max-width:1080px}
+.cpt-list li{display:inline-flex;align-items:stretch;border:1px solid var(--rule);border-radius:999px;background:var(--canvas);overflow:hidden}
+.cpt-list a{display:inline-flex;align-items:center;text-decoration:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;color:var(--ink)}
+.cpt-list a.c{background:linear-gradient(to top,var(--cpt-hl) 0 3px,transparent 3px)}
+.cpt-list a.c:hover,.cpt-list a.c:focus-visible{background:var(--cpt-hl)}
+.cpt-list a.x{border-left:1px solid var(--rule);padding:8px 12px 8px 10px;color:var(--pink-text);font-size:.66rem}
+.cpt-list a.x:hover,.cpt-list a.x:focus-visible{background:var(--canvas-soft)}
+@media(max-width:720px){.cpt-list{margin-left:0}}
