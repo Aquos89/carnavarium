@@ -192,6 +192,24 @@ p { margin: 0; text-wrap: pretty; }
   letter-spacing: -0.025em;
 }
 .hero-headline em { font-style: italic; color: var(--plum); font-weight: 500; }
+/* Lema con «digital» como bisagra (HeroHeadline en jsx/sections.jsx) */
+.hl-hinge{position:relative}
+.hero-top .hero-headline.hl-hinge.hl-move{transition:translate .6s cubic-bezier(.7,0,.2,1)}
+.hl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.hero-main{container-type:inline-size}
+/* la línea más larga («Wo die Karnevalswelt») mide 10em: en columnas estrechas el lema se reduce para caber */
+.hl-vis{display:block;font-size:min(1em,100cqi / 10.2)}
+.hl-line{display:block;width:max-content;white-space:nowrap;perspective:900px}
+.hl-mid{display:flex;align-items:baseline}
+.hl-stack{display:inline-grid}
+.hl-pre{margin-right:.24em}
+.hl-v{grid-area:1/1;justify-self:start;visibility:hidden}
+.hl-pre .hl-v{justify-self:end}
+.hl-v.on,.hl-v.out{visibility:visible}
+.hl-v .w{display:inline-block;opacity:0;transform:rotateX(-88deg);transform-origin:50% 60%}
+.hl-v.on .w{opacity:1;transform:none;transition:transform .7s cubic-bezier(.2,.8,.2,1) calc(var(--i) * 70ms + .3s),opacity .4s ease calc(var(--i) * 70ms + .3s)}
+.hl-v.out .w{opacity:0;transform:rotateX(88deg);transition:transform .45s cubic-bezier(.6,0,.8,.4) calc(var(--i) * 50ms),opacity .35s ease calc(var(--i) * 50ms)}
+@media(prefers-reduced-motion:reduce){.hl-v .w,.hl-v.on .w,.hl-v.out .w,.hero-top .hero-headline.hl-hinge.hl-move{transition:none}}
 .hero-meta {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
