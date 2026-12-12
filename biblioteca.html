@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Carnival Library — Carnavarium</title>
+<meta name="description" content="Biblioteca del carnaval en Carnavarium: referencias bibliográficas y citas textuales sobre la teoría del carnaval, filtrables por tema, concepto, fuente y tono." />
+<link rel="icon" href="images/logo-mark.png" type="image/png" />
+<link rel="apple-touch-icon" href="images/favicon-180.png" />
+<script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=84">
+<style>
+a{color:inherit}a:hover{color:var(--pink-text)}
+.legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
+.legal-nav .row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.nav-right{display:flex;align-items:center;gap:20px}
+.lang-sw{display:flex;gap:2px;border:1px solid var(--ink);border-radius:999px;padding:3px}
+.lang-sw button{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;color:var(--ink-soft);padding:7px 11px;border-radius:999px;cursor:pointer}
+.lang-sw button:hover{color:var(--ink)}
+.lang-sw button[aria-pressed="true"]{background:var(--ink);color:var(--canvas)}
+@media(max-width:720px){.legal-nav .row{height:62px}}
+[data-l]{display:none}html[data-lang="es"] [data-l="es"],html[data-lang="en"] [data-l="en"],html[data-lang="de"] [data-l="de"]{display:revert}
+
+/* ---- cabecera ---- */
+.bb-head{padding-block:clamp(40px,6vw,80px) clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
+.bb-tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.bb-tag b{font-weight:400;background:var(--pink);color:var(--ink);padding:3px 8px;border-radius:3px}
+.bb-head h1{font-size:clamp(42px,7.5vw,100px);font-weight:600;letter-spacing:-.03em;line-height:.95}
+.bb-intro{font-family:var(--serif);font-size:clamp(18px,1.5vw,21px);line-height:1.55;max-width:58ch;margin-top:20px;color:var(--ink-soft);text-wrap:pretty}
+.bb-nums{display:flex;gap:clamp(18px,3vw,36px)}
+.bb-nums>span{display:flex;flex-direction:column;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.bb-nums b{font-family:var(--serif);font-size:clamp(30px,3.4vw,46px);font-weight:500;letter-spacing:0;line-height:1;color:var(--ink);margin-bottom:6px}
+@media(max-width:820px){.bb-head{grid-template-columns:minmax(0,1fr)}.bb-head h1{font-size:clamp(34px,10vw,60px);overflow-wrap:break-word;hyphens:auto}}
+
+.bb-k{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
+.bb-sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.bb-sec-h h2{font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.01em}
+.bb-sec-h p{font-family:var(--serif);color:var(--ink-soft);font-size:.98rem;max-width:60ch}
+
+/* ---- estantería ---- */
+.bb-lib{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);border-top:1px solid var(--ink);padding-top:22px;margin-bottom:clamp(30px,4vw,48px)}
+@media(max-width:900px){.bb-lib{grid-template-columns:1fr}}
+.bb-shelf{position:relative;display:flex;align-items:flex-end;gap:7px;min-height:250px;padding:0 14px;border-bottom:12px solid var(--ink);box-shadow:0 14px 0 -6px var(--canvas-deep)}
+.bb-spine{position:relative;width:62px;border:0;border-radius:3px 3px 0 0;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12px 0 10px;transition:transform .25s cubic-bezier(.3,1.4,.5,1),filter .2s,opacity .2s;box-shadow:inset -7px 0 0 rgba(0,0,0,.12),inset 3px 0 0 rgba(255,255,255,.22)}
+.bb-spine:hover{transform:translateY(-8px)}
+.bb-spine.on{transform:translateY(-22px) rotate(-3deg)}
+.bb-shelf.has-on .bb-spine:not(.on):not(.ghost){opacity:.45}
+.bb-spine .yr{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em}
+.bb-spine .nm{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--serif);font-weight:600;font-size:1.06rem;letter-spacing:.02em;white-space:nowrap;flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;gap:8px;margin:10px 0 8px}
+.bb-spine .nm small{font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;font-weight:400;opacity:.8;max-height:96px;overflow:hidden;text-overflow:ellipsis}
+.bb-spine .ct{font-family:var(--mono);font-size:.62rem;background:var(--ink);color:var(--canvas);border-radius:999px;padding:2px 7px}
+.bb-spine::before{content:"";position:absolute;left:6px;right:6px;top:34px;height:2px;background:rgba(28,26,22,.35)}
+.bb-spine.ghost{background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(28,26,22,.07) 6px 7px);border:1px dashed var(--ink-faint);box-shadow:none;cursor:default;color:var(--ink-faint)}
+.bb-spine.ghost::before{display:none}
+.bb-spine.ghost:hover{transform:none}
+.bb-spine.ghost .nm{font-family:var(--mono);font-weight:400;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase}
+.bb-shelf-note{font-family:var(--serif);color:var(--ink-soft);font-size:.95rem;line-height:1.5;margin-top:22px}
+
+/* ---- cajones de temas ---- */
+.bb-drawers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.bb-dr{position:relative;text-align:left;background:var(--canvas-deep);border:1px solid var(--ink);border-radius:4px;padding:12px 12px 26px;cursor:pointer;color:var(--ink);transition:transform .22s cubic-bezier(.3,1.5,.5,1),background .2s,box-shadow .2s;box-shadow:0 3px 0 var(--ink)}
+.bb-dr:hover{transform:translateY(-2px)}
+.bb-dr .pl{display:block;background:var(--canvas-soft);border:2px solid #b08d3c;border-radius:2px;padding:6px 8px;box-shadow:inset 0 0 0 1px rgba(176,141,60,.35)}
+.bb-dr .pl b{display:block;font-family:var(--serif);font-weight:600;font-size:.98rem;line-height:1.15}
+.bb-dr .pl span{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-top:3px}
+.bb-dr::after{content:"";position:absolute;left:50%;bottom:8px;width:26px;height:9px;margin-left:-13px;border-radius:0 0 13px 13px;background:#b08d3c;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+.bb-dr i{position:absolute;right:9px;top:-5px;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}
+.bb-dr.on{background:var(--dc);transform:translateY(6px);box-shadow:0 -2px 0 var(--ink),0 10px 18px -10px rgba(0,0,0,.5)}
+.bb-dr.empty{opacity:.42}
+.bb-dr-desc{font-family:var(--serif);font-style:italic;color:var(--ink-soft);margin-top:12px;min-height:1.5em}
+
+/* ---- filtros ---- */
+.bb-ctrl{position:sticky;top:76px;z-index:20;background:var(--canvas);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding-block:12px;display:flex;flex-direction:column;gap:10px}
+@media(max-width:720px){.bb-ctrl{top:62px;position:static}}
+.bb-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bb-row .k{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);min-width:78px}
+.bb-chip{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);background:none;border:1px solid var(--rule);border-radius:999px;padding:6px 12px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.bb-chip i{width:9px;height:9px;border-radius:50%;flex:none}
+.bb-chip .n{opacity:.55}
+.bb-chip:hover{border-color:var(--ink-soft);color:var(--ink)}
+.bb-chip.on{background:var(--ink);border-color:var(--ink);color:var(--canvas)}
+.bb-chip.cp{text-transform:none;letter-spacing:.01em;font-family:var(--serif);font-size:.86rem;padding:4px 11px}
+.bb-search{position:relative;flex:1 1 220px;max-width:340px}
+.bb-search input{width:100%;font-family:var(--serif);font-size:1.02rem;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule);padding:7px 0;outline:none}
+.bb-search input:focus{border-color:var(--ink)}
+.bb-views{display:flex;border:1px solid var(--ink);border-radius:999px;padding:3px;gap:2px;margin-left:auto}
+.bb-views button{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;color:var(--ink-soft);padding:7px 12px;border-radius:999px;cursor:pointer}
+.bb-views button.on{background:var(--ink);color:var(--canvas)}
+.bb-btn{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;background:var(--pink);color:var(--ink);border:0;border-radius:999px;padding:8px 14px;cursor:pointer}
+.bb-btn:hover{background:var(--ink);color:var(--canvas)}
+.bb-btn.ghost{background:none;border:1px solid var(--ink)}
+.bb-btn.ghost:hover{background:var(--ink)}
+.bb-tgl{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer}
+.bb-tgl input{accent-color:var(--ink)}
+.bb-status{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.bb-status button{font:inherit;background:none;border:0;border-bottom:1px solid currentColor;padding:0;cursor:pointer;color:var(--pink-text)}
+.bb-cps-wrap{max-height:76px;overflow:auto}
+
+/* ---- fichero ---- */
+.bb-out{padding-block:28px clamp(48px,6vw,80px);min-height:50vh}
+.bb-cards{columns:3 320px;column-gap:22px}
+.bb-card{--sc:#888;position:relative;break-inside:avoid;margin:0 0 22px;background-color:var(--canvas-soft);background-image:linear-gradient(var(--canvas-soft),var(--canvas-soft)),repeating-linear-gradient(to bottom,transparent 0 27px,rgba(63,124,192,.16) 27px 28px);background-size:100% 52px,100% 100%;background-repeat:no-repeat,repeat;border:1px solid rgba(28,26,22,.35);border-left:7px solid var(--sc);border-radius:2px 4px 4px 2px;padding:14px 18px 14px 18px;box-shadow:0 1px 0 rgba(28,26,22,.2),0 10px 22px -16px rgba(28,26,22,.55);transform:rotate(var(--r,0deg));transition:transform .25s,box-shadow .25s;animation:bbIn .45s both;animation-delay:calc(var(--i,0)*35ms)}
+.bb-card:hover{transform:rotate(0) translateY(-3px);box-shadow:0 1px 0 rgba(28,26,22,.2),0 18px 30px -18px rgba(28,26,22,.6);z-index:2}
+.bb-card.flash{animation:bbFlash 1.6s}
+@keyframes bbIn{from{opacity:0;transform:translateY(14px) rotate(var(--r,0deg))}to{opacity:1}}
+@keyframes bbFlash{0%,60%{box-shadow:0 0 0 4px var(--pink)}100%{box-shadow:none}}
+.bb-card .hd{display:flex;align-items:center;justify-content:space-between;gap:8px;height:26px;border-bottom:1.5px solid rgba(204,60,60,.55);margin-bottom:12px;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.bb-card .hd b{font-weight:500;color:var(--ink)}
+.bb-card .hd .no{opacity:.6}
+.bb-card .tn{font-size:.56rem;padding:2px 7px;border-radius:999px;border:1px solid currentColor}
+.bb-card .tn.advierte{color:#8c2f2f}.bb-card .tn.celebra{color:#3f7a2a}.bb-card .tn.analiza{color:#3f5f8c}
+.bb-q{font-family:var(--serif);font-size:1.1rem;line-height:28px;color:var(--ink);margin:0;cursor:zoom-in;text-wrap:pretty}
+.bb-q mark{background:var(--yellow);color:inherit;padding:0 1px}
+.bb-tr{display:flex;align-items:center;gap:8px;margin-top:8px;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+.bb-tr button{font:inherit;background:none;border:0;padding:0;border-bottom:1px dotted currentColor;color:var(--ink-soft);cursor:pointer}
+.bb-cite{margin-top:12px;font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;color:var(--ink-soft);line-height:1.5}
+.bb-cite em{font-family:var(--serif);font-size:.86rem;letter-spacing:0}
+.bb-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.bb-tags button,.bb-tags a{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--rule);border-radius:999px;padding:3px 8px;background:var(--canvas);color:var(--ink-soft);cursor:pointer;text-decoration:none}
+.bb-tags button i{width:7px;height:7px;border-radius:50%}
+.bb-tags a{font-family:var(--serif);text-transform:none;letter-spacing:0;font-size:.78rem;border-style:dashed}
+.bb-tags a:hover,.bb-tags button:hover{border-color:var(--ink);color:var(--ink)}
+.bb-act{display:flex;gap:12px;margin-top:12px;padding-top:10px;border-top:1px solid rgba(28,26,22,.15)}
+.bb-act button{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;padding:0;color:var(--ink-soft);cursor:pointer}
+.bb-act button:hover{color:var(--pink-text)}
+.bb-empty{font-family:var(--serif);font-size:1.1rem;color:var(--ink-soft);text-align:center;padding:60px 0}
+
+/* ---- contrapunto ---- */
+.bb-duo-t{margin:34px 0 14px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.bb-duo-t:first-child{margin-top:0}
+.bb-duo-t h3{font-size:clamp(22px,2.6vw,32px);font-weight:600;display:flex;align-items:center;gap:10px}
+.bb-duo-t h3 i{width:14px;height:14px;border-radius:50%}
+.bb-duo-t p{font-family:var(--serif);font-style:italic;color:var(--ink-soft)}
+.bb-duo{display:grid;grid-template-columns:1fr 46px 1fr;align-items:start}
+.bb-duo .col{display:flex;flex-direction:column;gap:14px}
+.bb-duo .mid{align-self:stretch;position:relative}
+.bb-duo .mid::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px dotted var(--ink-faint)}
+.bb-duo .mid span{position:sticky;top:180px;display:block;margin:0 auto;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--ink);color:var(--canvas);font-family:var(--mono);font-size:.62rem}
+.bb-duo .ch{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:8px;color:var(--ink-soft)}
+.bb-duo .ch i{width:10px;height:10px;border-radius:2px}
+.bb-duo .col.r .ch{justify-content:flex-end}
+.bb-duo .bb-card{margin:0;transform:none;break-inside:auto}
+.bb-duo .none{font-family:var(--serif);font-style:italic;color:var(--ink-faint);padding:18px;border:1px dashed var(--ink-faint);border-radius:4px}
+@media(max-width:760px){.bb-duo{grid-template-columns:1fr}.bb-duo .mid{display:none}.bb-duo .col.r{margin-top:18px}.bb-duo .col.r .ch{justify-content:flex-start}}
+
+/* ---- ¿quién lo dijo? ---- */
+.bb-quiz{max-width:760px;margin:0 auto;text-align:center}
+.bb-quiz .score{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:16px}
+.bb-quiz .card{position:relative;background:var(--ink);color:var(--canvas);border-radius:6px;padding:clamp(28px,5vw,56px);background-image:radial-gradient(rgba(241,233,214,.1) 1px,transparent 1.2px);background-size:18px 18px}
+.bb-quiz .card .qq{font-family:var(--serif);font-size:clamp(1.2rem,2.3vw,1.7rem);line-height:1.45;text-wrap:balance}
+.bb-quiz .card .hint{margin-top:18px;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(241,233,214,.6)}
+.bb-quiz .opts{display:flex;justify-content:center;gap:14px;margin-top:22px;flex-wrap:wrap}
+.bb-quiz .opts button{font-family:var(--serif);font-size:1.3rem;font-weight:600;min-width:180px;padding:14px 22px;border:2px solid var(--ink);border-radius:6px;cursor:pointer;color:var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .12s}
+.bb-quiz .opts button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.bb-quiz .opts button:disabled{cursor:default;opacity:.45}
+.bb-quiz .opts button.ok{opacity:1;outline:4px solid var(--teal)}
+.bb-quiz .res{margin-top:22px;min-height:120px;font-family:var(--serif);font-size:1.02rem;color:var(--ink-soft);line-height:1.55}
+.bb-quiz .res b{display:block;font-size:1.4rem;color:var(--ink);margin-bottom:6px}
+
+/* ---- lector ampliado ---- */
+.bb-lb{position:fixed;inset:0;z-index:200;background:rgba(28,26,22,.94);color:var(--canvas);display:none;align-items:center;justify-content:center;padding:clamp(20px,6vw,90px)}
+.bb-lb.on{display:flex}
+.bb-lb .in{max-width:900px;width:100%}
+.bb-lb .au{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(241,233,214,.75);margin-bottom:22px}
+.bb-lb .au i{width:12px;height:12px;border-radius:2px}
+.bb-lb .qq{font-family:var(--serif);font-size:clamp(1.4rem,3vw,2.4rem);line-height:1.35;text-wrap:balance}
+.bb-lb .ct{margin-top:22px;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:rgba(241,233,214,.7)}
+.bb-lb .or{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:.98rem;color:rgba(241,233,214,.6);border-left:2px solid rgba(241,233,214,.3);padding-left:14px}
+.bb-lb .nv{position:absolute;top:50%;width:52px;height:52px;margin-top:-26px;border-radius:50%;border:1px solid rgba(241,233,214,.4);background:none;color:var(--canvas);font-size:1.3rem;cursor:pointer}
+.bb-lb .nv:hover{background:rgba(241,233,214,.12)}
+.bb-lb .pv{left:14px}.bb-lb .nx{right:14px}
+.bb-lb .x{position:absolute;top:16px;right:18px;background:none;border:0;color:var(--canvas);font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.bb-lb .pos{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;color:rgba(241,233,214,.5)}
+
+/* ---- bibliografía ---- */
+.bb-bib{border-top:1px solid var(--ink);padding-top:26px;margin-bottom:clamp(48px,6vw,90px)}
+.bb-styles{display:flex;gap:2px;border:1px solid var(--ink);border-radius:999px;padding:3px}
+.bb-styles button{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;color:var(--ink-soft);padding:7px 12px;border-radius:999px;cursor:pointer}
+.bb-styles button.on{background:var(--ink);color:var(--canvas)}
+.bb-refs{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.bb-ref{display:grid;grid-template-columns:86px minmax(0,1fr);gap:22px;align-items:stretch;padding:18px 0;border-bottom:1px solid var(--rule)}
+.bb-ref .cv{border-radius:2px 5px 5px 2px;box-shadow:inset 6px 0 0 rgba(0,0,0,.15),0 8px 16px -10px rgba(0,0,0,.5);display:flex;flex-direction:column;justify-content:space-between;padding:10px 8px 10px 14px;min-height:118px;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase}
+.bb-ref .cv b{font-family:var(--serif);font-size:.95rem;letter-spacing:0;text-transform:none;line-height:1.1}
+.bb-ref .tx{font-family:var(--serif);font-size:1.06rem;line-height:1.55;padding-left:2.2em;text-indent:-2.2em;word-break:break-word}
+.bb-ref pre.tx{font-family:var(--mono);font-size:.78rem;white-space:pre-wrap;text-indent:0;padding-left:0;background:var(--canvas-soft);border:1px solid var(--rule);padding:12px;border-radius:4px}
+.bb-ref .meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.bb-ref .meta button,.bb-ref .meta a{font:inherit;background:none;border:0;padding:0;border-bottom:1px solid currentColor;color:var(--ink);cursor:pointer;text-decoration:none}
+.bb-ref .meta button:hover,.bb-ref .meta a:hover{color:var(--pink-text)}
+.bb-about{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.bb-about h3{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--ink-faint);margin-bottom:8px}
+.bb-about p{font-family:var(--serif);font-size:.96rem;line-height:1.55;color:var(--ink-soft)}
+.bb-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--canvas);font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 18px;border-radius:999px;z-index:300;transition:transform .25s}
+.bb-toast.on{transform:translateX(-50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){.bb-card,.bb-spine,.bb-dr{animation:none;transition:none}}
+</style>
+</head>
+<body>
+<nav class="legal-nav">
+<div class="shell row">
+<a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html" class="is-current" aria-current="page"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-right">
+<div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
+</div>
+</div>
+</nav>
+
+<main>
+<header class="shell bb-head">
+<div>
+<div class="bb-tag"><b><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></b><span data-l="es">Teoría del carnaval · referencias y citas</span><span data-l="en">Carnival theory · references and quotations</span><span data-l="de">Karnevalstheorie · Literatur und Zitate</span></div>
+<h1><span data-l="es">Biblioteca del carnaval</span><span data-l="en">Carnival Library</span><span data-l="de">Karnevalsbibliothek</span></h1>
+<p class="bb-intro"><span data-l="es">Un fichero de citas textuales sobre la teoría del carnaval. Saque un libro de la estantería, abra un cajón temático, enfrente a dos autores en contrapunto o ponga a prueba su oído: ¿quién lo dijo? Cada ficha remite a la página exacta y a los conceptos del grafo de las teorías.</span><span data-l="en">A card catalogue of verbatim quotations on carnival theory. Pull a book off the shelf, open a themed drawer, set two authors in counterpoint or test your ear: who said it? Every card points to the exact page and to the concepts of the theories graph.</span><span data-l="de">Ein Zettelkasten wörtlicher Zitate zur Karnevalstheorie. Ziehen Sie ein Buch aus dem Regal, öffnen Sie eine Themenschublade, stellen Sie zwei Autoren im Kontrapunkt gegenüber oder testen Sie Ihr Gehör: Wer hat das gesagt? Jede Karte verweist auf die genaue Seite und auf die Begriffe des Theoriegraphen.</span></p>
+</div>
+<div class="bb-nums" id="bb-nums"></div>
+</header>
+
+<section class="shell bb-lib" aria-label="Fuentes y temas">
+<div>
+<div class="bb-sec-h"><h2><span data-l="es">La estantería</span><span data-l="en">The shelf</span><span data-l="de">Das Regal</span></h2><span class="bb-k"><span data-l="es">Fuentes</span><span data-l="en">Sources</span><span data-l="de">Quellen</span></span></div>
+<div class="bb-shelf" id="bb-shelf"></div>
+<p class="bb-shelf-note"><span data-l="es">Cada lomo es una fuente; su altura crece con las citas fichadas. Pulse uno para ver solo sus citas. Los huecos esperan las próximas lecturas.</span><span data-l="en">Each spine is a source; its height grows with the quotations catalogued. Click one to see only its quotations. The gaps are waiting for the next readings.</span><span data-l="de">Jeder Buchrücken ist eine Quelle; seine Höhe wächst mit den erfassten Zitaten. Klicken Sie auf einen, um nur seine Zitate zu sehen. Die Lücken warten auf die nächsten Lektüren.</span></p>
+</div>
+<div>
+<div class="bb-sec-h"><h2><span data-l="es">Los cajones</span><span data-l="en">The drawers</span><span data-l="de">Die Schubladen</span></h2><span class="bb-k"><span data-l="es">Temas</span><span data-l="en">Themes</span><span data-l="de">Themen</span></span></div>
+<div class="bb-drawers" id="bb-drawers"></div>
+<p class="bb-dr-desc" id="bb-dr-desc"></p>
+</div>
+</section>
+
+<div class="shell">
+<div class="bb-ctrl" id="bb-ctrl">
+<div class="bb-row">
+<span class="k"><span data-l="es">Conceptos</span><span data-l="en">Concepts</span><span data-l="de">Begriffe</span></span>
+<div class="bb-row bb-cps-wrap" id="bb-cps" style="flex:1"></div>
+</div>
+<div class="bb-row">
+<span class="k"><span data-l="es">Tono</span><span data-l="en">Tone</span><span data-l="de">Ton</span></span>
+<span id="bb-tonos" class="bb-row"></span>
+<div class="bb-search"><input type="search" id="bb-q" autocomplete="off" /></div>
+<label class="bb-tgl"><input type="checkbox" id="bb-orig" /><span data-l="es">Siempre el original</span><span data-l="en">Always the original</span><span data-l="de">Immer das Original</span></label>
+<div class="bb-views" id="bb-views" role="tablist">
+<button type="button" data-v="fichero"><span data-l="es">Fichero</span><span data-l="en">Catalogue</span><span data-l="de">Kartei</span></button>
+<button type="button" data-v="contrapunto"><span data-l="es">Contrapunto</span><span data-l="en">Counterpoint</span><span data-l="de">Kontrapunkt</span></button>
+<button type="button" data-v="quien"><span data-l="es">¿Quién lo dijo?</span><span data-l="en">Who said it?</span><span data-l="de">Wer sagte es?</span></button>
+</div>
+</div>
+<div class="bb-row" style="justify-content:space-between">
+<div class="bb-status" id="bb-status"></div>
+<div class="bb-row"><button type="button" class="bb-btn ghost" id="bb-shuffle"><span data-l="es">Barajar</span><span data-l="en">Shuffle</span><span data-l="de">Mischen</span></button><button type="button" class="bb-btn" id="bb-rand"><span data-l="es">Una cita al azar</span><span data-l="en">A random quote</span><span data-l="de">Ein Zufallszitat</span></button></div>
+</div>
+</div>
+<div class="bb-out" id="bb-out" aria-live="polite"></div>
+
+<section class="bb-bib" id="bibliografia">
+<div class="bb-sec-h"><h2><span data-l="es">Bibliografía</span><span data-l="en">Bibliography</span><span data-l="de">Bibliographie</span></h2><div class="bb-styles" id="bb-styles"></div></div>
+<div class="bb-refs" id="bb-refs"></div>
+<div class="bb-about">
+<div><h3><span data-l="es">Sobre las citas</span><span data-l="en">About the quotations</span><span data-l="de">Zu den Zitaten</span></h3><p><span data-l="es">Las citas son literales y van en el idioma de la edición consultada: Bajtín en la traducción española de Forcat y Conroy, Bernstein en el inglés original. Las versiones en los otros idiomas son traducciones de Carnavarium, señaladas en cada ficha; no proceden de traducciones publicadas. […] marca un corte dentro de una cita.</span><span data-l="en">Quotations are verbatim and given in the language of the edition consulted: Bakhtin in Forcat and Conroy’s Spanish translation, Bernstein in the original English. Versions in the other languages are Carnavarium’s own translations, marked on each card; they are not taken from published translations. […] marks a cut within a quotation.</span><span data-l="de">Die Zitate sind wörtlich und stehen in der Sprache der benutzten Ausgabe: Bachtin in der spanischen Übersetzung von Forcat und Conroy, Bernstein im englischen Original. Fassungen in den anderen Sprachen sind Übersetzungen von Carnavarium, auf jeder Karte gekennzeichnet; sie stammen nicht aus veröffentlichten Übersetzungen. […] markiert eine Auslassung im Zitat.</span></p></div>
+<div><h3><span data-l="es">Temas, conceptos y tono</span><span data-l="en">Themes, concepts and tone</span><span data-l="de">Themen, Begriffe und Ton</span></h3><p><span data-l="es">Los temas agrupan los conceptos del grafo de las teorías; los conceptos de cada ficha enlazan con su nodo en el grafo. El tono (celebra, advierte, analiza) es una lectura de Carnavarium para orientar, no una clasificación de los autores.</span><span data-l="en">The themes group the concepts of the theories graph; each card’s concepts link to their node in the graph. The tone (celebrates, warns, analyses) is Carnavarium’s reading to help orientation, not the authors’ own classification.</span><span data-l="de">Die Themen bündeln die Begriffe des Theoriegraphen; die Begriffe jeder Karte verlinken auf ihren Knoten im Graphen. Der Ton (feiert, warnt, analysiert) ist eine Lesart von Carnavarium zur Orientierung, keine Einteilung der Autoren.</span></p></div>
+<div><h3><span data-l="es">Seguir leyendo</span><span data-l="en">Read on</span><span data-l="de">Weiterlesen</span></h3><p><a href="theory-bakhtin.html"><span data-l="es">El carnaval según Bajtín</span><span data-l="en">Carnival according to Bakhtin</span><span data-l="de">Der Karneval nach Bachtin</span></a> · <a href="theory-bernstein.html"><span data-l="es">El carnaval amargo según Bernstein</span><span data-l="en">The bitter carnival according to Bernstein</span><span data-l="de">Der bittere Karneval nach Bernstein</span></a> · <a href="grafo-teorias.html"><span data-l="es">Grafo de las teorías del carnaval</span><span data-l="en">Carnival Theories Graph</span><span data-l="de">Graph der Karnevalstheorien</span></a></p></div>
+</div>
+</section>
+</div>
+</main>
+
+<div class="bb-lb" id="bb-lb" role="dialog" aria-modal="true"><button type="button" class="x" data-lb="x">Esc ✕</button><button type="button" class="nv pv" data-lb="-1" aria-label="←">←</button><div class="in" id="bb-lb-in"></div><button type="button" class="nv nx" data-lb="1" aria-label="→">→</button><div class="pos" id="bb-lb-pos"></div></div>
+<div class="bb-toast" id="bb-toast"></div>
+
+<footer class="footer">
+<div class="shell footer-grid">
+<div class="brand">
+<img src="images/logo-mark.png" alt="" aria-hidden="true" class="footer-mark" style="height:64px;width:auto" />
+<div class="big">Carnavarium</div>
+<div class="slogan">"Where carnival world goes digital unfurled."</div>
+</div>
+<div class="col">
+<h5><span data-l="es">Secciones</span><span data-l="en">Sections</span><span data-l="de">Rubriken</span></h5>
+<ul>
+<li><a href="index.html#project"><span data-l="es">El proyecto y yo</span><span data-l="en">Project &amp; Me</span><span data-l="de">Projekt und ich</span></a></li>
+<li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
+<li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
+<li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
+</ul>
+</div>
+<div class="col">
+<h5>Legal</h5>
+<ul>
+<li><a href="impressum.html">Impressum</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+</ul>
+</div>
+<div class="col">
+<h5><span data-l="es">Contacto</span><span data-l="en">Contact</span><span data-l="de">Kontakt</span></h5>
+<ul>
+<li>oscaraquite.x@gmail.com</li>
+<li>Luitpoldstraße 10<br />93047 Regensburg, DE</li>
+</ul>
+</div>
+<div class="legal">
+<span>© 2026 Carnavarium · <span data-l="es">Un proyecto de humanidades digitales</span><span data-l="en">A Digital Humanities Project</span><span data-l="de">Ein Digital-Humanities-Projekt</span></span>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+</div>
+</div>
+</footer>
+
+<script src="js/conceptos-teoria.js?v=1"></script>
+<script src="js/biblioteca-datos.js?v=1"></script>
+<script>(function(){
+var LS=["es","en","de"],B=window.BIBLIOTECA,CT=window.CONCEPTOS_TEORIA||{conceptos:[]};
+var FU=B.fuentes,TE=B.temas,CI=B.citas,TO=B.tonos;
+var fById={},tById={},cLbl={};FU.forEach(function(f){fById[f.id]=f});TE.forEach(function(t){tById[t.id]=t});CT.conceptos.forEach(function(c){cLbl[c.id]=c.etiqueta});
+CI.forEach(function(q){q.src=fById[q.f]});
+CI.slice().sort(function(a,b){return a.f===b.f?a.p-b.p:FU.indexOf(a.src)-FU.indexOf(b.src)}).forEach(function(q,i){q.n=i+1});
+function L(){return document.documentElement.getAttribute("data-lang")||"en"}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function t(o){return LS.map(function(l){return '<span data-l="'+l+'">'+esc(o[l])+"</span>"}).join("")}
+function tl(o){return o[L()]||o.en||o.es}
+function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+var QM={es:["«","»"],en:["“","”"],de:["„","“"]};
+function hash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)}
+
+var TX={
+ cit:{es:"citas",en:"quotations",de:"Zitate"},fue:{es:"fuentes",en:"sources",de:"Quellen"},tem:{es:"temas",en:"themes",de:"Themen"},con:{es:"conceptos",en:"concepts",de:"Begriffe"},
+ all:{es:"Todos",en:"All",de:"Alle"},allD:{es:"Todo el fichero, sin filtrar por tema.",en:"The whole catalogue, unfiltered by theme.",de:"Die ganze Kartei, ohne Themenfilter."},
+ soon:{es:"Próximamente",en:"Coming soon",de:"Demnächst"},
+ show:{es:"Mostrando",en:"Showing",de:"Angezeigt"},of:{es:"de",en:"of",de:"von"},reset:{es:"Quitar filtros",en:"Clear filters",de:"Filter löschen"},
+ trBy:{es:"Traducción de Carnavarium",en:"Translated by Carnavarium",de:"Übersetzung von Carnavarium"},seeO:{es:"ver original",en:"see original",de:"Original zeigen"},seeT:{es:"ver traducción",en:"see translation",de:"Übersetzung zeigen"},
+ orig:{es:"Original",en:"Original",de:"Original"},
+ p:{es:"p.",en:"p.",de:"S."},copy:{es:"Copiar cita",en:"Copy citation",de:"Zitat kopieren"},link:{es:"Enlace",en:"Link",de:"Link"},zoom:{es:"Ampliar",en:"Enlarge",de:"Vergrößern"},
+ copied:{es:"Copiado",en:"Copied",de:"Kopiert"},linkC:{es:"Enlace copiado",en:"Link copied",de:"Link kopiert"},
+ graph:{es:"Ver en el grafo",en:"See in the graph",de:"Im Graphen ansehen"},
+ none:{es:"Ninguna cita coincide con estos filtros.",en:"No quotation matches these filters.",de:"Kein Zitat passt zu diesen Filtern."},
+ noneSide:{es:"Ninguna cita de esta fuente en este tema (todavía).",en:"No quotation from this source on this theme (yet).",de:"Kein Zitat dieser Quelle zu diesem Thema (noch nicht)."},
+ q:{es:"Buscar en las citas: risa, máscara, Saturnales…",en:"Search the quotations: laughter, mask, Saturnalia…",de:"In den Zitaten suchen: Lachen, Maske, Saturnalien…"},
+ quizH:{es:"Lea la cita y adivine el autor",en:"Read the quotation and guess the author",de:"Lesen Sie das Zitat und raten Sie den Autor"},
+ right:{es:"¡Exacto!",en:"Exactly!",de:"Genau!"},wrong:{es:"No: era ",en:"No: it was ",de:"Nein: Es war "},next:{es:"Otra cita →",en:"Another one →",de:"Noch eins →"},
+ score:{es:"Aciertos",en:"Score",de:"Treffer"},quizFew:{es:"Para jugar hacen falta citas de al menos dos fuentes: amplíe los filtros.",en:"The game needs quotations from at least two sources: widen the filters.",de:"Das Spiel braucht Zitate aus mindestens zwei Quellen: Erweitern Sie die Filter."},
+ readTh:{es:"Página de teoría",en:"Theory page",de:"Theorieseite"},seeQ:{es:"Ver sus citas",en:"See its quotations",de:"Ihre Zitate ansehen"},copyRef:{es:"Copiar referencia",en:"Copy reference",de:"Literaturangabe kopieren"},
+ inShelf:{es:"citas fichadas",en:"quotations catalogued",de:"erfasste Zitate"},
+ transl:{es:"Trad.",en:"Trans.",de:"Übers."},by:{es:"Traducido por",en:"Translated by",de:"Übersetzt von"},origPub:{es:"Obra original publicada en",en:"Original work published",de:"Originalwerk veröffentlicht"},
+ trNote:{es:"trad. de Carnavarium",en:"trans. Carnavarium",de:"Übers. Carnavarium"}
+};
+
+/* ---- estado (y URL) ---- */
+var P=new URLSearchParams(location.search);
+var S={tema:P.get("tema")||"",fuente:P.get("fuente")||"",tono:P.get("tono")||"",c:P.get("c")||"",q:P.get("q")||"",vista:P.get("vista")||"fichero",orig:P.get("orig")==="1",estilo:"apa",orden:null};
+if(!tById[S.tema])S.tema="";if(!fById[S.fuente])S.fuente="";if(!TO[S.tono])S.tono="";if(["fichero","contrapunto","quien"].indexOf(S.vista)<0)S.vista="fichero";
+var flip={};/* fichas con el idioma alternado a mano */
+function syncURL(){var u=new URL(location.href);["tema","fuente","tono","c","q"].forEach(function(k){if(S[k])u.searchParams.set(k,S[k]);else u.searchParams.delete(k)});if(S.vista!=="fichero")u.searchParams.set("vista",S.vista);else u.searchParams.delete("vista");if(S.orig)u.searchParams.set("orig","1");else u.searchParams.delete("orig");history.replaceState(null,"",u)}
+
+/* ---- textos de una cita ---- */
+function isOrig(q){var o=S.orig||q.src.idioma===L()||!q.t[L()];return flip[q.id]?!o:o}
+function qText(q){return isOrig(q)?q.o:q.t[L()]}
+function qLang(q){return isOrig(q)?q.src.idioma:L()}
+function wrap(s,lang){var m=QM[lang]||QM.en;return m[0]+s+m[1]}
+function capOf(q){var c=q.src.caps,r=c[0][1];c.forEach(function(x){if(q.p>=x[0])r=x[1]});return r}
+function hl(s){var v=S.q.trim();if(!v)return esc(s);var ns=norm(s),nv=norm(v),out="",i=0,j;while((j=ns.indexOf(nv,i))>-1){out+=esc(s.slice(i,j))+"<mark>"+esc(s.slice(j,j+v.length))+"</mark>";i=j+v.length}return out+esc(s.slice(i))}
+
+/* ---- filtrado ---- */
+function base(skip){return CI.filter(function(q){
+ if(skip!=="fuente"&&S.fuente&&q.f!==S.fuente)return false;
+ if(skip!=="tema"&&S.tema&&q.temas.indexOf(S.tema)<0)return false;
+ if(skip!=="tono"&&S.tono&&q.tono!==S.tono)return false;
+ if(skip!=="c"&&S.c&&q.c.indexOf(S.c)<0)return false;
+ if(S.q.trim()){var v=norm(S.q.trim()),hay=norm([q.o,q.t.es||"",q.t.en||"",q.t.de||"",q.c.map(function(c){return cLbl[c]?LS.map(function(l){return cLbl[c][l]}).join(" "):c}).join(" ")].join(" "));if(hay.indexOf(v)<0)return false}
+ return true})}
+function sorted(list){if(!S.orden)return list.slice().sort(function(a,b){return a.f===b.f?a.p-b.p:FU.indexOf(a.src)-FU.indexOf(b.src)});var o=S.orden;return list.slice().sort(function(a,b){return o[a.id]-o[b.id]})}
+
+/* ---- cabecera: cifras ---- */
+function nums(){var cs={};CI.forEach(function(q){q.c.forEach(function(c){cs[c]=1})});
+ document.getElementById("bb-nums").innerHTML=[[CI.length,TX.cit],[FU.length,TX.fue],[TE.length,TX.tem],[Object.keys(cs).length,TX.con]].map(function(x){return '<span><b>'+x[0]+'</b>'+t(x[1])+'</span>'}).join("")}
+
+/* ---- estantería ---- */
+function shelf(){var el=document.getElementById("bb-shelf"),max=Math.max.apply(null,FU.map(function(f){return CI.filter(function(q){return q.f===f.id}).length}));
+ el.classList.toggle("has-on",!!S.fuente);
+ el.innerHTML=FU.map(function(f){var n=CI.filter(function(q){return q.f===f.id}).length;return '<button type="button" class="bb-spine'+(S.fuente===f.id?" on":"")+'" data-f="'+f.id+'" style="background:'+f.color+';height:'+(150+90*n/max)+'px" title="'+esc(f.nombre+", "+f.titulo+" ("+f.anio+")")+'" aria-pressed="'+(S.fuente===f.id)+'"><span class="yr">'+(f.anioOrig||f.anio)+'</span><span class="nm">'+esc(f.autor[L()])+'<small>'+esc(f.titulo)+'</small></span><span class="ct">'+n+'</span></button>'}).join("")+
+  [0,1,2].map(function(i){return '<span class="bb-spine ghost" aria-hidden="true" style="height:'+[176,150,198][i]+'px;width:'+[48,56,44][i]+'px"><span class="yr">?</span><span class="nm">'+esc(tl(TX.soon))+'</span><span></span></span>'}).join("");
+ [].forEach.call(el.querySelectorAll("button.bb-spine"),function(b){b.onclick=function(){S.fuente=S.fuente===b.dataset.f?"":b.dataset.f;update()}})}
+
+/* ---- cajones ---- */
+function drawers(){var el=document.getElementById("bb-drawers"),bs=base("tema");
+ var items=[{id:"",etiqueta:TX.all,color:"var(--canvas-soft)",desc:TX.allD}].concat(TE);
+ el.innerHTML=items.map(function(x){var n=x.id?bs.filter(function(q){return q.temas.indexOf(x.id)>-1}).length:bs.length;return '<button type="button" class="bb-dr'+(S.tema===x.id?" on":"")+(n?"":" empty")+'" data-t="'+x.id+'" style="--dc:'+x.color+'" aria-pressed="'+(S.tema===x.id)+'">'+(x.id?'<i style="background:'+x.color+'"></i>':'')+'<span class="pl"><b>'+esc(tl(x.etiqueta))+'</b><span>'+n+' '+esc(tl(TX.cit))+'</span></span></button>'}).join("");
+ var cur=S.tema?tById[S.tema]:items[0];document.getElementById("bb-dr-desc").textContent=tl(cur.desc);
+ [].forEach.call(el.querySelectorAll(".bb-dr"),function(b){b.onclick=function(){S.tema=b.dataset.t;S.c="";update()}})}
+
+/* ---- conceptos y tono ---- */
+function chips(){var bs=base("c"),cnt={};bs.forEach(function(q){q.c.forEach(function(c){cnt[c]=(cnt[c]||0)+1})});
+ if(S.c&&!cnt[S.c])cnt[S.c]=0;
+ var ids=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]||(cLbl[a]?cLbl[a][L()]:a).localeCompare(cLbl[b]?cLbl[b][L()]:b)});
+ var el=document.getElementById("bb-cps");
+ el.innerHTML=ids.map(function(c){return '<button type="button" class="bb-chip cp'+(S.c===c?" on":"")+'" data-c="'+c+'">'+esc(cLbl[c]?cLbl[c][L()]:c)+' <span class="n">'+cnt[c]+'</span></button>'}).join("");
+ [].forEach.call(el.querySelectorAll("button"),function(b){b.onclick=function(){S.c=S.c===b.dataset.c?"":b.dataset.c;update()}});
+ var bt=base("tono"),to=document.getElementById("bb-tonos");
+ to.innerHTML=Object.keys(TO).map(function(k){var n=bt.filter(function(q){return q.tono===k}).length;return '<button type="button" class="bb-chip'+(S.tono===k?" on":"")+'" data-o="'+k+'">'+esc(tl(TO[k]))+' <span class="n">'+n+'</span></button>'}).join("");
+ [].forEach.call(to.querySelectorAll("button"),function(b){b.onclick=function(){S.tono=S.tono===b.dataset.o?"":b.dataset.o;update()}})}
+
+function status(list){var parts=[];if(S.fuente)parts.push(fById[S.fuente].autor[L()]);if(S.tema)parts.push(tl(tById[S.tema].etiqueta));if(S.c)parts.push(cLbl[S.c]?cLbl[S.c][L()]:S.c);if(S.tono)parts.push(tl(TO[S.tono]));if(S.q.trim())parts.push("“"+S.q.trim()+"”");
+ document.getElementById("bb-status").innerHTML='<span>'+esc(tl(TX.show))+' '+list.length+' '+esc(tl(TX.of))+' '+CI.length+' '+esc(tl(TX.cit))+'</span>'+(parts.length?'<span>· '+esc(parts.join(" · "))+'</span><button type="button" id="bb-reset">'+esc(tl(TX.reset))+'</button>':'');
+ var r=document.getElementById("bb-reset");if(r)r.onclick=function(){S.tema=S.fuente=S.tono=S.c=S.q="";document.getElementById("bb-q").value="";update()}}
+
+/* ---- una ficha ---- */
+function card(q,i){var f=q.src,o=isOrig(q),txt=qText(q);
+ return '<article class="bb-card" id="c-'+q.id+'" style="--sc:'+f.color+';--r:'+((hash(q.id)%13-6)/10)+'deg;--i:'+Math.min(i,20)+'" data-id="'+q.id+'">'+
+  '<div class="hd"><span><b>'+esc(f.autor[L()])+'</b> · '+f.anio+'</span><span class="tn '+q.tono+'">'+esc(tl(TO[q.tono]))+'</span><span class="no">Nº '+String(q.n).padStart(2,"0")+'</span></div>'+
+  '<p class="bb-q" lang="'+qLang(q)+'" data-z="'+q.id+'">'+wrap(hl(txt),qLang(q))+'</p>'+
+  (f.idioma!==L()&&q.t[L()]?'<div class="bb-tr">'+(o?esc(tl(TX.orig))+' ('+f.idioma.toUpperCase()+')':esc(tl(TX.trBy)))+' · <button type="button" data-fl="'+q.id+'">'+esc(tl(o?TX.seeT:TX.seeO))+'</button></div>':'')+
+  '<div class="bb-cite"><em>'+esc(f.titulo)+'</em> · '+esc(capOf(q)[L()])+' · '+esc(tl(TX.p))+' '+q.p+'</div>'+
+  '<div class="bb-tags">'+q.temas.map(function(x){var th=tById[x];return '<button type="button" data-t="'+x+'"><i style="background:'+th.color+'"></i>'+esc(tl(th.etiqueta))+'</button>'}).join("")+
+  q.c.map(function(c){return '<a href="grafo-teorias.html?c='+c+'" title="'+esc(tl(TX.graph))+'">→ '+esc(cLbl[c]?cLbl[c][L()]:c)+'</a>'}).join("")+'</div>'+
+  '<div class="bb-act"><button type="button" data-cp="'+q.id+'">'+esc(tl(TX.copy))+'</button><button type="button" data-ln="'+q.id+'">'+esc(tl(TX.link))+'</button><button type="button" data-z="'+q.id+'">'+esc(tl(TX.zoom))+'</button></div></article>'}
+function bindCards(root){
+ [].forEach.call(root.querySelectorAll("[data-fl]"),function(b){b.onclick=function(){flip[b.dataset.fl]=!flip[b.dataset.fl];var q=byId[b.dataset.fl],el=document.getElementById("c-"+q.id),tmp=document.createElement("div");tmp.innerHTML=card(q,0);tmp.firstChild.style.animation="none";el.replaceWith(tmp.firstChild);bindCards(document.getElementById("c-"+q.id))}});
+ [].forEach.call(root.querySelectorAll(".bb-tags button[data-t]"),function(b){b.onclick=function(){S.tema=b.dataset.t;S.c="";update();document.getElementById("bb-ctrl").scrollIntoView({behavior:"smooth"})}});
+ [].forEach.call(root.querySelectorAll("[data-cp]"),function(b){b.onclick=function(){copy(citeText(byId[b.dataset.cp]),tl(TX.copied))}});
+ [].forEach.call(root.querySelectorAll("[data-ln]"),function(b){b.onclick=function(){var u=new URL(location.href);u.hash="c-"+b.dataset.ln;copy(u.toString(),tl(TX.linkC))}});
+ [].forEach.call(root.querySelectorAll("[data-z]"),function(b){b.onclick=function(){openLB(b.dataset.z)}});
+}
+var byId={};CI.forEach(function(q){byId[q.id]=q});
+
+/* ---- vistas ---- */
+var current=[];
+function render(){var out=document.getElementById("bb-out"),list=sorted(base());current=list;status(list);
+ [].forEach.call(document.querySelectorAll("#bb-views button"),function(b){b.classList.toggle("on",b.dataset.v===S.vista);b.setAttribute("aria-selected",b.dataset.v===S.vista)});
+ if(S.vista==="quien"){quiz(out,list);return}
+ if(!list.length){out.innerHTML='<p class="bb-empty">'+esc(tl(TX.none))+'</p>';return}
+ if(S.vista==="contrapunto"){
+  var srcs=S.fuente?[fById[S.fuente]]:FU.slice(0,2),ths=S.tema?[tById[S.tema]]:TE.filter(function(x){return list.some(function(q){return q.temas.indexOf(x.id)>-1})}),k=0;
+  out.innerHTML=ths.map(function(th){var cols=srcs.map(function(f){return list.filter(function(q){return q.f===f.id&&q.temas.indexOf(th.id)>-1})});
+   var colHtml=function(f,qs,side){return '<div class="col '+side+'"><div class="ch"><i style="background:'+f.color+'"></i>'+esc(f.nombre)+' · '+f.anio+'</div>'+(qs.length?qs.map(function(q){return card(q,k++)}).join(""):'<p class="none">'+esc(tl(TX.noneSide))+'</p>')+'</div>'};
+   return '<div class="bb-duo-t"><h3><i style="background:'+th.color+'"></i>'+esc(tl(th.etiqueta))+'</h3><p>'+esc(tl(th.desc))+'</p></div>'+
+    (srcs.length>1?'<div class="bb-duo">'+colHtml(srcs[0],cols[0],"l")+'<div class="mid"><span>vs</span></div>'+colHtml(srcs[1],cols[1],"r")+'</div>':'<div class="bb-cards">'+cols[0].map(function(q){return card(q,k++)}).join("")+'</div>')}).join("");
+  bindCards(out);return}
+ out.innerHTML='<div class="bb-cards">'+list.map(card).join("")+'</div>';bindCards(out);
+}
+
+/* ---- ¿quién lo dijo? ---- */
+var QZ={ok:0,n:0,cur:null,done:false,seen:{}};
+function quiz(out,list){var srcs=FU.filter(function(f){return list.some(function(q){return q.f===f.id})});
+ if(srcs.length<2){out.innerHTML='<p class="bb-empty">'+esc(tl(TX.quizFew))+'</p>';return}
+ if(!QZ.cur||list.indexOf(QZ.cur)<0){var pool=list.filter(function(q){return !QZ.seen[q.id]});if(!pool.length){QZ.seen={};pool=list}QZ.cur=pool[Math.floor(Math.random()*pool.length)];QZ.done=false}
+ var q=QZ.cur,lang=L(),txt=q.src.idioma===lang?q.o:(q.t[lang]||q.o);
+ out.innerHTML='<div class="bb-quiz"><div class="score">'+esc(tl(TX.score))+': '+QZ.ok+' / '+QZ.n+'</div><div class="card"><div class="qq">'+wrap(esc(txt),lang)+'</div><div class="hint">'+esc(tl(TX.quizH))+'</div></div>'+
+  '<div class="opts">'+srcs.map(function(f){return '<button type="button" data-a="'+f.id+'" style="background:'+f.color+'"'+(QZ.done?' disabled':'')+(QZ.done&&f.id===q.f?' class="ok"':'')+'>'+esc(f.autor[L()])+'</button>'}).join("")+'</div><div class="res" id="bb-res"></div></div>';
+ function reveal(right){var f=q.src;document.getElementById("bb-res").innerHTML='<b>'+(right?esc(tl(TX.right)):esc(tl(TX.wrong))+esc(f.autor[L()]))+'</b>'+esc(f.nombre)+', <em>'+esc(f.titulo)+'</em> ('+f.anio+') · '+esc(capOf(q)[L()])+' · '+esc(tl(TX.p))+' '+q.p+'<br><br><button type="button" class="bb-btn" id="bb-next">'+esc(tl(TX.next))+'</button>';
+  document.getElementById("bb-next").onclick=function(){QZ.cur=null;render()}}
+ if(QZ.done)reveal(QZ.last);
+ [].forEach.call(out.querySelectorAll(".opts button"),function(b){b.onclick=function(){if(QZ.done)return;QZ.done=true;QZ.n++;QZ.seen[q.id]=1;QZ.last=b.dataset.a===q.f;if(QZ.last)QZ.ok++;render()}})}
+
+/* ---- lector ampliado ---- */
+var lbIdx=-1;
+function openLB(id){lbIdx=current.findIndex(function(q){return q.id===id});if(lbIdx<0){current=[byId[id]];lbIdx=0}drawLB();document.getElementById("bb-lb").classList.add("on");document.body.style.overflow="hidden"}
+function drawLB(){var q=current[lbIdx],f=q.src,o=isOrig(q);
+ document.getElementById("bb-lb-in").innerHTML='<div class="au"><i style="background:'+f.color+'"></i>'+esc(f.nombre)+' · '+f.anio+'</div><div class="qq" lang="'+qLang(q)+'">'+wrap(esc(qText(q)),qLang(q))+'</div><div class="ct"><em>'+esc(f.titulo)+'</em> · '+esc(capOf(q)[L()])+' · '+esc(tl(TX.p))+' '+q.p+(o?'':' · '+esc(tl(TX.trBy)))+'</div>'+(o?'':'<div class="or" lang="'+f.idioma+'">'+esc(tl(TX.orig))+': '+wrap(esc(q.o),f.idioma)+'</div>');
+ document.getElementById("bb-lb-pos").textContent=(lbIdx+1)+" / "+current.length}
+function closeLB(){document.getElementById("bb-lb").classList.remove("on");document.body.style.overflow=""}
+function stepLB(d){if(!current.length)return;lbIdx=(lbIdx+d+current.length)%current.length;drawLB()}
+[].forEach.call(document.querySelectorAll("[data-lb]"),function(b){b.onclick=function(e){e.stopPropagation();if(b.dataset.lb==="x")closeLB();else stepLB(+b.dataset.lb)}});
+document.getElementById("bb-lb").addEventListener("click",function(e){if(e.target.id==="bb-lb")closeLB()});
+document.addEventListener("keydown",function(e){if(!document.getElementById("bb-lb").classList.contains("on"))return;if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")stepLB(1);if(e.key==="ArrowLeft")stepLB(-1)});
+
+/* ---- citar ---- */
+function sent(s){return s.toLowerCase().replace(/^./,function(c){return c.toUpperCase()})}
+function fullTitle(f,style){if(style==="apa"&&f.idioma==="en")return sent(f.titulo)+": "+sent(f.subtitulo);return f.titulo+(f.subtitulo?": "+f.subtitulo:"")}
+function trNames(f,style){return style==="apa"?f.tradAPA:f.trad}
+function and(l){return {es:" y ",en:" and ",de:" und "}[l]}
+function refHTML(f,style){var l=L(),tt="<i>"+esc(fullTitle(f,style))+"</i>",tr=f.trad?(l==="es"?f.trad:f.trad.replace(" y ",and(l))):"";
+ if(style==="apa"){var ta=f.tradAPA?(l==="es"?f.tradAPA:f.tradAPA.replace(" y "," & ")):"";return esc(f.apellido+", "+f.inicial+" ("+f.anio+"). ")+tt+(ta?esc(" ("+ta+", "+tl(TX.transl)+")"):"")+". "+esc(f.editorial)+"."+(f.anioOrig?esc(" ("+tl(TX.origPub)+" "+f.anioOrig+")"):"")}
+ if(style==="mla"){return esc(f.apellido+", "+f.nombrePila+". ")+tt+". "+(tr?esc(tl(TX.by)+" "+tr+", "):"")+esc(f.editorial.replace("Princeton University Press","Princeton UP")+", "+f.anio+".")}
+ if(style==="chicago"){return esc(f.apellido+", "+f.nombrePila+". "+f.anio+". ")+tt+". "+(tr?esc(tl(TX.by)+" "+tr+". "):"")+esc(f.lugar+": "+f.editorial+".")}
+ return null}
+function bibtex(f){return "@book{"+norm(f.apellido).replace(/[^a-z]/g,"")+f.anio+",\n  author    = {"+f.apellido+", "+f.nombrePila+"},\n  title     = {"+f.titulo+(f.subtitulo?": "+f.subtitulo:"")+"},\n"+(f.trad?"  translator = {"+f.trad.replace(" y "," and ")+"},\n":"")+"  publisher = {"+f.editorial+"},\n  address   = {"+f.lugar+"},\n  year      = {"+f.anio+"}"+(f.anioOrig?",\n  origyear  = {"+f.anioOrig+"}":"")+",\n  language  = {"+({es:"spanish",en:"english"}[f.idioma])+"}\n}"}
+function plain(h){var d=document.createElement("div");d.innerHTML=h;return d.textContent}
+function citeText(q){var f=q.src,o=isOrig(q),st=S.estilo==="bibtex"?"apa":S.estilo,inT;
+ if(st==="mla")inT="("+f.apellido+" "+q.p+")";else if(st==="chicago")inT="("+f.apellido+" "+f.anio+", "+q.p+")";else inT="("+f.apellido+", "+f.anio+", "+tl(TX.p)+" "+q.p+")";
+ return wrap(qText(q),qLang(q))+" "+inT+(o?"":" ["+tl(TX.trNote)+"]")+"\n\n"+plain(refHTML(f,st))}
+var toastT;function copy(s,msg){var done=function(){var tEl=document.getElementById("bb-toast");tEl.textContent=msg;tEl.classList.add("on");clearTimeout(toastT);toastT=setTimeout(function(){tEl.classList.remove("on")},1600)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(s).then(done,function(){fallback(s);done()});else{fallback(s);done()}}
+function fallback(s){var ta=document.createElement("textarea");ta.value=s;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}ta.remove()}
+
+/* ---- bibliografía ---- */
+var STY=[["apa","APA 7"],["mla","MLA 9"],["chicago","Chicago"],["bibtex","BibTeX"]];
+function bib(){document.getElementById("bb-styles").innerHTML=STY.map(function(s){return '<button type="button" data-s="'+s[0]+'" class="'+(S.estilo===s[0]?"on":"")+'">'+s[1]+'</button>'}).join("");
+ [].forEach.call(document.querySelectorAll("#bb-styles button"),function(b){b.onclick=function(){S.estilo=b.dataset.s;bib()}});
+ var refs=FU.slice().sort(function(a,b){return a.apellido.localeCompare(b.apellido)});
+ document.getElementById("bb-refs").innerHTML=refs.map(function(f){var n=CI.filter(function(q){return q.f===f.id}).length,h=S.estilo==="bibtex"?'<pre class="tx">'+esc(bibtex(f))+'</pre>':'<p class="tx">'+refHTML(f,S.estilo)+'</p>';
+  return '<div class="bb-ref"><div class="cv" style="background:'+f.color+'"><span>'+(f.anioOrig||f.anio)+'</span><b>'+esc(f.autor[L()])+'</b><span>'+n+' '+esc(tl(TX.cit))+'</span></div><div>'+h+'<div class="meta"><button type="button" data-cr="'+f.id+'">'+esc(tl(TX.copyRef))+'</button><button type="button" data-sq="'+f.id+'">'+esc(tl(TX.seeQ))+'</button><a href="'+f.href+'">'+esc(tl(TX.readTh))+' →</a><span>'+esc(tl(f.paginas))+'</span></div></div></div>'}).join("");
+ [].forEach.call(document.querySelectorAll("[data-cr]"),function(b){b.onclick=function(){var f=fById[b.dataset.cr];copy(S.estilo==="bibtex"?bibtex(f):plain(refHTML(f,S.estilo)),tl(TX.copied))}});
+ [].forEach.call(document.querySelectorAll("[data-sq]"),function(b){b.onclick=function(){S.fuente=b.dataset.sq;update();document.getElementById("bb-ctrl").scrollIntoView({behavior:"smooth"})}})}
+
+/* ---- todo junto ---- */
+function update(){shelf();drawers();chips();render();syncURL()}
+var qIn=document.getElementById("bb-q"),qT;qIn.value=S.q;qIn.addEventListener("input",function(){clearTimeout(qT);qT=setTimeout(function(){S.q=qIn.value;chips();drawers();render();syncURL()},160)});
+var oIn=document.getElementById("bb-orig");oIn.checked=S.orig;oIn.addEventListener("change",function(){S.orig=oIn.checked;flip={};render();syncURL()});
+[].forEach.call(document.querySelectorAll("#bb-views button"),function(b){b.onclick=function(){S.vista=b.dataset.v;render();syncURL()}});
+document.getElementById("bb-shuffle").onclick=function(){var o={};CI.forEach(function(q){o[q.id]=Math.random()});S.orden=o;render()};
+document.getElementById("bb-rand").onclick=function(){var l=current.length?current:CI;openLB(l[Math.floor(Math.random()*l.length)].id)};
+
+/* ---- idioma ---- */
+var TT={es:"Biblioteca del carnaval — Carnavarium",en:"Carnival Library — Carnavarium",de:"Karnevalsbibliothek — Carnavarium"};
+function set(l,save){document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l;document.title=TT[l];qIn.placeholder=TX.q[l];[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.setAttribute("aria-pressed",b.dataset.set===l?"true":"false")});if(save){try{localStorage.setItem("carnavarium-lang",l)}catch(x){}var u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u)}flip={};update();bib();if(document.getElementById("bb-lb").classList.contains("on"))drawLB()}
+[].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});
+
+nums();set(L(),false);
+/* enlace directo a una ficha: #c-id */
+var h=location.hash.replace(/^#c-/,"");if(h&&byId[h]){if(base().indexOf(byId[h])<0){S.tema=S.fuente=S.tono=S.c=S.q="";qIn.value="";update()}setTimeout(function(){var el=document.getElementById("c-"+h);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash")}},300)}
+})()</script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=5" defer></script>
+</body>
+</html>
