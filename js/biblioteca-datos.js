@@ -76,6 +76,17 @@ fuentes: [
    [101, { es: "Cap. 3 · Especularidad y lenguaje de la corpulencia (Cabrera Infante)", en: "Ch. 3 · Specularity and the Language of Corpulence (Cabrera Infante)", de: "Kap. 3 · Spiegelung und die Sprache der Leibesfülle (Cabrera Infante)" }],
    [126, { es: "Cap. 4 · Hacer la vista gorda en nombre de la ley (Chamoiseau)", en: "Ch. 4 · Turning a Blind Eye in the Name of the Law (Chamoiseau)", de: "Kap. 4 · Im Namen des Gesetzes ein Auge zudrücken (Chamoiseau)" }]
   ]
+ },
+ {
+  id: "schechner-2004", teoria: "schechner", href: "theory-schechner.html", img: "images/thumbs/schechner-card.webp", color: "#3b82c4", idioma: "en",
+  autor: { es: "Schechner", en: "Schechner", de: "Schechner" }, nombre: "Richard Schechner", apellido: "Schechner", inicial: "R.", nombrePila: "Richard",
+  titulo: "Carnival (theory) after Bakhtin",
+  libro: { titulo: "Carnival: Culture in Action – The Trinidad Experience", tituloAPA: "Carnival: Culture in action – The Trinidad experience", editor: "Milla Cozart Riggio", editorAPA: "M. C. Riggio", paginas: "3–12" },
+  anio: 2004, lugar: "New York", editorial: "Routledge",
+  paginas: { es: "Páginas de la edición impresa de Routledge (capítulo de un libro colectivo, pp. 3–12).", en: "Page numbers follow the Routledge print edition (a chapter in an edited volume, pp. 3–12).", de: "Seitenzahlen nach der Druckausgabe von Routledge (Kapitel in einem Sammelband, S. 3–12)." },
+  caps: [
+   [3, { es: "Ensayo completo", en: "Full essay", de: "Ganzer Aufsatz" }]
+  ]
  }
 ],
 
@@ -379,6 +390,58 @@ citas: [
   t: { es: "Con la desaparición gradual del cimarrón, la resistencia anticolonial cotidiana quedó en manos del conteur, el principal difusor en la plantación de una «oraliture créole» […].", de: "Mit dem allmählichen Verschwinden der Maroons blieb der alltägliche antikoloniale Widerstand dem Conteur überlassen, dem wichtigsten Verbreiter einer „oraliture créole“ auf der Plantage […]." } },
 { id: "ac-demasking-task", f: "aching-2002", p: 151, temas: ["poder", "mascara"], c: ["desenmascaramiento", "ceguera-oficial"], tono: "advierte",
   o: "Demasking the means by which private interests get promoted as collective or national will still remain a straightforward critical task.",
-  t: { es: "Desenmascarar los medios con que se promueven intereses privados como si fueran la voluntad colectiva o nacional sigue siendo una tarea crítica sencilla.", de: "Die Mittel zu demaskieren, mit denen private Interessen als kollektiver oder nationaler Wille ausgegeben werden, bleibt eine schlichte kritische Aufgabe." } }
+  t: { es: "Desenmascarar los medios con que se promueven intereses privados como si fueran la voluntad colectiva o nacional sigue siendo una tarea crítica sencilla.", de: "Die Mittel zu demaskieren, mit denen private Interessen als kollektiver oder nationaler Wille ausgegeben werden, bleibt eine schlichte kritische Aufgabe." } },
+/* ---------- Schechner ---------- */
+{ id: "sc-sovereign", f: "schechner-2004", p: 3, temas: ["poder", "inversion"], c: ["democracia-ilusoria"], tono: "advierte",
+  o: "If people believe that they are collectively sovereign, then against whom is carnival staged? From what overall authority is carnival a relief?",
+  t: { es: "Si la gente cree que es colectivamente soberana, ¿contra quién se escenifica entonces el carnaval? ¿De qué autoridad general es el carnaval un alivio?", de: "Wenn die Menschen glauben, dass sie gemeinsam souverän sind, gegen wen wird der Karneval dann inszeniert? Von welcher übergeordneten Autorität verschafft der Karneval Erleichterung?" } },
+{ id: "sc-critiques", f: "schechner-2004", p: 4, temas: ["poder"], c: ["fiesta-oficial"], tono: "analiza",
+  o: "Trinidad Carnival actually both critiques official culture and supports it. It is an event both “of the people” and “of the nation.”",
+  t: { es: "El carnaval de Trinidad, en realidad, critica la cultura oficial y a la vez la apoya. Es un acontecimiento a la vez «del pueblo» y «de la nación».", de: "Der Karneval von Trinidad kritisiert die offizielle Kultur tatsächlich und stützt sie zugleich. Er ist ein Ereignis zugleich „des Volkes“ und „der Nation“." } },
+{ id: "sc-confounds", f: "schechner-2004", p: 4, temas: ["lectura"], c: ["centripeto-centrifugo"], tono: "analiza",
+  o: "Thus Trinidad Carnival has become both a centripetal hub and a centrifugal force for carnival, musical, and masking styles that flow inward to the islands of Trinidad and Tobago and radiate outward from them to the world at large. This kind of complexity confounds Bakhtinian theory.",
+  t: { es: "Así, el carnaval de Trinidad se ha convertido a la vez en un centro centrípeto y en una fuerza centrífuga de estilos de carnaval, de música y de máscaras que fluyen hacia las islas de Trinidad y Tobago e irradian desde ellas hacia el mundo entero. Este tipo de complejidad confunde a la teoría bajtiniana.", de: "So ist der Karneval von Trinidad zugleich zu einem zentripetalen Knotenpunkt und zu einer zentrifugalen Kraft für Karnevals-, Musik- und Maskenstile geworden, die zu den Inseln Trinidad und Tobago hinfließen und von ihnen in die ganze Welt ausstrahlen. Diese Art von Komplexität bringt die bachtinsche Theorie durcheinander." } },
+{ id: "sc-freely-free", f: "schechner-2004", p: 5, temas: ["poder"], c: ["licencia"], tono: "advierte",
+  o: "In Trinidad and Tobago itself, even though carnival originated as a liberationist exuberance celebrating emancipation from enslavement, it never was “freely free.” From its very inception, the carnival was policed and controlled.",
+  t: { es: "En la propia Trinidad y Tobago, aunque el carnaval nació como una exuberancia liberadora que celebraba la emancipación de la esclavitud, nunca fue «libremente libre». Desde su mismo origen, el carnaval fue vigilado y controlado.", de: "In Trinidad und Tobago selbst war der Karneval, obwohl er als befreiender Überschwang zur Feier der Emanzipation von der Sklaverei entstand, nie „frei und ungebunden“. Von Anfang an wurde der Karneval überwacht und kontrolliert." } },
+{ id: "sc-three-poles", f: "schechner-2004", p: 5, temas: ["poder", "inversion"], c: ["tres-polos", "licencia"], tono: "analiza",
+  o: "In terms of Carnival, what appears to be free, licentious, and spontaneous – the enactment of the most-of-the-time forbidden – upon examination proves to occur between the three poles of the permitted, the perpetrated, and the reinstated.",
+  t: { es: "En el carnaval, lo que parece libre, licencioso y espontáneo –la puesta en escena de lo prohibido casi todo el tiempo– resulta, examinado de cerca, ocurrir entre tres polos: lo permitido, lo perpetrado y lo restituido.", de: "Im Karneval zeigt sich bei näherer Betrachtung, dass das, was frei, zügellos und spontan erscheint – die Inszenierung des meist Verbotenen –, sich zwischen drei Polen abspielt: dem Erlaubten, dem Verübten und dem Wiederhergestellten." } },
+{ id: "sc-zoo", f: "schechner-2004", p: 5, temas: ["tiempo"], c: ["restitucion-tradicional"], tono: "advierte",
+  o: "But, as in zoos and game parks, or with animals reintroduced into the wild, there is a difference both on the theoretical and on the practical level between the wild and the protected.",
+  t: { es: "Pero, como en los zoológicos y los parques naturales, o con los animales que se devuelven a la naturaleza, hay una diferencia, tanto en la teoría como en la práctica, entre lo salvaje y lo protegido.", de: "Aber wie in Zoos und Wildparks oder bei Tieren, die in die Wildnis zurückgebracht werden, gibt es theoretisch wie praktisch einen Unterschied zwischen dem Wilden und dem Geschützten." } },
+{ id: "sc-illogic", f: "schechner-2004", p: 6, temas: ["inversion", "tiempo"], c: ["perdon-de-lo-ilogico", "hibridez"], tono: "celebra",
+  o: "For the time being (carnival time), contradictions are supported and not challenged. A “forgiveness of illogic” allows contradictory values to be simultaneously expressed.",
+  t: { es: "Durante ese tiempo (el tiempo de carnaval), las contradicciones se sostienen y no se desafían. Un «perdón de lo ilógico» permite expresar a la vez valores contradictorios.", de: "Für diese Zeit (die Karnevalszeit) werden Widersprüche getragen und nicht angefochten. Eine „Nachsicht mit dem Unlogischen“ erlaubt es, widersprüchliche Werte gleichzeitig auszudrücken." } },
+{ id: "sc-shadows", f: "schechner-2004", p: 6, temas: ["sombra"], c: ["hibridez"], tono: "celebra",
+  o: "Carnival is not sunshine dispelling these shadows but a means of overcoming them, assimilating them, and playing them out.",
+  t: { es: "El carnaval no es un sol que disipa estas sombras, sino una manera de superarlas, asimilarlas y representarlas.", de: "Der Karneval ist kein Sonnenschein, der diese Schatten vertreibt, sondern ein Mittel, sie zu überwinden, sie sich anzueignen und sie durchzuspielen." } },
+{ id: "sc-retro", f: "schechner-2004", p: 7, temas: ["poder"], c: ["retrocolonizacion"], tono: "analiza",
+  o: "African and Indian cultures are a driving force in a process of retro-colonization whereby practices, styles, and beliefs from the former colonies are affecting the cultures of the former colonial homelands.",
+  t: { es: "Las culturas africanas e indias son una fuerza motriz en un proceso de retrocolonización por el que prácticas, estilos y creencias de las antiguas colonias transforman las culturas de las antiguas metrópolis.", de: "Afrikanische und indische Kulturen sind eine treibende Kraft in einem Prozess der Retrokolonisierung, durch den Praktiken, Stile und Glaubensformen der ehemaligen Kolonien die Kulturen der früheren Mutterländer verändern." } },
+{ id: "sc-coalition", f: "schechner-2004", p: 7, temas: ["utopia", "sombra"], c: ["cultura-comica-popular", "hibridez"], tono: "advierte",
+  o: "It is not only or even mostly the release of some kind of popular Bakhtinian voice of the people. Instead, what is played out is a dangerous, almost about to come apart, coalition of traditions and socio-political arrangements.",
+  t: { es: "No es solo, ni siquiera sobre todo, la liberación de algún tipo de voz popular bajtiniana del pueblo. Lo que se representa es, más bien, una coalición peligrosa, casi a punto de romperse, de tradiciones y arreglos sociopolíticos.", de: "Es ist nicht nur und nicht einmal vor allem die Befreiung einer Art volkstümlicher bachtinscher Stimme des Volkes. Was hier ausgespielt wird, ist vielmehr eine gefährliche, fast schon zerfallende Koalition von Traditionen und gesellschaftspolitischen Arrangements." } },
+{ id: "sc-hierarchy", f: "schechner-2004", p: 7, temas: ["poder", "inversion"], c: ["competencia-y-jerarquia", "suspension-de-jerarquias"], tono: "analiza",
+  o: "Unlike the popular democracy of Bakhtin’s model, Trinidad Carnival is fiercely competitive and hierarchical.",
+  t: { es: "A diferencia de la democracia popular del modelo de Bajtín, el carnaval de Trinidad es ferozmente competitivo y jerárquico.", de: "Anders als die Volksdemokratie in Bachtins Modell ist der Karneval von Trinidad erbittert wettbewerbsorientiert und hierarchisch." } },
+{ id: "sc-two-audiences", f: "schechner-2004", p: 7, temas: ["espectaculo"], c: ["sin-candilejas"], tono: "analiza",
+  o: "It is as if the competitors have two audiences to satisfy: that of official culture and that of “the people.”",
+  t: { es: "Es como si los competidores tuvieran dos públicos que satisfacer: el de la cultura oficial y el del «pueblo».", de: "Es ist, als hätten die Wettbewerber zwei Publika zufriedenzustellen: das der offiziellen Kultur und das „des Volkes“." } },
+{ id: "sc-forever", f: "schechner-2004", p: 9, temas: ["tiempo", "poder"], c: ["producto-cultural", "escenario-mundial"], tono: "analiza",
+  o: "Oil and natural gas are depletable resources, but carnival is forever.",
+  t: { es: "El petróleo y el gas natural son recursos agotables, pero el carnaval es para siempre.", de: "Erdöl und Erdgas sind erschöpfliche Ressourcen, aber der Karneval ist für immer." } },
+{ id: "sc-gods", f: "schechner-2004", p: 10, temas: ["mascara"], c: ["juego-descendente"], tono: "celebra",
+  o: "Playing, pretending, masking, or taking on different forms or appearances is what the gods do all the time. […] The whole cosmos is a playground.",
+  t: { es: "Jugar, fingir, enmascararse o adoptar formas o apariencias distintas es lo que los dioses hacen todo el tiempo. […] El cosmos entero es un patio de juegos.", de: "Spielen, Sich-Verstellen, Sich-Maskieren oder andere Formen und Gestalten annehmen ist das, was die Götter ständig tun. […] Der ganze Kosmos ist ein Spielplatz." } },
+{ id: "sc-bottom-up", f: "schechner-2004", p: 10, temas: ["inversion", "risa"], c: ["juego-ascendente", "mundo-al-reves"], tono: "celebra",
+  o: "This outward/upward surge is bottom-up playing. Bottom-up playing is more the Bakhtinian mode of rebellion, the mockery of authority, a freedom from constraints.",
+  t: { es: "Este empuje hacia fuera y hacia arriba es el juego de abajo arriba. El juego de abajo arriba es más bien el modo bajtiniano de rebelión: la burla de la autoridad, una libertad frente a las restricciones.", de: "Dieser Drang nach außen und oben ist das Spiel von unten. Das Spiel von unten ist eher die bachtinsche Form der Rebellion: der Spott über die Autorität, eine Freiheit von Zwängen." } },
+{ id: "sc-each-needs", f: "schechner-2004", p: 10, temas: ["inversion", "poder"], c: ["juego-descendente", "juego-ascendente"], tono: "analiza",
+  o: "Each kind of playing wants to prevail over the other; but each needs the other.",
+  t: { es: "Cada tipo de juego quiere imponerse al otro, pero cada uno necesita al otro.", de: "Jede Art des Spielens will sich gegen die andere durchsetzen; doch jede braucht die andere." } },
+{ id: "sc-intercultural", f: "schechner-2004", p: 11, temas: ["espectaculo", "utopia"], c: ["interculturalidad"], tono: "analiza",
+  o: "Intercultural is different. It is where cultural practices are obliged to share the same time-space. In this situation, things do not fit together neatly.",
+  t: { es: "Lo intercultural es distinto. Es donde las prácticas culturales están obligadas a compartir el mismo tiempo-espacio. En esa situación, las cosas no encajan limpiamente.", de: "Das Interkulturelle ist etwas anderes. Es ist dort, wo kulturelle Praktiken gezwungen sind, denselben Zeit-Raum zu teilen. In dieser Lage passen die Dinge nicht sauber zusammen." } }
 ]
 };
