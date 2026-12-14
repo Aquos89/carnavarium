@@ -1543,3 +1543,21 @@ img.ae-ph{position:static!important;inset:auto!important;max-width:none!importan
 /* Menú con siete apartados: más compacto entre el móvil y el escritorio ancho */
 .nav-links a{white-space:nowrap}
 @media(min-width:981px) and (max-width:1280px){.nav-links{gap:15px;letter-spacing:.08em;font-size:.66rem}}
+/* Selector entre dos salas de una sección (Biblioteca: estantería/grafo · Atlas: mapa/constelación) */
+.lb-rooms{display:inline-flex;flex-wrap:wrap;border:1px solid var(--ink);border-radius:999px;padding:3px;gap:2px;margin-bottom:24px;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase}.lb-rooms a{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:999px;color:var(--ink-soft);text-decoration:none;transition:background .15s,color .15s}.lb-rooms a:hover{color:var(--ink);background:rgba(28,26,22,.07)}.lb-rooms a[aria-current]{background:var(--ink);color:var(--canvas)}.lb-rooms a:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
+/* Atlas (portada): leyenda + tarjeta de la Constelación */
+.wa-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,440px);gap:22px;align-items:stretch;margin-top:22px}
+.wa-foot .wa-legend{margin-top:0;display:flex}
+.wa-const{position:relative;display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:12px 44px 12px 12px;background:var(--ink);color:var(--canvas);border:1px solid var(--ink);text-decoration:none;box-shadow:4px 4px 0 color-mix(in srgb,var(--ink) 18%,transparent);transition:transform .2s,box-shadow .2s}
+.wa-const:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--pink);color:var(--canvas)}
+.wa-const svg{width:100%;height:auto;display:block;background:radial-gradient(ellipse at 50% 50%,rgba(241,233,214,.1),transparent 70%)}
+.wa-const svg line{stroke:rgba(241,233,214,.35);stroke-width:.5}
+.wa-const-t{display:flex;flex-direction:column;gap:4px;min-width:0}
+.wa-const-t .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(241,233,214,.6)}
+.wa-const-t b{font-family:var(--serif);font-size:1.15rem;font-weight:600;line-height:1.15}
+.wa-const-t .d{font-family:var(--serif);font-size:.86rem;line-height:1.35;color:rgba(241,233,214,.8)}
+.wa-const-t .n{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-top:2px}
+.wa-const-go{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:26px;height:26px;border:1px solid rgba(241,233,214,.6);border-radius:50%;font-size:.8rem}
+.wa-const:hover .wa-const-go{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+@media(max-width:900px){.wa-foot{grid-template-columns:1fr}}
+@media(max-width:480px){.wa-const{grid-template-columns:96px minmax(0,1fr)}}

@@ -61,6 +61,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .at-card:hover h3{color:var(--pink-text)}
 .at-card .alias{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--ink-soft);margin:0}
 .at-card .d{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+.at-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:48px}.at-head>*{grid-column:1}.at-head>.lb-rooms{grid-column:2;grid-row:1/span 2;justify-self:end;align-self:start;margin:0}@media(max-width:820px){.at-head{grid-template-columns:1fr}.at-head>.lb-rooms{grid-column:1;grid-row:auto;justify-self:start;margin-bottom:22px}}
 </style>
 </head>
 <body>
@@ -76,6 +77,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 
 <main>
 <header class="shell at-head">
+<nav class="lb-rooms" aria-label="Atlas"><a href="atlas.html" aria-current="page"><svg viewBox="0 0 16 14" width="16" height="14" aria-hidden="true"><path d="M1 3l4-2 6 2 4-2v10l-4 2-6-2-4 2z" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linejoin="round"/><path d="M5 1v10M11 3v10" stroke="currentColor" stroke-width="1.2"/></svg><span data-l="es">Mapa de carnavales</span><span data-l="en">Map of carnivals</span><span data-l="de">Karte der Karnevale</span></a><a href="constelacion.html"><svg viewBox="0 0 16 14" width="16" height="14" aria-hidden="true"><path d="M2 11 6 4l5 3 3-5" stroke="currentColor" stroke-width="1" fill="none"/><circle cx="2" cy="11" r="1.6" fill="currentColor"/><circle cx="6" cy="4" r="1.6" fill="currentColor"/><circle cx="11" cy="7" r="1.6" fill="currentColor"/><circle cx="14" cy="2" r="1.6" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/></svg><span data-l="es">Constelación de elementos</span><span data-l="en">Constellation of elements</span><span data-l="de">Konstellation der Elemente</span></a></nav>
 <div class="at-tag">§ 03</div>
 <h1>Atlas<span style="display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:.36em;letter-spacing:0;line-height:1.2;color:var(--pink-text);margin-top:.3em"><span data-l="es">del carnaval en el mundo</span><span data-l="en">of carnival around the world</span><span data-l="de">des Karnevals weltweit</span></span></h1>
 <p class="at-intro"><span data-l="es">Cincuenta y siete carnavales de África, América, Asia, Europa y Oceanía, agrupados por región cultural. Cada punto lleva a su ficha, con datos clave, reconocimientos y el contenido de Carnavarium relacionado.</span><span data-l="en">Fifty-seven carnivals across Africa, the Americas, Asia, Europe and Oceania, grouped by cultural region. Each point leads to its profile, with key facts, recognitions and related Carnavarium content.</span><span data-l="de">Siebenundfünfzig Karnevale in Afrika, Amerika, Asien, Europa und Ozeanien, nach Kulturregionen gruppiert. Jeder Punkt führt zum Steckbrief mit Eckdaten, Auszeichnungen und verwandten Inhalten auf Carnavarium.</span></p>
@@ -175,6 +177,6 @@ function set(l,save){document.documentElement.setAttribute("data-lang",l);docume
 [].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});
 set(L(),false);
 })()</script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=8" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=9" defer></script>
 </body>
 </html>

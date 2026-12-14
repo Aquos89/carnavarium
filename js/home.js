@@ -1587,8 +1587,8 @@ function Pillars() {
     n: "05",
     href: "#library",
     title: T("Biblioteca", "Library", "Bibliothek"),
-    blurb: T("Las teorías del carnaval en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Carnival theories in their own words: verbatim quotations with their page and a graph of their concepts.", "Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
-    bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de las teorías", "Theories graph", "Theoriegraph")]
+    blurb: T("Textos para pensar el carnaval, en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Texts for thinking carnival, in their own words: verbatim quotations with their page and a graph of their concepts.", "Texte, um den Karneval zu denken, in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
+    bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de conceptos", "Concept graph", "Begriffsgraph")]
   }, {
     n: "06",
     href: "#research",
@@ -1958,6 +1958,64 @@ var thumb = function thumb(p) {
   var m = p && String(p).match(/^images\/(?:banners\/)?([a-z0-9-]+)\.(?:png|jpg)$/);
   return m && THUMBS.has(m[1]) ? "images/thumbs/" + m[1] + ".webp" : p;
 };
+/* Atlas (portada): tarjeta de la Constelación de elementos, la otra sala del Atlas */
+function ConstellationCard() {
+  var EL = window.ELEMENTOS || [],
+    ETY = window.ELEMENTO_TIPOS || {};
+  var nRel = EL.reduce(function (n, e) {
+    return n + (e.rel || []).length;
+  }, 0);
+  var nCarn = new Set(EL.flatMap(function (e) {
+    return e.carnavales || [];
+  })).size;
+  var types = Object.keys(ETY);
+  var stars = EL.slice().sort(function (x, y) {
+    return types.indexOf(x.tipo) - types.indexOf(y.tipo);
+  }).slice(0, 140).map(function (e, i) {
+    var a = i * 2.39996,
+      r = 5.2 * Math.sqrt(i + 1);
+    return {
+      x: 80 + r * Math.cos(a) * 1.25,
+      y: 50 + r * Math.sin(a) * 0.62,
+      c: (ETY[e.tipo] || {}).color || "#f1e9d6",
+      s: i % 11 === 0 ? 2.1 : i % 4 === 0 ? 1.5 : 1.1
+    };
+  });
+  return /*#__PURE__*/React.createElement("a", {
+    className: "wa-const",
+    href: "constelacion.html"
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 160 100",
+    "aria-hidden": "true"
+  }, stars.slice(0, 24).map(function (p, i) {
+    return i && i % 3 === 0 ? /*#__PURE__*/React.createElement("line", {
+      key: "l" + i,
+      x1: stars[i - 3].x,
+      y1: stars[i - 3].y,
+      x2: p.x,
+      y2: p.y
+    }) : null;
+  }), stars.map(function (p, i) {
+    return /*#__PURE__*/React.createElement("circle", {
+      key: i,
+      cx: p.x,
+      cy: p.y,
+      r: p.s,
+      fill: p.c
+    });
+  })), /*#__PURE__*/React.createElement("span", {
+    className: "wa-const-t"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "k"
+  }, T("Lámina IV · La otra sala del Atlas", "Plate IV · The Atlas’s other room", "Tafel IV · Der andere Raum des Atlas")), /*#__PURE__*/React.createElement("b", null, T("Constelación de elementos", "Constellation of elements", "Konstellation der Elemente")), /*#__PURE__*/React.createElement("span", {
+    className: "d"
+  }, T("Danzas, ritmos, personajes y objetos, y cómo unen a los carnavales entre sí.", "Dances, rhythms, characters and objects, and how they tie carnivals together.", "Tänze, Rhythmen, Figuren und Objekte, und wie sie die Karnevale verbinden.")), EL.length > 0 && /*#__PURE__*/React.createElement("span", {
+    className: "n"
+  }, T(EL.length + " elementos · " + nRel + " relaciones · " + nCarn + " carnavales", EL.length + " elements · " + nRel + " links · " + nCarn + " carnivals", EL.length + " Elemente · " + nRel + " Relationen · " + nCarn + " Karnevale"))), /*#__PURE__*/React.createElement("span", {
+    className: "wa-const-go",
+    "aria-hidden": "true"
+  }, "\u2192"));
+}
 function World() {
   React.useEffect(function () {
     var els = [].slice.call(document.querySelectorAll(".world-cell[data-img]"));
@@ -2226,6 +2284,8 @@ function World() {
       className: "wc-go"
     }, "\u2192"))));
   }))), /*#__PURE__*/React.createElement("div", {
+    className: "wa-foot"
+  }, /*#__PURE__*/React.createElement("div", {
     className: "wa-legend"
   }, /*#__PURE__*/React.createElement("div", {
     className: "wa-legend-k"
@@ -2245,7 +2305,7 @@ function World() {
         background: col
       }
     }), lab);
-  })))));
+  }))), /*#__PURE__*/React.createElement(ConstellationCard, null))));
 }
 var ARCHIVE_TYPES = {
   All: T("Todo", "All", "Alle"),
@@ -2531,12 +2591,12 @@ function Library() {
   }, T("Biblioteca", "Library", "Bibliothek"), /*#__PURE__*/React.createElement("span", {
     className: "sec-sub",
     style: SUB
-  }, T("de teorías del carnaval", "of carnival theory", "der Karnevalstheorie"))), /*#__PURE__*/React.createElement("a", {
+  }, T("para pensar el carnaval", "for thinking carnival", "um den Karneval zu denken"))), /*#__PURE__*/React.createElement("a", {
     href: "biblioteca.html",
     className: "rs-finder ec-btn"
   }, T("Abrir la Biblioteca →", "Open the Library →", "Bibliothek öffnen →"))), /*#__PURE__*/React.createElement("p", {
     className: "sec-intro"
-  }, T(/*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Lo que se ha pensado."), " Las teor\xEDas del carnaval en sus propias palabras: citas literales con su p\xE1gina, ordenadas por fuente, tema y concepto, y un grafo que muestra c\xF3mo se relacionan sus ideas."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "What has been thought."), " Carnival theories in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Was gedacht wurde."), " Karnevalstheorien in ihren eigenen Worten: w\xF6rtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenh\xE4ngen."))), /*#__PURE__*/React.createElement("div", {
+  }, T(/*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Lo que se ha pensado."), " Textos para pensar el carnaval, vengan o no de \xE9l, en sus propias palabras: citas literales con su p\xE1gina, ordenadas por fuente, tema y concepto, y un grafo que muestra c\xF3mo se relacionan sus ideas."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "What has been thought."), " Texts for thinking carnival, whether or not they come from it, in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Was gedacht wurde."), " Texte, um den Karneval zu denken, ob sie von ihm handeln oder nicht, in ihren eigenen Worten: w\xF6rtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenh\xE4ngen."))), /*#__PURE__*/React.createElement("div", {
     className: "lb-grid"
   }, /*#__PURE__*/React.createElement("figure", {
     className: "lb-quote",
@@ -2586,7 +2646,7 @@ function Library() {
     href: "grafo-teorias.html"
   }, /*#__PURE__*/React.createElement("div", {
     className: "lb-card-hd"
-  }, /*#__PURE__*/React.createElement("b", null, T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien")), /*#__PURE__*/React.createElement("span", null, "\u2192")), /*#__PURE__*/React.createElement("svg", {
+  }, /*#__PURE__*/React.createElement("b", null, T("Grafo de conceptos", "Concept graph", "Begriffsgraph")), /*#__PURE__*/React.createElement("span", null, "\u2192")), /*#__PURE__*/React.createElement("svg", {
     className: "lb-graph",
     viewBox: "0 0 300 110",
     "aria-hidden": "true"
@@ -3022,18 +3082,11 @@ function Research() {
     texts: ["calypso"],
     figs: ["atlas", "graph"]
   }, {
-    key: "corpus",
-    title: T("Corpus y datos abiertos", "Corpora and open data", "Korpora und offene Daten"),
-    desc: T("Las letras y los registros del carnaval convertidos en datos estructurados y reutilizables.", "Carnival lyrics and records turned into structured, reusable data.", "Liedtexte und Aufzeichnungen des Karnevals als strukturierte, nachnutzbare Daten."),
-    texts: [],
-    body: FEATURES.samba.deck,
-    figs: ["csec"]
-  }, {
     key: "theory",
-    title: T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie"),
+    title: T("Teoría", "Theory", "Theorie"),
     desc: T("Cómo se ha pensado el carnaval: de Bajtín a sus críticos, explicados paso a paso y puestos en relación.", "How carnival has been thought about: from Bakhtin to his critics, explained step by step and brought into relation.", "Wie der Karneval gedacht wurde: von Bachtin bis zu seinen Kritikern, Schritt für Schritt erklärt und in Beziehung gesetzt."),
     texts: THEO,
-    figs: []
+    figs: ["tgraph"]
   }];
   var _useState29 = useState({
       music: true
@@ -3047,6 +3100,43 @@ function Research() {
     });
   };
   var FIG = {
+    tgraph: function tgraph() {
+      var CT = window.CONCEPTOS_TEORIA,
+        THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+      return {
+        href: "grafo-teorias.html",
+        st: "on",
+        t: T("Grafo de conceptos", "Concept graph", "Begriffsgraph"),
+        cap: CT ? T(CT.conceptos.length + " conceptos · " + CT.relaciones.length + " relaciones · " + CT.teorias.length + " teorías", CT.conceptos.length + " concepts · " + CT.relaciones.length + " relations · " + CT.teorias.length + " theories", CT.conceptos.length + " Begriffe · " + CT.relaciones.length + " Relationen · " + CT.teorias.length + " Theorien") : T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
+        viz: /*#__PURE__*/React.createElement("svg", {
+          className: "rv-map",
+          viewBox: "0 0 300 100",
+          "aria-hidden": "true"
+        }, THC.map(function (c, i) {
+          var a = -Math.PI / 2 + i * 2 * Math.PI / THC.length,
+            x = 150 + 110 * Math.cos(a) * 0.9,
+            y = 52 + 40 * Math.sin(a);
+          return /*#__PURE__*/React.createElement("g", {
+            key: c
+          }, /*#__PURE__*/React.createElement("line", {
+            x1: "150",
+            y1: "52",
+            x2: x,
+            y2: y
+          }), /*#__PURE__*/React.createElement("circle", {
+            cx: x,
+            cy: y,
+            r: "9",
+            fill: c
+          }));
+        }), /*#__PURE__*/React.createElement("circle", {
+          cx: "150",
+          cy: "52",
+          r: "5",
+          fill: "var(--ink)"
+        }))
+      };
+    },
     atlas: function atlas() {
       return {
         href: "atlas.html",

@@ -402,8 +402,8 @@ function Pillars() {
     },
     {
       n: "05", href: "#library", title: T("Biblioteca", "Library", "Bibliothek"),
-      blurb: T("Las teorías del carnaval en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Carnival theories in their own words: verbatim quotations with their page and a graph of their concepts.", "Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
-      bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de las teorías", "Theories graph", "Theoriegraph")],
+      blurb: T("Textos para pensar el carnaval, en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Texts for thinking carnival, in their own words: verbatim quotations with their page and a graph of their concepts.", "Texte, um den Karneval zu denken, in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
+      bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de conceptos", "Concept graph", "Begriffsgraph")],
     },
     {
       n: "06", href: "#research", title: T("Investigación y creación", "Research & Creation", "Forschung & Kreation"),
@@ -527,6 +527,32 @@ const SUB = { display: "block", marginTop: 6, fontFamily: "var(--serif)", fontSt
 /* Miniaturas livianas (WebP) para el inicio: las imágenes originales de 2–3 MB quedan para las páginas propias. */
 const THUMBS = new Set(["aalst", "banner-corpus-samba", "banner-garabato", "banner-macta", "banner-tesis", "barranquilla", "basilea", "bijagos", "binche", "bridgetown", "buenos-aires", "cadiz", "cajamarca", "calabar", "calypso-card", "cayena", "colonia", "cumbia-card", "dunkerque", "el-callao", "encarnacion", "goa", "gualeguaychu", "ivrea", "jacmel", "kandy", "las-palmas", "las-tablas", "limon", "luanda", "lucerna", "mazatenango", "mazatlan", "mindelo", "mohacs", "montevideo", "musica-carnaval", "niza", "notting-hill", "nueva-orleans", "olinda", "oruro", "oscar-aquite", "pasto", "patras", "port-of-spain", "providencia", "ptuj", "puno", "recife", "rijeka", "rio", "riosucio", "rottweil", "salvador", "san-miguel", "sao-luis", "surakarta", "sydney", "tenerife", "tilcara", "venecia", "veracruz", "viareggio", "victoria"]);
 const thumb = p => { const m = p && String(p).match(/^images\/(?:banners\/)?([a-z0-9-]+)\.(?:png|jpg)$/); return m && THUMBS.has(m[1]) ? "images/thumbs/" + m[1] + ".webp" : p; };
+/* Atlas (portada): tarjeta de la Constelación de elementos, la otra sala del Atlas */
+function ConstellationCard() {
+  const EL = window.ELEMENTOS || [], ETY = window.ELEMENTO_TIPOS || {};
+  const nRel = EL.reduce((n, e) => n + ((e.rel || []).length), 0);
+  const nCarn = new Set(EL.flatMap(e => e.carnavales || [])).size;
+  const types = Object.keys(ETY);
+  const stars = EL.slice().sort((x, y) => types.indexOf(x.tipo) - types.indexOf(y.tipo)).slice(0, 140).map((e, i) => {
+    const a = i * 2.39996, r = 5.2 * Math.sqrt(i + 1);
+    return { x: 80 + r * Math.cos(a) * 1.25, y: 50 + r * Math.sin(a) * 0.62, c: (ETY[e.tipo] || {}).color || "#f1e9d6", s: i % 11 === 0 ? 2.1 : i % 4 === 0 ? 1.5 : 1.1 };
+  });
+  return (
+    <a className="wa-const" href="constelacion.html">
+      <svg viewBox="0 0 160 100" aria-hidden="true">
+        {stars.slice(0, 24).map((p, i) => i && i % 3 === 0 ? <line key={"l" + i} x1={stars[i - 3].x} y1={stars[i - 3].y} x2={p.x} y2={p.y} /> : null)}
+        {stars.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={p.s} fill={p.c} />)}
+      </svg>
+      <span className="wa-const-t">
+        <span className="k">{T("Lámina IV · La otra sala del Atlas", "Plate IV · The Atlas’s other room", "Tafel IV · Der andere Raum des Atlas")}</span>
+        <b>{T("Constelación de elementos", "Constellation of elements", "Konstellation der Elemente")}</b>
+        <span className="d">{T("Danzas, ritmos, personajes y objetos, y cómo unen a los carnavales entre sí.", "Dances, rhythms, characters and objects, and how they tie carnivals together.", "Tänze, Rhythmen, Figuren und Objekte, und wie sie die Karnevale verbinden.")}</span>
+        {EL.length > 0 && <span className="n">{T(EL.length + " elementos · " + nRel + " relaciones · " + nCarn + " carnavales", EL.length + " elements · " + nRel + " links · " + nCarn + " carnivals", EL.length + " Elemente · " + nRel + " Relationen · " + nCarn + " Karnevale")}</span>}
+      </span>
+      <span className="wa-const-go" aria-hidden="true">→</span>
+    </a>
+  );
+}
 function World() {
   React.useEffect(() => {
     const els = [].slice.call(document.querySelectorAll(".world-cell[data-img]"));
@@ -616,6 +642,7 @@ function World() {
             ))}
           </WorldCarousel>
         </div>
+        <div className="wa-foot">
         <div className="wa-legend">
         <div className="wa-legend-k">{T("Leyenda · regiones culturales", "Legend · cultural regions", "Legende · Kulturregionen")}</div>
         <ul className="world-legend">
@@ -628,6 +655,8 @@ function World() {
             ["var(--green)", T("Europa central", "Central Europe", "Mitteleuropa")],
           ]).map(([col, lab], i) => <li key={i}><span className="swatch" style={{ background: col }}></span>{lab}</li>)}
         </ul>
+        </div>
+        <ConstellationCard />
         </div>
       </div>
     </section>
@@ -743,13 +772,13 @@ function Library() {
       <div className="shell">
         <div className="sec-head">
           <div className="num">§ 05</div>
-          <h2 className="title">{T("Biblioteca", "Library", "Bibliothek")}<span className="sec-sub" style={SUB}>{T("de teorías del carnaval", "of carnival theory", "der Karnevalstheorie")}</span></h2>
+          <h2 className="title">{T("Biblioteca", "Library", "Bibliothek")}<span className="sec-sub" style={SUB}>{T("para pensar el carnaval", "for thinking carnival", "um den Karneval zu denken")}</span></h2>
           <a href="biblioteca.html" className="rs-finder ec-btn">{T("Abrir la Biblioteca →", "Open the Library →", "Bibliothek öffnen →")}</a>
         </div>
         <p className="sec-intro">{T(
-          <><b>Lo que se ha pensado.</b> Las teorías del carnaval en sus propias palabras: citas literales con su página, ordenadas por fuente, tema y concepto, y un grafo que muestra cómo se relacionan sus ideas.</>,
-          <><b>What has been thought.</b> Carnival theories in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate.</>,
-          <><b>Was gedacht wurde.</b> Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenhängen.</>
+          <><b>Lo que se ha pensado.</b> Textos para pensar el carnaval, vengan o no de él, en sus propias palabras: citas literales con su página, ordenadas por fuente, tema y concepto, y un grafo que muestra cómo se relacionan sus ideas.</>,
+          <><b>What has been thought.</b> Texts for thinking carnival, whether or not they come from it, in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate.</>,
+          <><b>Was gedacht wurde.</b> Texte, um den Karneval zu denken, ob sie von ihm handeln oder nicht, in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenhängen.</>
         )}</p>
         <div className="lb-grid">
           <figure className="lb-quote" style={qf ? { "--lc": qf.color } : null}>
@@ -770,7 +799,7 @@ function Library() {
               <div className="lb-cap">{ready ? T(fu.length + " fuentes · " + nC + " citas · " + nT + " temas", fu.length + " sources · " + nC + " quotations · " + nT + " themes", fu.length + " Quellen · " + nC + " Zitate · " + nT + " Themen") : "…"}</div>
             </a>
             <a className="lb-card" href="grafo-teorias.html">
-              <div className="lb-card-hd"><b>{T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien")}</b><span>→</span></div>
+              <div className="lb-card-hd"><b>{T("Grafo de conceptos", "Concept graph", "Begriffsgraph")}</b><span>→</span></div>
               <svg className="lb-graph" viewBox="0 0 300 110" aria-hidden="true">{fu.map((x, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / fu.length, cx = 150 + 100 * Math.cos(a), cy = 57 + 42 * Math.sin(a); return <g key={x.id}><line x1="150" y1="57" x2={cx} y2={cy} /><circle cx={cx} cy={cy} r="9" fill={x.color} /></g>; })}<circle cx="150" cy="57" r="5" fill="var(--ink)" /></svg>
               <div className="lb-cap">{ready ? T(nCon + " conceptos · " + nRel + " relaciones · " + nTeo + " teorías", nCon + " concepts · " + nRel + " relations · " + nTeo + " theories", nCon + " Begriffe · " + nRel + " Relationen · " + nTeo + " Theorien") : "…"}</div>
             </a>
@@ -944,16 +973,18 @@ function Research() {
     { key: "atlas", title: T("Carnaval comparado", "Comparative carnival", "Karneval im Vergleich"),
       desc: T("Los carnavales del mundo puestos en relación: rutas, regiones y elementos compartidos.", "The world’s carnivals brought into relation: routes, regions and shared elements.", "Die Karnevale der Welt in Beziehung gesetzt: Routen, Regionen und gemeinsame Elemente."),
       texts: ["calypso"], figs: ["atlas", "graph"] },
-    { key: "corpus", title: T("Corpus y datos abiertos", "Corpora and open data", "Korpora und offene Daten"),
-      desc: T("Las letras y los registros del carnaval convertidos en datos estructurados y reutilizables.", "Carnival lyrics and records turned into structured, reusable data.", "Liedtexte und Aufzeichnungen des Karnevals als strukturierte, nachnutzbare Daten."),
-      texts: [], body: FEATURES.samba.deck, figs: ["csec"] },
-    { key: "theory", title: T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie"),
+    { key: "theory", title: T("Teoría", "Theory", "Theorie"),
       desc: T("Cómo se ha pensado el carnaval: de Bajtín a sus críticos, explicados paso a paso y puestos en relación.", "How carnival has been thought about: from Bakhtin to his critics, explained step by step and brought into relation.", "Wie der Karneval gedacht wurde: von Bachtin bis zu seinen Kritikern, Schritt für Schritt erklärt und in Beziehung gesetzt."),
-      texts: THEO, figs: [] },
+      texts: THEO, figs: ["tgraph"] },
   ];
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
   const FIG = {
+    tgraph: () => { const CT = window.CONCEPTOS_TEORIA, THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+      return { href: "grafo-teorias.html", st: "on", t: T("Grafo de conceptos", "Concept graph", "Begriffsgraph"),
+      cap: CT ? T(CT.conceptos.length + " conceptos · " + CT.relaciones.length + " relaciones · " + CT.teorias.length + " teorías", CT.conceptos.length + " concepts · " + CT.relaciones.length + " relations · " + CT.teorias.length + " theories", CT.conceptos.length + " Begriffe · " + CT.relaciones.length + " Relationen · " + CT.teorias.length + " Theorien")
+        : T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
+      viz: <svg className="rv-map" viewBox="0 0 300 100" aria-hidden="true">{THC.map((c, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / THC.length, x = 150 + 110 * Math.cos(a) * 0.9, y = 52 + 40 * Math.sin(a); return <g key={c}><line x1="150" y1="52" x2={x} y2={y} /><circle cx={x} cy={y} r="9" fill={c} /></g>; })}<circle cx="150" cy="52" r="5" fill="var(--ink)" /></svg> }; },
     atlas: () => ({ href: "atlas.html", st: "on", t: T("Atlas georreferenciado", "Georeferenced atlas", "Georeferenzierter Atlas"),
       cap: T(CD.length + " carnavales · " + nReg + " regiones", CD.length + " carnivals · " + nReg + " regions", CD.length + " Karnevale · " + nReg + " Regionen"),
       viz: <svg className="rv-map" viewBox="0 25 300 100" aria-hidden="true">{[60, 120, 180, 240].map(x => <line key={"v" + x} x1={x} y1="25" x2={x} y2="125" />)}{[50, 75, 100].map(y => <line key={"h" + y} x1="0" y1={y} x2="300" y2={y} />)}{CD.filter(c => WORLD_XY[c.slug]).map(c => { const p = proj(WORLD_XY[c.slug]); return <circle key={c.slug} cx={p[0].toFixed(1)} cy={p[1].toFixed(1)} r="2.6" style={{ fill: c.color }} />; })}</svg> }),
