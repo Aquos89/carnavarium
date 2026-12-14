@@ -231,7 +231,7 @@ html[data-lang="es"] .rs-ctrl [data-l="es"],html[data-lang="en"] .rs-ctrl [data-
 .ws-zoom,.ws-tab{display:none}
 @media(min-width:901px){
 .ws-rooms{display:flex;align-items:stretch}
-.ws-room{flex:1.6 1 0;min-width:0;position:relative;transition:flex-grow .5s cubic-bezier(.3,.8,.3,1),flex-basis .5s cubic-bezier(.3,.8,.3,1)}
+.ws-room{flex:1 1 0;min-width:0;position:relative;transition:flex-grow .5s cubic-bezier(.3,.8,.3,1),flex-basis .5s cubic-bezier(.3,.8,.3,1)}
 .ws-lab{flex-grow:1;border-top:1px solid var(--rule);border-left:3px double var(--ink)}
 .ws-room>.shell{max-width:none;padding-inline:clamp(20px,2.6vw,44px)}
 .ws-room-h{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"k z" "h h" "d d" "c c";gap:12px 20px;align-items:start}
@@ -257,6 +257,7 @@ html[data-lang="es"] .rs-ctrl [data-l="es"],html[data-lang="en"] .rs-ctrl [data-
 .ws-lab-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 }
 @media(prefers-reduced-motion:reduce){.ws-room{transition:none}}
+@media(min-width:901px){.ws-desk .ws-room-h{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"z k" "h h" "d d" "c c";text-align:right}.ws-desk .ws-room-k{justify-self:end}.ws-desk .ws-zoom{justify-self:start}.ws-desk .ws-room-d{justify-self:end}.ws-desk .ws-count{justify-self:end}}
 </style>
 </head>
 <body>
