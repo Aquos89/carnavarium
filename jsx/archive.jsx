@@ -132,7 +132,7 @@ const UI = {
   credIll: tr("Ilustración", "Illustration", "Illustration"), credPh: tr("Foto", "Photo", "Foto"),
   hires: tr("Para solicitar el archivo en alta resolución o permisos de uso, escribe a", "To request the high-resolution file or usage permissions, write to", "Für die hochaufgelöste Datei oder Nutzungsrechte schreiben Sie an"),
   notOnline: tr("El objeto digital aún no está disponible en línea. Para consultarlo, escribe a", "The digital object is not yet available online. To consult it, write to", "Das digitale Objekt ist noch nicht online verfügbar. Zur Einsicht schreiben Sie an"),
-  nav: [["project", tr("Proyecto", "Project", "Projekt")], ["timeline", tr("El Carnaval", "The Carnival", "Der Karneval")], ["world", tr("Atlas", "Atlas", "Atlas")], ["archive", tr("Archivo", "Archive", "Archiv")], ["research", tr("Taller", "Workshop", "Werkstatt")], ["news", tr("Noticias", "News", "News")]],
+  nav: [["project", tr("Proyecto", "Project", "Projekt")], ["timeline", tr("El Carnaval", "The Carnival", "Der Karneval")], ["world", tr("Atlas", "Atlas", "Atlas")], ["archive", tr("Archivo", "Archive", "Archiv")], ["library", tr("Biblioteca", "Library", "Bibliothek")], ["research", tr("Taller", "Workshop", "Werkstatt")], ["news", tr("Noticias", "News", "News")]],
   sections: tr("Secciones", "Sections", "Rubriken"), contact: tr("Contacto", "Contact", "Kontakt"),
   dh: tr("Un proyecto de humanidades digitales", "A Digital Humanities Project", "Ein Digital-Humanities-Projekt"),
   me: tr("El proyecto y yo", "Project & Me", "Projekt und ich"),
@@ -193,7 +193,7 @@ function ArchivePage() {
           <div className="nav-links">
             {UI.nav.map(([id, l]) => id === "archive"
               ? <a key={id} href="archive.html" className="is-current" aria-current="page">{t(l)}</a>
-              : <a key={id} href={id === "research" ? "workshop.html" : id === "world" ? "atlas.html" : "index.html#" + id}>{t(l)}</a>)}
+              : <a key={id} href={id === "research" ? "workshop.html" : id === "world" ? "atlas.html" : id === "library" ? "biblioteca.html" : "index.html#" + id}>{t(l)}</a>)}
           </div>
           <div className="nav-right">
             <div className="lang-sw" role="group" aria-label="Idioma / Language / Sprache">
@@ -337,6 +337,7 @@ function ArchivePage() {
               <li><a href="index.html#timeline">{t(UI.nav[1][1])}</a></li>
               <li><a href="index.html#world">{t(UI.nav[2][1])}</a></li>
               <li><a href="archive.html">{t(UI.title)}</a></li>
+              <li><a href="biblioteca.html">{t(UI.nav[4][1])}</a></li>
             </ul>
           </div>
           <div className="col">

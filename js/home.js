@@ -927,6 +927,8 @@ function Nav() {
   }, T("Atlas", "Atlas", "Atlas")), /*#__PURE__*/React.createElement("a", {
     href: "#archive"
   }, T("Archivo", "Archive", "Archiv")), /*#__PURE__*/React.createElement("a", {
+    href: "#library"
+  }, T("Biblioteca", "Library", "Bibliothek")), /*#__PURE__*/React.createElement("a", {
     href: "#research"
   }, T("Taller", "Workshop", "Werkstatt")), /*#__PURE__*/React.createElement("a", {
     href: "#news"
@@ -1583,6 +1585,12 @@ function Pillars() {
     bullets: [T("Textos y documentos", "Texts & documents", "Texte & Dokumente"), T("Sonido e imagen", "Sound & image", "Ton & Bild"), T("Búsqueda por tipo", "Search by type", "Suche nach Typ")]
   }, {
     n: "05",
+    href: "#library",
+    title: T("Biblioteca", "Library", "Bibliothek"),
+    blurb: T("Las teorías del carnaval en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Carnival theories in their own words: verbatim quotations with their page and a graph of their concepts.", "Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
+    bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de las teorías", "Theories graph", "Theoriegraph")]
+  }, {
+    n: "06",
     href: "#research",
     title: T("Investigación y creación", "Research & Creation", "Forschung & Kreation"),
     blurb: T("Donde la investigación humanística se encuentra con la experimentación digital. Ensayos, datasets, visualizaciones.", "Where humanistic research meets digital experimentation. Essays, datasets, visualizations.", "Wo geisteswissenschaftliche Forschung auf digitales Experimentieren trifft. Essays, Datensätze, Visualisierungen."),
@@ -1597,7 +1605,7 @@ function Pillars() {
     className: "entries-head"
   }, /*#__PURE__*/React.createElement("span", {
     className: "k"
-  }, "\xA7 01 \xB7 ", T("Cómo explorar Carnavarium", "How to explore Carnavarium", "Carnavarium erkunden")), /*#__PURE__*/React.createElement("h2", null, T("Cuatro entradas al proyecto", "Four ways into the project", "Vier Zugänge zum Projekt"))), /*#__PURE__*/React.createElement("div", {
+  }, "\xA7 01 \xB7 ", T("Cómo explorar Carnavarium", "How to explore Carnavarium", "Carnavarium erkunden")), /*#__PURE__*/React.createElement("h2", null, T("Cinco entradas al proyecto", "Five ways into the project", "Fünf Zugänge zum Projekt"))), /*#__PURE__*/React.createElement("div", {
     className: "pillars"
   }, data.map(function (p, i) {
     return /*#__PURE__*/React.createElement("a", {
@@ -1622,7 +1630,7 @@ function Pillars() {
     href: "#news"
   }, /*#__PURE__*/React.createElement("span", {
     className: "en-badge"
-  }, "06"), /*#__PURE__*/React.createElement("span", {
+  }, "07"), /*#__PURE__*/React.createElement("span", {
     className: "en-main"
   }, /*#__PURE__*/React.createElement("span", {
     className: "en-k"
@@ -2419,6 +2427,195 @@ function Archive() {
     className: "ab-go"
   }, T("Enviar material", "Send material", "Material senden"), " \u2192"))))));
 }
+
+/* § 05 Biblioteca — carga sus datos (citas y grafo) solo cuando la sección se acerca a la pantalla */
+function loadScriptOnce(src) {
+  window.__ldd = window.__ldd || {};
+  if (!window.__ldd[src]) window.__ldd[src] = new Promise(function (ok, ko) {
+    var s = document.createElement("script");
+    s.src = src;
+    s.onload = ok;
+    s.onerror = ko;
+    document.head.appendChild(s);
+  });
+  return window.__ldd[src];
+}
+function Library() {
+  var ref = React.useRef(null);
+  var _useState19 = useState(!!(window.BIBLIOTECA && window.CONCEPTOS_TEORIA)),
+    _useState20 = _slicedToArray(_useState19, 2),
+    ready = _useState20[0],
+    setReady = _useState20[1];
+  var _useState21 = useState(-1),
+    _useState22 = _slicedToArray(_useState21, 2),
+    qi = _useState22[0],
+    setQi = _useState22[1];
+  React.useEffect(function () {
+    if (ready) return;
+    var go = function go() {
+      return Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=4"), loadScriptOnce("js/conceptos-teoria.js?v=5")]).then(function () {
+        return setReady(true);
+      })["catch"](function () {});
+    };
+    if (!("IntersectionObserver" in window)) {
+      go();
+      return;
+    }
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) {
+        io.disconnect();
+        go();
+      }
+    }, {
+      rootMargin: "600px 0px"
+    });
+    io.observe(ref.current);
+    return function () {
+      return io.disconnect();
+    };
+  }, [ready]);
+  var B = window.BIBLIOTECA,
+    G = window.CONCEPTOS_TEORIA;
+  var fu = ready ? B.fuentes.slice().sort(function (a, b) {
+    return (a.anioOrig || a.anio) - (b.anioOrig || b.anio);
+  }) : [];
+  var fById = {};
+  fu.forEach(function (x) {
+    fById[x.id] = x;
+  });
+  var pool = ready ? B.citas.filter(function (c) {
+    return c.o.length < 240;
+  }) : [];
+  React.useEffect(function () {
+    if (ready && qi < 0 && pool.length) setQi(Math.floor(Math.random() * pool.length));
+  }, [ready]);
+  var q = qi >= 0 ? pool[qi] : null,
+    qf = q && fById[q.f];
+  var qText = function qText(l) {
+    return qf.idioma === l ? q.o : q.t && q.t[l] || q.o;
+  };
+  var next = function next() {
+    if (pool.length > 1) {
+      var k;
+      do {
+        k = Math.floor(Math.random() * pool.length);
+      } while (k === qi);
+      setQi(k);
+    }
+  };
+  var perF = function perF(id) {
+    return B.citas.filter(function (c) {
+      return c.f === id;
+    }).length;
+  };
+  var maxC = ready ? Math.max.apply(Math, [1].concat(_toConsumableArray(fu.map(function (x) {
+    return perF(x.id);
+  })))) : 1;
+  var nC = ready ? B.citas.length : 0,
+    nT = ready ? (B.temas || []).length : 0;
+  var nCon = ready ? (G.conceptos || []).length : 0,
+    nRel = ready ? (G.relaciones || []).length : 0,
+    nTeo = ready ? (G.teorias || []).length : 0;
+  return /*#__PURE__*/React.createElement("section", {
+    id: "library",
+    className: "section lb",
+    ref: ref
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "shell"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "sec-head"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "num"
+  }, "\xA7 05"), /*#__PURE__*/React.createElement("h2", {
+    className: "title"
+  }, T("Biblioteca", "Library", "Bibliothek"), /*#__PURE__*/React.createElement("span", {
+    className: "sec-sub",
+    style: SUB
+  }, T("de teorías del carnaval", "of carnival theory", "der Karnevalstheorie"))), /*#__PURE__*/React.createElement("a", {
+    href: "biblioteca.html",
+    className: "rs-finder ec-btn"
+  }, T("Abrir la Biblioteca →", "Open the Library →", "Bibliothek öffnen →"))), /*#__PURE__*/React.createElement("p", {
+    className: "sec-intro"
+  }, T(/*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Lo que se ha pensado."), " Las teor\xEDas del carnaval en sus propias palabras: citas literales con su p\xE1gina, ordenadas por fuente, tema y concepto, y un grafo que muestra c\xF3mo se relacionan sus ideas."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "What has been thought."), " Carnival theories in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate."), /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("b", null, "Was gedacht wurde."), " Karnevalstheorien in ihren eigenen Worten: w\xF6rtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenh\xE4ngen."))), /*#__PURE__*/React.createElement("div", {
+    className: "lb-grid"
+  }, /*#__PURE__*/React.createElement("figure", {
+    className: "lb-quote",
+    style: qf ? {
+      "--lc": qf.color
+    } : null
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "lb-k"
+  }, T("Una cita al azar", "A random quotation", "Ein zufälliges Zitat")), q ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("blockquote", null, ["es", "en", "de"].map(function (l) {
+    return /*#__PURE__*/React.createElement("span", {
+      key: l,
+      "data-l": l
+    }, "\xAB", qText(l), "\xBB");
+  })), /*#__PURE__*/React.createElement("figcaption", null, /*#__PURE__*/React.createElement("b", null, qf.nombre), " \xB7 ", /*#__PURE__*/React.createElement("i", null, qf.titulo), " (", qf.anioOrig || qf.anio, ") \xB7 ", T("p.", "p.", "S."), " ", q.p), /*#__PURE__*/React.createElement("div", {
+    className: "lb-act"
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "lb-btn",
+    onClick: next
+  }, T("Otra cita", "Another quotation", "Anderes Zitat"), " \u21BB"), /*#__PURE__*/React.createElement("a", {
+    className: "lb-lnk",
+    href: "biblioteca.html?fuente=" + qf.id
+  }, T("Ver en la Biblioteca", "See in the Library", "In der Bibliothek ansehen"), " \u2192"))) : /*#__PURE__*/React.createElement("blockquote", {
+    className: "lb-wait"
+  }, "\u2026")), /*#__PURE__*/React.createElement("div", {
+    className: "lb-side"
+  }, /*#__PURE__*/React.createElement("a", {
+    className: "lb-card",
+    href: "biblioteca.html"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lb-card-hd"
+  }, /*#__PURE__*/React.createElement("b", null, T("Estantería", "Bookshelf", "Bücherregal")), /*#__PURE__*/React.createElement("span", null, "\u2192")), /*#__PURE__*/React.createElement("div", {
+    className: "lb-shelf",
+    "aria-hidden": "true"
+  }, fu.map(function (x) {
+    return /*#__PURE__*/React.createElement("i", {
+      key: x.id,
+      style: {
+        background: x.color,
+        height: 46 + 54 * perF(x.id) / maxC + "%"
+      }
+    }, /*#__PURE__*/React.createElement("span", null, x.anioOrig || x.anio));
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "lb-cap"
+  }, ready ? T(fu.length + " fuentes · " + nC + " citas · " + nT + " temas", fu.length + " sources · " + nC + " quotations · " + nT + " themes", fu.length + " Quellen · " + nC + " Zitate · " + nT + " Themen") : "…")), /*#__PURE__*/React.createElement("a", {
+    className: "lb-card",
+    href: "grafo-teorias.html"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lb-card-hd"
+  }, /*#__PURE__*/React.createElement("b", null, T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien")), /*#__PURE__*/React.createElement("span", null, "\u2192")), /*#__PURE__*/React.createElement("svg", {
+    className: "lb-graph",
+    viewBox: "0 0 300 110",
+    "aria-hidden": "true"
+  }, fu.map(function (x, i) {
+    var a = -Math.PI / 2 + i * 2 * Math.PI / fu.length,
+      cx = 150 + 100 * Math.cos(a),
+      cy = 57 + 42 * Math.sin(a);
+    return /*#__PURE__*/React.createElement("g", {
+      key: x.id
+    }, /*#__PURE__*/React.createElement("line", {
+      x1: "150",
+      y1: "57",
+      x2: cx,
+      y2: cy
+    }), /*#__PURE__*/React.createElement("circle", {
+      cx: cx,
+      cy: cy,
+      r: "9",
+      fill: x.color
+    }));
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "150",
+    cy: "57",
+    r: "5",
+    fill: "var(--ink)"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "lb-cap"
+  }, ready ? T(nCon + " conceptos · " + nRel + " relaciones · " + nTeo + " teorías", nCon + " concepts · " + nRel + " relations · " + nTeo + " theories", nCon + " Begriffe · " + nRel + " Relationen · " + nTeo + " Theorien") : "…"))))));
+}
 function Timeline() {
   var events = [{
     year: "1296",
@@ -2533,14 +2730,14 @@ var RESEARCH_LINES = {
   data: T("Datos abiertos y metadatos", "Open data and metadata", "Offene Daten und Metadaten")
 };
 function Research() {
-  var _useState19 = useState("All"),
-    _useState20 = _slicedToArray(_useState19, 2),
-    cat = _useState20[0],
-    setCat = _useState20[1];
-  var _useState21 = useState(null),
-    _useState22 = _slicedToArray(_useState21, 2),
-    hover = _useState22[0],
-    setHover = _useState22[1];
+  var _useState23 = useState("All"),
+    _useState24 = _slicedToArray(_useState23, 2),
+    cat = _useState24[0],
+    setCat = _useState24[1];
+  var _useState25 = useState(null),
+    _useState26 = _slicedToArray(_useState25, 2),
+    hover = _useState26[0],
+    setHover = _useState26[1];
   var list = [{
     date: "2026-10-19",
     cat: "Datasets",
@@ -2638,10 +2835,10 @@ function Research() {
     });
   });
   // newest first; the newest item with a feature card is the default featured one
-  var _useState23 = useState(null),
-    _useState24 = _slicedToArray(_useState23, 2),
-    line = _useState24[0],
-    setLine = _useState24[1];
+  var _useState27 = useState(null),
+    _useState28 = _slicedToArray(_useState27, 2),
+    line = _useState28[0],
+    setLine = _useState28[1];
   var lineKeys = Object.keys(RESEARCH_LINES).filter(function (k) {
     return list.some(function (a) {
       return (a.lines || []).includes(k);
@@ -2812,7 +3009,6 @@ function Research() {
     }
   };
   var THEO = ["schechner", "aching", "kinser", "bernstein", "bakhtin"];
-  var THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -2837,14 +3033,14 @@ function Research() {
     title: T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie"),
     desc: T("Cómo se ha pensado el carnaval: de Bajtín a sus críticos, explicados paso a paso y puestos en relación.", "How carnival has been thought about: from Bakhtin to his critics, explained step by step and brought into relation.", "Wie der Karneval gedacht wurde: von Bachtin bis zu seinen Kritikern, Schritt für Schritt erklärt und in Beziehung gesetzt."),
     texts: THEO,
-    figs: ["tgraph", "biblio"]
+    figs: []
   }];
-  var _useState25 = useState({
+  var _useState29 = useState({
       music: true
     }),
-    _useState26 = _slicedToArray(_useState25, 2),
-    openL = _useState26[0],
-    setOpenL = _useState26[1];
+    _useState30 = _slicedToArray(_useState29, 2),
+    openL = _useState30[0],
+    setOpenL = _useState30[1];
   var toggleL = function toggleL(k) {
     return setOpenL(function (o) {
       return o[k] ? {} : _defineProperty({}, k, true);
@@ -2911,68 +3107,6 @@ function Research() {
         }))
       };
     },
-    tgraph: function tgraph() {
-      return {
-        href: "grafo-teorias.html",
-        st: "on",
-        t: T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien"),
-        cap: T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
-        viz: /*#__PURE__*/React.createElement("svg", {
-          className: "rv-map",
-          viewBox: "0 0 300 100",
-          "aria-hidden": "true"
-        }, THC.map(function (c, i) {
-          var a = -Math.PI / 2 + i * 2 * Math.PI / THC.length,
-            x = 150 + 110 * Math.cos(a) * 0.9,
-            y = 52 + 40 * Math.sin(a);
-          return /*#__PURE__*/React.createElement("g", {
-            key: c
-          }, /*#__PURE__*/React.createElement("line", {
-            x1: "150",
-            y1: "52",
-            x2: x,
-            y2: y
-          }), /*#__PURE__*/React.createElement("circle", {
-            cx: x,
-            cy: y,
-            r: "9",
-            fill: c
-          }));
-        }), /*#__PURE__*/React.createElement("circle", {
-          cx: "150",
-          cy: "52",
-          r: "5",
-          fill: "var(--ink)"
-        }))
-      };
-    },
-    biblio: function biblio() {
-      return {
-        href: "biblioteca.html",
-        st: "on",
-        t: T("Biblioteca del carnaval", "Carnival Library", "Karnevalsbibliothek"),
-        cap: T(THEO.length + " fuentes · citas literales", THEO.length + " sources · verbatim quotations", THEO.length + " Quellen · wörtliche Zitate"),
-        viz: /*#__PURE__*/React.createElement("svg", {
-          className: "rv-map",
-          viewBox: "0 0 300 100",
-          "aria-hidden": "true"
-        }, THC.map(function (c, i) {
-          return /*#__PURE__*/React.createElement("rect", {
-            key: c,
-            x: 70 + i * 34,
-            y: 18 + i % 3 * 8,
-            width: "26",
-            height: 82 - i % 3 * 8,
-            fill: c
-          });
-        }), /*#__PURE__*/React.createElement("line", {
-          x1: "40",
-          y1: "100",
-          x2: "260",
-          y2: "100"
-        }))
-      };
-    },
     csec: function csec() {
       return {
         href: "samba-enredo-corpus.html",
@@ -3002,7 +3136,7 @@ function Research() {
     className: "sec-head"
   }, /*#__PURE__*/React.createElement("div", {
     className: "num"
-  }, "\xA7 05"), /*#__PURE__*/React.createElement("h2", {
+  }, "\xA7 06"), /*#__PURE__*/React.createElement("h2", {
     className: "title"
   }, T("Taller", "Workshop", "Werkstatt"), /*#__PURE__*/React.createElement("span", {
     className: "sec-sub",
@@ -3054,7 +3188,7 @@ function Research() {
       className: "rv-line-n"
     }, String(li + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("h3", null, L.title), /*#__PURE__*/React.createElement("p", null, L.desc), /*#__PURE__*/React.createElement("span", {
       className: "rv-line-c"
-    }, T((L.texts.length ? L.texts.length + (L.texts.length === 1 ? " texto" : " textos") + " · " : "") + figs.length + (figs.length === 1 ? " proyecto" : " proyectos"), (L.texts.length ? L.texts.length + (L.texts.length === 1 ? " text" : " texts") + " · " : "") + figs.length + (figs.length === 1 ? " project" : " projects"), (L.texts.length ? L.texts.length + (L.texts.length === 1 ? " Text" : " Texte") + " · " : "") + figs.length + (figs.length === 1 ? " Projekt" : " Projekte"))), /*#__PURE__*/React.createElement("span", {
+    }, T([L.texts.length ? L.texts.length + (L.texts.length === 1 ? " texto" : " textos") : "", figs.length ? figs.length + (figs.length === 1 ? " proyecto" : " proyectos") : ""].filter(Boolean).join(" · "), [L.texts.length ? L.texts.length + (L.texts.length === 1 ? " text" : " texts") : "", figs.length ? figs.length + (figs.length === 1 ? " project" : " projects") : ""].filter(Boolean).join(" · "), [L.texts.length ? L.texts.length + (L.texts.length === 1 ? " Text" : " Texte") : "", figs.length ? figs.length + (figs.length === 1 ? " Projekt" : " Projekte") : ""].filter(Boolean).join(" · "))), /*#__PURE__*/React.createElement("span", {
       className: "rv-line-peek",
       "aria-hidden": "true"
     }, L.texts.slice(0, 6).map(function (k) {
@@ -3168,7 +3302,7 @@ function News() {
     className: "sec-head"
   }, /*#__PURE__*/React.createElement("div", {
     className: "num"
-  }, "\xA7 06"), /*#__PURE__*/React.createElement("h2", {
+  }, "\xA7 07"), /*#__PURE__*/React.createElement("h2", {
     className: "title"
   }, T("Noticias y convocatorias", "News & Calls", "News & Calls"))), /*#__PURE__*/React.createElement("p", {
     className: "sec-intro"
@@ -3258,7 +3392,9 @@ function Footer() {
     href: "#world"
   }, T("Atlas", "Atlas", "Atlas"))), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "archive.html"
-  }, T("Archivo", "Archive", "Archiv"))))), /*#__PURE__*/React.createElement("div", {
+  }, T("Archivo", "Archive", "Archiv"))), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    href: "biblioteca.html"
+  }, T("Biblioteca", "Library", "Bibliothek"))))), /*#__PURE__*/React.createElement("div", {
     className: "col"
   }, /*#__PURE__*/React.createElement("h5", null, T("Abierto", "Open", "Offen")), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "#"
@@ -3287,6 +3423,7 @@ window.World = World;
 window.Archive = Archive;
 window.Timeline = Timeline;
 window.Research = Research;
+window.Library = Library;
 window.News = News;
 window.Footer = Footer;
 
@@ -3799,7 +3936,7 @@ function App() {
       v = _ref2[1];
     return v.join(',') === t.palette.join(',');
   })) === null || _Object$entries$find === void 0 ? void 0 : _Object$entries$find[0]) || "Custom";
-  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(window.UtilityBar, null), /*#__PURE__*/React.createElement(window.Nav, null), /*#__PURE__*/React.createElement(window.Hero, null), /*#__PURE__*/React.createElement(window.ProjectSection, null), /*#__PURE__*/React.createElement(window.Pillars, null), /*#__PURE__*/React.createElement(window.Timeline, null), /*#__PURE__*/React.createElement(window.World, null), /*#__PURE__*/React.createElement(window.Archive, null), /*#__PURE__*/React.createElement(window.Research, null), /*#__PURE__*/React.createElement(window.News, null), /*#__PURE__*/React.createElement(window.Footer, null), /*#__PURE__*/React.createElement(window.TweaksPanel, null, /*#__PURE__*/React.createElement(window.TweakSection, {
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(window.UtilityBar, null), /*#__PURE__*/React.createElement(window.Nav, null), /*#__PURE__*/React.createElement(window.Hero, null), /*#__PURE__*/React.createElement(window.ProjectSection, null), /*#__PURE__*/React.createElement(window.Pillars, null), /*#__PURE__*/React.createElement(window.Timeline, null), /*#__PURE__*/React.createElement(window.World, null), /*#__PURE__*/React.createElement(window.Archive, null), /*#__PURE__*/React.createElement(window.Library, null), /*#__PURE__*/React.createElement(window.Research, null), /*#__PURE__*/React.createElement(window.News, null), /*#__PURE__*/React.createElement(window.Footer, null), /*#__PURE__*/React.createElement(window.TweaksPanel, null, /*#__PURE__*/React.createElement(window.TweakSection, {
     label: "Palette"
   }), /*#__PURE__*/React.createElement(window.TweakSelect, {
     label: "Theme",

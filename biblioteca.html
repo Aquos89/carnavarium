@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="images/favicon-180.png" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/styles.css?v=84">
+<link rel="stylesheet" href="css/styles.css?v=85">
 <style>
 a{color:inherit}a:hover{color:var(--pink-text)}
 .legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
@@ -57,7 +57,13 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .bb-spine.ghost .nm{font-family:var(--mono);font-weight:400;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase}
 .bb-shelf-note{font-family:var(--serif);color:var(--ink-soft);font-size:.95rem;line-height:1.5;margin-top:22px}
 /* libro sacado de la estantería: portada + ficha de préstamo */
-.bb-open{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;margin-top:26px;align-items:start;perspective:1100px}
+.bb-open:empty{display:none}
+.bb-lib{grid-template-areas:"s d" "o o"}.bb-col-s{grid-area:s;min-width:0}.bb-col-d{grid-area:d;min-width:0}
+.bb-open{grid-area:o;display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(18px,2.4vw,30px);align-items:start;perspective:1100px;padding-top:4px}
+.bb-lib:has(.bb-open:empty){grid-template-areas:"s d"}
+@media(max-width:900px){.bb-lib{grid-template-areas:"s" "o" "d"}.bb-open{grid-template-columns:150px minmax(0,1fr)}}
+@media(max-width:900px){.bb-lib:has(.bb-open:empty){grid-template-areas:"s" "d"}}
+@media(min-width:901px){.bb-loan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(22px,3vw,40px);align-items:start}.bb-loan .lh,.bb-loan .la{grid-column:1/-1}.bb-loan .bb-caps{margin-top:0}.bb-open .bb-loan .stamp{width:max-content;height:max-content;right:auto;left:calc(50% - 150px);top:auto;bottom:56px}}
 @media(max-width:480px){.bb-open{grid-template-columns:1fr}.bb-cover{max-width:170px}}
 .bb-cover{position:relative;aspect-ratio:2/3;border-radius:3px 9px 9px 3px;padding:16px 14px 14px 22px;display:flex;flex-direction:column;color:var(--ink);box-shadow:inset 10px 0 0 rgba(0,0,0,.16),inset 12px 0 0 rgba(255,255,255,.18),0 22px 30px -18px rgba(28,26,22,.7);transform-origin:left center;animation:bbCover .7s cubic-bezier(.2,.9,.3,1.15) both}
 .bb-cover::before{content:"";position:absolute;inset:8px 8px 8px 16px;border:1.5px solid rgba(28,26,22,.45);border-radius:2px;pointer-events:none}
@@ -238,7 +244,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <nav class="legal-nav">
 <div class="shell row">
 <a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
-<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html" class="is-current" aria-current="page"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="biblioteca.html" class="is-current" aria-current="page"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a><a href="workshop.html"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
 <div class="nav-right">
 <div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
 </div>
@@ -256,17 +262,17 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </header>
 
 <section class="shell bb-lib" aria-label="Fuentes y temas">
-<div>
+<div class="bb-col-s">
 <div class="bb-sec-h"><h2><span data-l="es">La estantería</span><span data-l="en">The shelf</span><span data-l="de">Das Regal</span></h2><span class="bb-k"><span data-l="es">Fuentes</span><span data-l="en">Sources</span><span data-l="de">Quellen</span></span></div>
 <div class="bb-shelf" id="bb-shelf"></div>
-<div id="bb-open"></div>
 <p class="bb-shelf-note" id="bb-shelf-note"><span data-l="es">Cada lomo es una fuente; su altura crece con las citas fichadas. Pulse uno para ver solo sus citas. Los huecos esperan las próximas lecturas.</span><span data-l="en">Each spine is a source; its height grows with the quotations catalogued. Click one to see only its quotations. The gaps are waiting for the next readings.</span><span data-l="de">Jeder Buchrücken ist eine Quelle; seine Höhe wächst mit den erfassten Zitaten. Klicken Sie auf einen, um nur seine Zitate zu sehen. Die Lücken warten auf die nächsten Lektüren.</span></p>
 </div>
-<div>
+<div class="bb-col-d">
 <div class="bb-sec-h"><h2><span data-l="es">Los cajones</span><span data-l="en">The drawers</span><span data-l="de">Die Schubladen</span></h2><span class="bb-k"><span data-l="es">Temas</span><span data-l="en">Themes</span><span data-l="de">Themen</span></span></div>
 <div class="bb-drawers" id="bb-drawers"></div>
 <p class="bb-dr-desc" id="bb-dr-desc"></p>
 </div>
+<div class="bb-open" id="bb-open"></div>
 </section>
 
 <div class="shell">
@@ -322,6 +328,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
 <li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
 <li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
+<li><a href="biblioteca.html"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a></li>
 </ul>
 </div>
 <div class="col">

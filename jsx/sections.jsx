@@ -64,6 +64,7 @@ function Nav() {
           <a href="#timeline">{T("El Carnaval", "The Carnival", "Der Karneval")}</a>
           <a href="#world">{T("Atlas", "Atlas", "Atlas")}</a>
           <a href="#archive">{T("Archivo", "Archive", "Archiv")}</a>
+          <a href="#library">{T("Biblioteca", "Library", "Bibliothek")}</a>
           <a href="#research">{T("Taller", "Workshop", "Werkstatt")}</a>
           <a href="#news">{T("Noticias", "News", "News")}</a>
           <a className="nav-links-cta" href="support.html">{T("Apoya el proyecto", "Support the project", "Projekt unterstützen")} <span>→</span></a>
@@ -400,7 +401,12 @@ function Pillars() {
       bullets: [T("Textos y documentos", "Texts & documents", "Texte & Dokumente"), T("Sonido e imagen", "Sound & image", "Ton & Bild"), T("Búsqueda por tipo", "Search by type", "Suche nach Typ")],
     },
     {
-      n: "05", href: "#research", title: T("Investigación y creación", "Research & Creation", "Forschung & Kreation"),
+      n: "05", href: "#library", title: T("Biblioteca", "Library", "Bibliothek"),
+      blurb: T("Las teorías del carnaval en sus propias palabras: citas literales con su página y un grafo de sus conceptos.", "Carnival theories in their own words: verbatim quotations with their page and a graph of their concepts.", "Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe und ein Graph ihrer Begriffe."),
+      bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de las teorías", "Theories graph", "Theoriegraph")],
+    },
+    {
+      n: "06", href: "#research", title: T("Investigación y creación", "Research & Creation", "Forschung & Kreation"),
       blurb: T("Donde la investigación humanística se encuentra con la experimentación digital. Ensayos, datasets, visualizaciones.", "Where humanistic research meets digital experimentation. Essays, datasets, visualizations.", "Wo geisteswissenschaftliche Forschung auf digitales Experimentieren trifft. Essays, Datensätze, Visualisierungen."),
       bullets: [T("Artículos y especiales", "Articles & specials", "Artikel & Spezials"), T("Datasets abiertos", "Open datasets", "Offene Datensätze"), T("Líneas de investigación", "Research lines", "Forschungslinien")],
     },
@@ -410,7 +416,7 @@ function Pillars() {
       <div className="shell">
         <div className="entries-head">
           <span className="k">§ 01 · {T("Cómo explorar Carnavarium", "How to explore Carnavarium", "Carnavarium erkunden")}</span>
-          <h2>{T("Cuatro entradas al proyecto", "Four ways into the project", "Vier Zugänge zum Projekt")}</h2>
+          <h2>{T("Cinco entradas al proyecto", "Five ways into the project", "Fünf Zugänge zum Projekt")}</h2>
         </div>
         <div className="pillars">
           {data.map((p, i) => (
@@ -424,7 +430,7 @@ function Pillars() {
           ))}
         </div>
         <a className="entries-news" href="#news">
-          <span className="en-badge">06</span>
+          <span className="en-badge">07</span>
           <span className="en-main">
             <span className="en-k">{T("Además", "Also", "Außerdem")}</span>
             <span className="en-t">{T("Noticias y convocatorias", "News & Calls", "News & Calls")}</span>
@@ -702,6 +708,79 @@ function Archive() {
   );
 }
 
+/* § 05 Biblioteca — carga sus datos (citas y grafo) solo cuando la sección se acerca a la pantalla */
+function loadScriptOnce(src) {
+  window.__ldd = window.__ldd || {};
+  if (!window.__ldd[src]) window.__ldd[src] = new Promise((ok, ko) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); });
+  return window.__ldd[src];
+}
+function Library() {
+  const ref = React.useRef(null);
+  const [ready, setReady] = useState(!!(window.BIBLIOTECA && window.CONCEPTOS_TEORIA));
+  const [qi, setQi] = useState(-1);
+  React.useEffect(() => {
+    if (ready) return;
+    const go = () => Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=4"), loadScriptOnce("js/conceptos-teoria.js?v=5")]).then(() => setReady(true)).catch(() => {});
+    if (!("IntersectionObserver" in window)) { go(); return; }
+    const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); go(); } }, { rootMargin: "600px 0px" });
+    io.observe(ref.current);
+    return () => io.disconnect();
+  }, [ready]);
+  const B = window.BIBLIOTECA, G = window.CONCEPTOS_TEORIA;
+  const fu = ready ? B.fuentes.slice().sort((a, b) => (a.anioOrig || a.anio) - (b.anioOrig || b.anio)) : [];
+  const fById = {}; fu.forEach(x => { fById[x.id] = x; });
+  const pool = ready ? B.citas.filter(c => c.o.length < 240) : [];
+  React.useEffect(() => { if (ready && qi < 0 && pool.length) setQi(Math.floor(Math.random() * pool.length)); }, [ready]);
+  const q = qi >= 0 ? pool[qi] : null, qf = q && fById[q.f];
+  const qText = l => (qf.idioma === l ? q.o : (q.t && q.t[l]) || q.o);
+  const next = () => { if (pool.length > 1) { let k; do { k = Math.floor(Math.random() * pool.length); } while (k === qi); setQi(k); } };
+  const perF = id => B.citas.filter(c => c.f === id).length;
+  const maxC = ready ? Math.max(1, ...fu.map(x => perF(x.id))) : 1;
+  const nC = ready ? B.citas.length : 0, nT = ready ? (B.temas || []).length : 0;
+  const nCon = ready ? (G.conceptos || []).length : 0, nRel = ready ? (G.relaciones || []).length : 0, nTeo = ready ? (G.teorias || []).length : 0;
+  return (
+    <section id="library" className="section lb" ref={ref}>
+      <div className="shell">
+        <div className="sec-head">
+          <div className="num">§ 05</div>
+          <h2 className="title">{T("Biblioteca", "Library", "Bibliothek")}<span className="sec-sub" style={SUB}>{T("de teorías del carnaval", "of carnival theory", "der Karnevalstheorie")}</span></h2>
+          <a href="biblioteca.html" className="rs-finder ec-btn">{T("Abrir la Biblioteca →", "Open the Library →", "Bibliothek öffnen →")}</a>
+        </div>
+        <p className="sec-intro">{T(
+          <><b>Lo que se ha pensado.</b> Las teorías del carnaval en sus propias palabras: citas literales con su página, ordenadas por fuente, tema y concepto, y un grafo que muestra cómo se relacionan sus ideas.</>,
+          <><b>What has been thought.</b> Carnival theories in their own words: verbatim quotations with their page, sorted by source, theme and concept, and a graph that shows how their ideas relate.</>,
+          <><b>Was gedacht wurde.</b> Karnevalstheorien in ihren eigenen Worten: wörtliche Zitate mit Seitenangabe, geordnet nach Quelle, Thema und Begriff, und ein Graph, der zeigt, wie ihre Ideen zusammenhängen.</>
+        )}</p>
+        <div className="lb-grid">
+          <figure className="lb-quote" style={qf ? { "--lc": qf.color } : null}>
+            <span className="lb-k">{T("Una cita al azar", "A random quotation", "Ein zufälliges Zitat")}</span>
+            {q ? <>
+              <blockquote>{["es", "en", "de"].map(l => <span key={l} data-l={l}>«{qText(l)}»</span>)}</blockquote>
+              <figcaption><b>{qf.nombre}</b> · <i>{qf.titulo}</i> ({qf.anioOrig || qf.anio}) · {T("p.", "p.", "S.")} {q.p}</figcaption>
+              <div className="lb-act">
+                <button type="button" className="lb-btn" onClick={next}>{T("Otra cita", "Another quotation", "Anderes Zitat")} ↻</button>
+                <a className="lb-lnk" href={"biblioteca.html?fuente=" + qf.id}>{T("Ver en la Biblioteca", "See in the Library", "In der Bibliothek ansehen")} →</a>
+              </div>
+            </> : <blockquote className="lb-wait">…</blockquote>}
+          </figure>
+          <div className="lb-side">
+            <a className="lb-card" href="biblioteca.html">
+              <div className="lb-card-hd"><b>{T("Estantería", "Bookshelf", "Bücherregal")}</b><span>→</span></div>
+              <div className="lb-shelf" aria-hidden="true">{fu.map(x => <i key={x.id} style={{ background: x.color, height: (46 + 54 * perF(x.id) / maxC) + "%" }}><span>{x.anioOrig || x.anio}</span></i>)}</div>
+              <div className="lb-cap">{ready ? T(fu.length + " fuentes · " + nC + " citas · " + nT + " temas", fu.length + " sources · " + nC + " quotations · " + nT + " themes", fu.length + " Quellen · " + nC + " Zitate · " + nT + " Themen") : "…"}</div>
+            </a>
+            <a className="lb-card" href="grafo-teorias.html">
+              <div className="lb-card-hd"><b>{T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien")}</b><span>→</span></div>
+              <svg className="lb-graph" viewBox="0 0 300 110" aria-hidden="true">{fu.map((x, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / fu.length, cx = 150 + 100 * Math.cos(a), cy = 57 + 42 * Math.sin(a); return <g key={x.id}><line x1="150" y1="57" x2={cx} y2={cy} /><circle cx={cx} cy={cy} r="9" fill={x.color} /></g>; })}<circle cx="150" cy="57" r="5" fill="var(--ink)" /></svg>
+              <div className="lb-cap">{ready ? T(nCon + " conceptos · " + nRel + " relaciones · " + nTeo + " teorías", nCon + " concepts · " + nRel + " relations · " + nTeo + " theories", nCon + " Begriffe · " + nRel + " Relationen · " + nTeo + " Theorien") : "…"}</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Timeline() {
   const events = [
     { year: "1296", event: T("Primera referencia escrita al carnevale en un decreto del dux de Venecia.", "Earliest written reference to carnevale in Venetian doge's decree.", "Früheste schriftliche Erwähnung des carnevale in einem Dekret des venezianischen Dogen."), place: T("Venecia, IT", "Venice, IT", "Venedig, IT") },
@@ -858,7 +937,6 @@ function Research() {
     calypso: { href: FEATURES.calypso.href, img: FEATURES.calypso.img, year: "2021", k: T("Especial", "Special", "Spezial"), title: T("La ruta del calipso", "The calypso route", "Die Route des Calypso"), deck: FEATURES.calypso.deck },
   };
   const THEO = ["schechner", "aching", "kinser", "bernstein", "bakhtin"];
-  const THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
   const LINES = [
     { key: "music", title: T("Música y sonido", "Music and sound", "Musik und Klang"),
       desc: T("Qué suena en el carnaval, quién lo decide y qué dice esa música de quienes la celebran.", "What sounds at carnival, who decides it and what that music says about those who celebrate it.", "Was im Karneval erklingt, wer darüber entscheidet und was diese Musik über die Feiernden sagt."),
@@ -871,7 +949,7 @@ function Research() {
       texts: [], body: FEATURES.samba.deck, figs: ["csec"] },
     { key: "theory", title: T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie"),
       desc: T("Cómo se ha pensado el carnaval: de Bajtín a sus críticos, explicados paso a paso y puestos en relación.", "How carnival has been thought about: from Bakhtin to his critics, explained step by step and brought into relation.", "Wie der Karneval gedacht wurde: von Bachtin bis zu seinen Kritikern, Schritt für Schritt erklärt und in Beziehung gesetzt."),
-      texts: THEO, figs: ["tgraph", "biblio"] },
+      texts: THEO, figs: [] },
   ];
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
@@ -882,12 +960,6 @@ function Research() {
     graph: () => ({ href: "constelacion.html", st: "on", t: T("Constelación del carnaval", "Carnival Constellation", "Karnevalskonstellation"),
       cap: T(EL.length + " elementos · " + nRel + " relaciones · " + nCarnEl + " carnavales", EL.length + " elements · " + nRel + " links · " + nCarnEl + " carnivals", EL.length + " Elemente · " + nRel + " Relationen · " + nCarnEl + " Karnevale"),
       viz: <div className="rv-dots sm">{elSorted.map(e => <i key={e.id} style={{ background: (ETY[e.tipo] || {}).color }}></i>)}</div> }),
-    tgraph: () => ({ href: "grafo-teorias.html", st: "on", t: T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien"),
-      cap: T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
-      viz: <svg className="rv-map" viewBox="0 0 300 100" aria-hidden="true">{THC.map((c, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / THC.length, x = 150 + 110 * Math.cos(a) * 0.9, y = 52 + 40 * Math.sin(a); return <g key={c}><line x1="150" y1="52" x2={x} y2={y} /><circle cx={x} cy={y} r="9" fill={c} /></g>; })}<circle cx="150" cy="52" r="5" fill="var(--ink)" /></svg> }),
-    biblio: () => ({ href: "biblioteca.html", st: "on", t: T("Biblioteca del carnaval", "Carnival Library", "Karnevalsbibliothek"),
-      cap: T(THEO.length + " fuentes · citas literales", THEO.length + " sources · verbatim quotations", THEO.length + " Quellen · wörtliche Zitate"),
-      viz: <svg className="rv-map" viewBox="0 0 300 100" aria-hidden="true">{THC.map((c, i) => <rect key={c} x={70 + i * 34} y={18 + (i % 3) * 8} width="26" height={82 - (i % 3) * 8} fill={c} />)}<line x1="40" y1="100" x2="260" y2="100" /></svg> }),
     csec: () => ({ href: "samba-enredo-corpus.html", st: "wip", t: T("Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)", "Samba-Enredo Corpus (SEC)"),
       cap: T("Esquema de metadatos · en construcción", "Metadata schema · in progress", "Metadatenschema · im Aufbau"),
       viz: <pre className="rv-code">{"samba_enredo {\n  escola    · ano\n  categoria · posicao\n  nota      · bairro\n  letra     → interno\n}"}</pre> }),
@@ -899,7 +971,7 @@ function Research() {
     <section id="research" className="section rv">
       <div className="shell">
         <div className="sec-head">
-          <div className="num">§ 05</div>
+          <div className="num">§ 06</div>
           <h2 className="title">{T("Taller", "Workshop", "Werkstatt")}<span className="sec-sub" style={SUB}>{T("de investigación y creación", "for research & creation", "für Forschung & Kreation")}</span></h2>
           <a className="rs-finder ec-btn" href="workshop.html">{T("Buscador de proyectos →", "Project finder →", "Projektsuche →")}</a>
         </div>
@@ -934,9 +1006,9 @@ function Research() {
                   <h3>{L.title}</h3>
                   <p>{L.desc}</p>
                   <span className="rv-line-c">{T(
-                    (L.texts.length ? L.texts.length + (L.texts.length === 1 ? " texto" : " textos") + " · " : "") + figs.length + (figs.length === 1 ? " proyecto" : " proyectos"),
-                    (L.texts.length ? L.texts.length + (L.texts.length === 1 ? " text" : " texts") + " · " : "") + figs.length + (figs.length === 1 ? " project" : " projects"),
-                    (L.texts.length ? L.texts.length + (L.texts.length === 1 ? " Text" : " Texte") + " · " : "") + figs.length + (figs.length === 1 ? " Projekt" : " Projekte"))}</span>
+                    [L.texts.length ? L.texts.length + (L.texts.length === 1 ? " texto" : " textos") : "", figs.length ? figs.length + (figs.length === 1 ? " proyecto" : " proyectos") : ""].filter(Boolean).join(" · "),
+                    [L.texts.length ? L.texts.length + (L.texts.length === 1 ? " text" : " texts") : "", figs.length ? figs.length + (figs.length === 1 ? " project" : " projects") : ""].filter(Boolean).join(" · "),
+                    [L.texts.length ? L.texts.length + (L.texts.length === 1 ? " Text" : " Texte") : "", figs.length ? figs.length + (figs.length === 1 ? " Projekt" : " Projekte") : ""].filter(Boolean).join(" · "))}</span>
                   <span className="rv-line-peek" aria-hidden="true">{L.texts.slice(0, 6).map(k => <img key={k} src={TX[k].img} alt="" loading="lazy" />)}</span>
                   <span className="rv-line-tg" aria-hidden="true"></span>
                 </button>
@@ -985,7 +1057,7 @@ function News() {
     <section id="news" className="section news-sec">
       <div className="shell">
         <div className="sec-head">
-          <div className="num">§ 06</div>
+          <div className="num">§ 07</div>
           <h2 className="title">{T("Noticias y convocatorias", "News & Calls", "News & Calls")}</h2>
         </div>
         <p className="sec-intro">{T(
@@ -1044,6 +1116,7 @@ function Footer() {
             <li><a href="#timeline">{T("El Carnaval", "The Carnival", "Der Karneval")}</a></li>
             <li><a href="#world">{T("Atlas", "Atlas", "Atlas")}</a></li>
             <li><a href="archive.html">{T("Archivo", "Archive", "Archiv")}</a></li>
+            <li><a href="biblioteca.html">{T("Biblioteca", "Library", "Bibliothek")}</a></li>
           </ul>
         </div>
         <div className="col">
@@ -1080,5 +1153,6 @@ window.World = World;
 window.Archive = Archive;
 window.Timeline = Timeline;
 window.Research = Research;
+window.Library = Library;
 window.News = News;
 window.Footer = Footer;

@@ -1125,7 +1125,9 @@ img.ae-ph{position:static!important;inset:auto!important;max-width:none!importan
 .nav.is-open .nav-toggle span:nth-child(2){opacity:0}
 .nav.is-open .nav-toggle span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
 .nav-links-cta{display:none}
-@media(max-width:980px){
+@media(max-width:1120px){
+.nav:has(.nav-toggle) .nav-links{display:none}
+.nav:has(.nav-toggle) .row{grid-template-columns:auto auto;justify-content:space-between}
 .nav-toggle{display:inline-flex}
 .nav .row{position:relative}
 .nav.is-open .nav-links{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:100%;left:calc(var(--gutter) * -1);right:calc(var(--gutter) * -1);background:var(--canvas);border-bottom:1px solid var(--rule);box-shadow:0 18px 30px -18px rgba(0,0,0,.25);padding:8px var(--gutter) 20px;max-height:calc(100svh - 100px);overflow-y:auto}
@@ -1499,3 +1501,45 @@ img.ae-ph{position:static!important;inset:auto!important;max-width:none!importan
 .cv-carn:hover,.cv-carn:focus-visible{background:var(--ink);color:var(--canvas)}
 .cv-carn:hover .c,.cv-carn:focus-visible .c{color:inherit;opacity:.75}
 @media(max-width:640px){.cv-carns{grid-template-columns:1fr}}
+
+/* ----- § 05 Biblioteca (portada) ------------------------------------------ */
+.lb-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,2.4vw,32px);align-items:stretch}
+.lb-quote{--lc:var(--ink);margin:0;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,3.4vw,48px);background:var(--canvas-soft);border:1px solid var(--ink);border-left:8px solid var(--lc);box-shadow:5px 5px 0 color-mix(in srgb,var(--ink) 10%,transparent)}
+.lb-k{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-text)}
+.lb-quote blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);line-height:1.25;text-wrap:pretty;flex:1}
+.lb-quote figcaption{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);line-height:1.6}
+.lb-quote figcaption b{color:var(--ink);font-weight:500}.lb-quote figcaption i{text-transform:none;letter-spacing:0;font-family:var(--serif);font-size:.95rem}
+.lb-act{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.lb-btn{all:unset;cursor:pointer;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--ink);border-radius:999px;transition:background .2s,color .2s}
+.lb-btn:hover{background:var(--ink);color:var(--canvas)}.lb-btn:focus-visible{outline:2px solid var(--pink-text);outline-offset:3px}
+.lb-lnk{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid currentColor}
+.lb-side{display:grid;gap:clamp(18px,2.4vw,32px)}
+.lb-card{display:flex;flex-direction:column;gap:12px;padding:18px 20px;border:1px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;box-shadow:3px 3px 0 color-mix(in srgb,var(--ink) 10%,transparent);transition:box-shadow .2s,transform .2s}
+.lb-card:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--pink);color:var(--ink)}
+.lb-card-hd{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-size:1.15rem}
+.lb-shelf{height:110px;display:flex;align-items:flex-end;justify-content:center;gap:8px;border-bottom:2px solid var(--ink)}
+.lb-shelf i{width:34px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;border-radius:2px 2px 0 0}
+.lb-shelf i span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--mono);font-style:normal;font-size:.62rem;letter-spacing:.12em;color:#fff}
+.lb-graph{display:block;width:100%;height:auto;max-height:120px}.lb-graph line{stroke:color-mix(in srgb,var(--ink) 25%,transparent);stroke-width:1}
+.lb-cap{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+@media(max-width:900px){.lb-grid{grid-template-columns:1fr}}
+#carnival .pillar:nth-child(5){--pc:var(--green)}
+#carnival .pillars{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1300px){#carnival .pillars{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1100px){#carnival .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#carnival .pillars{grid-template-columns:1fr}}
+/* § 05 Biblioteca: tela de encuadernación verde, con la cita como ficha de préstamo pegada */
+#library.lb{--cloth:#1f3a2e;--thread:rgba(241,233,214,.045);--gilt:#c9a24a;position:relative;color:var(--canvas);background-color:var(--cloth);background-image:repeating-linear-gradient(0deg,var(--thread) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px),radial-gradient(ellipse at 50% 0%,rgba(241,233,214,.07),transparent 65%);border-block:1px solid #142820;box-shadow:inset 0 -3px 0 var(--cloth),inset 0 -4px 0 var(--gilt),inset 0 -7px 0 var(--cloth),inset 0 -8px 0 var(--gilt)}
+#library .sec-head{border-color:rgba(201,162,74,.55)}
+#library .sec-head .num{color:var(--gilt)}
+#library .sec-head .title{color:var(--canvas)}
+#library .sec-head .title .sec-sub{color:var(--pink)!important}
+#library .sec-head .ec-btn:hover{background:var(--canvas);border-color:var(--canvas);color:var(--ink)}
+#library .sec-intro{color:rgba(241,233,214,.75)}#library .sec-intro b{color:var(--canvas)}
+#library .lb-quote{color:var(--ink);background-color:#f8f3e6;background-image:repeating-linear-gradient(to bottom,transparent 0 31px,rgba(63,124,192,.16) 31px 32px);background-position:0 18px;border:0;border-left:8px solid var(--lc);box-shadow:0 1px 0 rgba(0,0,0,.2),6px 8px 0 rgba(0,0,0,.22);transform:rotate(-.35deg)}
+#library .lb-card{border:0;background:#f8f3e6;box-shadow:0 1px 0 rgba(0,0,0,.2),4px 6px 0 rgba(0,0,0,.22)}
+#library .lb-card:hover{box-shadow:0 1px 0 rgba(0,0,0,.2),6px 8px 0 var(--pink)}
+@media(prefers-reduced-motion:reduce){#library .lb-quote{transform:none}}
+/* Menú con siete apartados: más compacto entre el móvil y el escritorio ancho */
+.nav-links a{white-space:nowrap}
+@media(min-width:981px) and (max-width:1280px){.nav-links{gap:15px;letter-spacing:.08em;font-size:.66rem}}
