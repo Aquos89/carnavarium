@@ -2762,6 +2762,46 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    schechner: {
+      href: "theory-schechner.html",
+      img: "images/thumbs/schechner-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval después de Bajtín según Schechner", "Carnival after Bakhtin according to Schechner", "Der Karneval nach Bachtin laut Schechner"),
+      deck: T("Si el pueblo se cree soberano, ¿contra quién se hace el carnaval? Bajtín, puesto a prueba en Trinidad.", "If the people believe they are sovereign, against whom is carnival staged? Bakhtin, put to the test in Trinidad.", "Wenn sich das Volk für souverän hält, gegen wen richtet sich der Karneval? Bachtin auf dem Prüfstand in Trinidad.")
+    },
+    aching: {
+      href: "theory-aching.html",
+      img: "images/thumbs/aching-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval caribeño según Aching", "Caribbean carnival according to Aching", "Der karibische Karneval nach Aching"),
+      deck: T("Una máscara para ser visto: el carnaval de Trinidad, Cuba y Martinica entre quien mira y quien no ve.", "A mask to be seen: the carnival of Trinidad, Cuba and Martinique between those who look and those who do not see.", "Eine Maske, um gesehen zu werden: der Karneval von Trinidad, Kuba und Martinique zwischen denen, die schauen, und denen, die nicht sehen.")
+    },
+    kinser: {
+      href: "theory-kinser.html",
+      img: "images/thumbs/kinser-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval de Rabelais según Kinser", "Rabelais’s carnival according to Kinser", "Rabelais’ Karneval nach Kinser"),
+      deck: T("Cuaresma, salchichas y comentaristas: cómo cambia el sentido de una fiesta escrita.", "Lent, sausages and commentators: how the meaning of a written feast changes.", "Fastenzeit, Würste und Kommentatoren: wie sich der Sinn eines geschriebenen Festes wandelt.")
+    },
+    bernstein: {
+      href: "theory-bernstein.html",
+      img: "images/thumbs/bernstein-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval amargo según Bernstein", "The bitter carnival according to Bernstein", "Der bittere Karneval nach Bernstein"),
+      deck: T("Resentimiento, saturnales y héroes abyectos: el lado oscuro de la fiesta.", "Ressentiment, saturnalia and abject heroes: the dark side of the feast.", "Ressentiment, Saturnalien und abjekte Helden: die dunkle Seite des Festes.")
+    },
+    bakhtin: {
+      href: "theory-bakhtin.html",
+      img: "images/thumbs/bakhtin-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval según Bajtín", "Carnival according to Bakhtin", "Der Karneval nach Bachtin"),
+      deck: T("La segunda vida del pueblo, el mundo al revés y el realismo grotesco.", "The people’s second life, the world upside down and grotesque realism.", "Das zweite Leben des Volkes, die verkehrte Welt und der groteske Realismus.")
+    },
     calypso: {
       href: FEATURES.calypso.href,
       img: FEATURES.calypso.img,
@@ -2771,6 +2811,8 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
+  var THEO = ["schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -2790,6 +2832,12 @@ function Research() {
     texts: [],
     body: FEATURES.samba.deck,
     figs: ["csec"]
+  }, {
+    key: "theory",
+    title: T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie"),
+    desc: T("Cómo se ha pensado el carnaval: de Bajtín a sus críticos, explicados paso a paso y puestos en relación.", "How carnival has been thought about: from Bakhtin to his critics, explained step by step and brought into relation.", "Wie der Karneval gedacht wurde: von Bachtin bis zu seinen Kritikern, Schritt für Schritt erklärt und in Beziehung gesetzt."),
+    texts: THEO,
+    figs: ["tgraph", "biblio"]
   }];
   var _useState25 = useState({
       music: true
@@ -2860,6 +2908,68 @@ function Research() {
               background: (ETY[e.tipo] || {}).color
             }
           });
+        }))
+      };
+    },
+    tgraph: function tgraph() {
+      return {
+        href: "grafo-teorias.html",
+        st: "on",
+        t: T("Grafo de las teorías", "Carnival theories graph", "Graph der Karnevalstheorien"),
+        cap: T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
+        viz: /*#__PURE__*/React.createElement("svg", {
+          className: "rv-map",
+          viewBox: "0 0 300 100",
+          "aria-hidden": "true"
+        }, THC.map(function (c, i) {
+          var a = -Math.PI / 2 + i * 2 * Math.PI / THC.length,
+            x = 150 + 110 * Math.cos(a) * 0.9,
+            y = 52 + 40 * Math.sin(a);
+          return /*#__PURE__*/React.createElement("g", {
+            key: c
+          }, /*#__PURE__*/React.createElement("line", {
+            x1: "150",
+            y1: "52",
+            x2: x,
+            y2: y
+          }), /*#__PURE__*/React.createElement("circle", {
+            cx: x,
+            cy: y,
+            r: "9",
+            fill: c
+          }));
+        }), /*#__PURE__*/React.createElement("circle", {
+          cx: "150",
+          cy: "52",
+          r: "5",
+          fill: "var(--ink)"
+        }))
+      };
+    },
+    biblio: function biblio() {
+      return {
+        href: "biblioteca.html",
+        st: "on",
+        t: T("Biblioteca del carnaval", "Carnival Library", "Karnevalsbibliothek"),
+        cap: T(THEO.length + " fuentes · citas literales", THEO.length + " sources · verbatim quotations", THEO.length + " Quellen · wörtliche Zitate"),
+        viz: /*#__PURE__*/React.createElement("svg", {
+          className: "rv-map",
+          viewBox: "0 0 300 100",
+          "aria-hidden": "true"
+        }, THC.map(function (c, i) {
+          return /*#__PURE__*/React.createElement("rect", {
+            key: c,
+            x: 70 + i * 34,
+            y: 18 + i % 3 * 8,
+            width: "26",
+            height: 82 - i % 3 * 8,
+            fill: c
+          });
+        }), /*#__PURE__*/React.createElement("line", {
+          x1: "40",
+          y1: "100",
+          x2: "260",
+          y2: "100"
         }))
       };
     },
