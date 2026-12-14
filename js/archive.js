@@ -278,7 +278,7 @@ var UI = {
   sections: tr("Secciones", "Sections", "Rubriken"),
   contact: tr("Contacto", "Contact", "Kontakt"),
   dh: tr("Un proyecto de humanidades digitales", "A Digital Humanities Project", "Ein Digital-Humanities-Projekt"),
-  me: tr("El proyecto y yo", "Project & Me", "Projekt und ich")
+  me: tr("El proyecto", "The Project", "Das Projekt")
 };
 function ArchivePage() {
   var _useState = useState(getLang),

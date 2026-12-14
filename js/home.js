@@ -1484,6 +1484,13 @@ function HeroHeadline() {
   }, stack("l3"))));
 }
 function Hero() {
+  /* Cifras del inicio: carnavales y regiones salen de js/carnavales.js; las publicaciones son los textos del Taller (TX en Research) */
+  var CD = window.CARNAVALES || [];
+  var nCarn = CD.length || 57,
+    nReg = new Set(CD.map(function (c) {
+      return c.region && c.region.es;
+    }).filter(Boolean)).size || 10,
+    nPubs = 11;
   return /*#__PURE__*/React.createElement("section", {
     className: "hero"
   }, /*#__PURE__*/React.createElement("div", {
@@ -1504,19 +1511,19 @@ function Hero() {
     className: "stat"
   }, /*#__PURE__*/React.createElement("span", {
     className: "num"
-  }, "57"), /*#__PURE__*/React.createElement("span", {
+  }, nCarn), /*#__PURE__*/React.createElement("span", {
     className: "lab"
   }, T("Carnavales en el atlas", "Carnivals in the Atlas", "Karnevale im Atlas"))), /*#__PURE__*/React.createElement("div", {
     className: "stat"
   }, /*#__PURE__*/React.createElement("span", {
     className: "num"
-  }, "10"), /*#__PURE__*/React.createElement("span", {
+  }, nReg), /*#__PURE__*/React.createElement("span", {
     className: "lab"
   }, T("Regiones culturales", "Cultural Regions", "Kulturregionen"))), /*#__PURE__*/React.createElement("div", {
     className: "stat"
   }, /*#__PURE__*/React.createElement("span", {
     className: "num"
-  }, "6"), /*#__PURE__*/React.createElement("span", {
+  }, nPubs), /*#__PURE__*/React.createElement("span", {
     className: "lab"
   }, T("Publicaciones", "Publications", "Publikationen"))), /*#__PURE__*/React.createElement("div", {
     className: "stat"
@@ -1538,31 +1545,11 @@ function ProjectSection() {
     className: "num"
   }, "\xA7 01"), /*#__PURE__*/React.createElement("h2", {
     className: "title"
-  }, T("El proyecto y yo", "The Project & Me", "Das Projekt und ich"))), /*#__PURE__*/React.createElement("div", {
+  }, T("El proyecto", "The Project", "Das Projekt"))), /*#__PURE__*/React.createElement("div", {
     className: "project"
   }, /*#__PURE__*/React.createElement("div", {
     className: "text"
-  }, /*#__PURE__*/React.createElement("p", null, T(/*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium funciona a la vez como ", /*#__PURE__*/React.createElement("em", null, "archivo, revista y laboratorio digital"), ": re\xFAne la historia y la teor\xEDa del carnaval, sus manifestaciones en el mundo y los congresos, iniciativas estatales y proyectos privados que se ocupan de esta pr\xE1ctica."), /*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium acts at once as ", /*#__PURE__*/React.createElement("em", null, "archive, magazine and digital laboratory"), ", gathering the history and theory of carnival, its global manifestations, and the conferences, state initiatives and private projects that engage with this practice."), /*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium ist zugleich ", /*#__PURE__*/React.createElement("em", null, "Archiv, Magazin und digitales Labor"), ": Es versammelt Geschichte und Theorie des Karnevals, seine weltweiten Erscheinungsformen sowie Tagungen, staatliche Initiativen und private Projekte, die sich mit dieser Praxis befassen."))), /*#__PURE__*/React.createElement("p", null, T("Abre espacio al trabajo creativo —ensayo, periodismo cultural, arte y literatura— junto a la investigación desde la etnomusicología, la antropología, la ciencia política, los estudios de género y el análisis cultural comparado. Se está construyendo un corpus y, con él, nuevas herramientas de humanidades digitales.", "It opens space for creative work — essays, cultural journalism, art and literature — alongside research from ethnomusicology, anthropology, political science, gender studies and comparative cultural analysis. A corpus is being built, and with it, new digital humanities tools.", "Es öffnet Raum für kreative Arbeit – Essays, Kulturjournalismus, Kunst und Literatur – neben Forschung aus Musikethnologie, Anthropologie, Politikwissenschaft, Gender Studies und vergleichender Kulturanalyse. Ein Korpus entsteht und mit ihm neue Werkzeuge der Digital Humanities."))), /*#__PURE__*/React.createElement("div", {
-    className: "card"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "portrait"
-  }, /*#__PURE__*/React.createElement("img", {
-    loading: "lazy",
-    decoding: "async",
-    src: "images/thumbs/oscar-aquite.webp",
-    alt: "Oscar Aquite Pe\xF1a"
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "name"
-  }, /*#__PURE__*/React.createElement("a", {
-    href: "author-oscar-aquite.html"
-  }, "Oscar Aquite")), /*#__PURE__*/React.createElement("div", {
-    className: "role"
-  }, T("Fundador · Humanista digital", "Founder · Digital Humanist", "Gründer · Digital Humanist")), /*#__PURE__*/React.createElement("p", {
-    className: "blurb"
-  }, T("Investigador de las culturas del carnaval y de sus expresiones musicales y sociales. Master of Arts en Humanidades Digitales — Universität Regensburg (Alemania). Master of Arts en Etnomusicología — Universität Würzburg (Alemania). Maestría en Estudios Interdisciplinarios sobre Desarrollo — Universidad de los Andes (Bogotá, Colombia).", "Researcher of carnival cultures and their musical and social expressions. Master of Arts, Digital Humanities — Universität Regensburg (Germany). Master of Arts, Ethnomusicology — Universität Würzburg (Germany). Master of Arts, Interdisciplinary Development Studies — Universidad de los Andes (Bogotá, Colombia).", "Forscher zu Karnevalskulturen und ihren musikalischen und gesellschaftlichen Ausdrucksformen. Master of Arts, Digital Humanities — Universität Regensburg. Master of Arts, Musikethnologie — Universität Würzburg. Master of Arts, Interdisziplinäre Entwicklungsstudien — Universidad de los Andes (Bogotá, Kolumbien).")), /*#__PURE__*/React.createElement("a", {
-    className: "pf-more",
-    href: "author-oscar-aquite.html"
-  }, T("Ver perfil →", "View profile →", "Profil ansehen →"))))));
+  }, /*#__PURE__*/React.createElement("p", null, T(/*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium funciona a la vez como ", /*#__PURE__*/React.createElement("em", null, "archivo, revista y laboratorio digital"), ": re\xFAne la historia y la teor\xEDa del carnaval, sus manifestaciones en el mundo y los congresos, iniciativas estatales y proyectos privados que se ocupan de esta pr\xE1ctica."), /*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium acts at once as ", /*#__PURE__*/React.createElement("em", null, "archive, magazine and digital laboratory"), ", gathering the history and theory of carnival, its global manifestations, and the conferences, state initiatives and private projects that engage with this practice."), /*#__PURE__*/React.createElement(React.Fragment, null, "Carnavarium ist zugleich ", /*#__PURE__*/React.createElement("em", null, "Archiv, Magazin und digitales Labor"), ": Es versammelt Geschichte und Theorie des Karnevals, seine weltweiten Erscheinungsformen sowie Tagungen, staatliche Initiativen und private Projekte, die sich mit dieser Praxis befassen."))), /*#__PURE__*/React.createElement("p", null, T("Abre espacio al trabajo creativo —ensayo, periodismo cultural, arte y literatura— junto a la investigación desde la etnomusicología, la antropología, la ciencia política, los estudios de género y el análisis cultural comparado. Se está construyendo un corpus y, con él, nuevas herramientas de humanidades digitales.", "It opens space for creative work — essays, cultural journalism, art and literature — alongside research from ethnomusicology, anthropology, political science, gender studies and comparative cultural analysis. A corpus is being built, and with it, new digital humanities tools.", "Es öffnet Raum für kreative Arbeit – Essays, Kulturjournalismus, Kunst und Literatur – neben Forschung aus Musikethnologie, Anthropologie, Politikwissenschaft, Gender Studies und vergleichender Kulturanalyse. Ein Korpus entsteht und mit ihm neue Werkzeuge der Digital Humanities."))))));
 }
 function Pillars() {
   var data = [{
@@ -3376,7 +3363,7 @@ var NEWS = [{
   day: "7",
   month: T("nov 2026", "Nov 2026", "Nov. 2026"),
   date: T("Publicado el 8 nov 2026", "Posted 8 Nov 2026", "Veröffentlicht am 8. Nov. 2026"),
-  title: T("Oscar Aquite y Carnavarium en el workshop «Kultursensible Musikvermittlung», con la ponencia y actividad práctica «Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik»", "Oscar Aquite and Carnavarium at the workshop “Kultursensible Musikvermittlung”, with the talk and hands-on activity “Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik”", "Oscar Aquite und Carnavarium beim Workshop „Kultursensible Musikvermittlung“ mit Vortrag und Praxisübung „Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik“"),
+  title: T("Carnavarium en el workshop «Kultursensible Musikvermittlung», con la ponencia y actividad práctica «Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik»", "Carnavarium at the workshop “Kultursensible Musikvermittlung”, with the talk and hands-on activity “Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik”", "Carnavarium beim Workshop „Kultursensible Musikvermittlung“ mit Vortrag und Praxisübung „Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik“"),
   "short": T("Carnavarium en el workshop «Kultursensible Musikvermittlung» · 7 nov", "Carnavarium at the workshop “Kultursensible Musikvermittlung” · 7 Nov", "Carnavarium beim Workshop „Kultursensible Musikvermittlung“ · 7. Nov."),
   tag: T("Workshop", "Workshop", "Workshop")
 }];
@@ -3476,7 +3463,7 @@ function Footer() {
     className: "col"
   }, /*#__PURE__*/React.createElement("h5", null, T("Secciones", "Sections", "Rubriken")), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "#project"
-  }, T("El proyecto y yo", "Project & Me", "Projekt und ich"))), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+  }, T("El proyecto", "The Project", "Das Projekt"))), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "#timeline"
   }, T("El Carnaval", "The Carnival", "Der Karneval"))), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "#world"
