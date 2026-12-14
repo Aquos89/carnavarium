@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="images/favicon-180.png" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/styles.css?v=68">
+<link rel="stylesheet" href="css/styles.css?v=69">
 <style>
 a{color:inherit}a:hover{color:var(--pink-text)}
 .legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
@@ -103,13 +103,15 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-legend .ring{background:none;border:2px solid var(--canvas)}
 .gr-legend .dash{width:18px;height:0;border-radius:0;border-top:1px dashed rgba(241,233,214,.6)}
 @media(max-width:900px){.gr-stage{grid-template-columns:1fr}.gr-svg{height:64vh;min-height:380px}.gr-panel{border-left:0;border-top:1px solid rgba(241,233,214,.14);max-height:none;min-height:0}.gr-hint{display:none}.gr-row .k{min-width:0;width:100%}}
+@media(min-width:821px){.gr-head>.lb-rooms{grid-column:2;grid-row:1;justify-self:end;align-self:start;margin:0}.gr-head>div:not(.gr-nums){grid-column:1;grid-row:1/span 2}.gr-nums{grid-column:2;grid-row:2}}
+@media(max-width:820px){.lb-rooms{margin-bottom:4px;justify-self:start}}
 </style>
 </head>
 <body>
 <nav class="legal-nav">
 <div class="shell row">
 <a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
-<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html" class="is-current" aria-current="page"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html" class="is-current" aria-current="page"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="biblioteca.html"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a><a href="workshop.html"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
 <div class="nav-right">
 <div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
 </div>
@@ -118,8 +120,9 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 
 <main>
 <header class="shell gr-head">
+<nav class="lb-rooms" aria-label="Atlas"><a href="atlas.html"><svg viewBox="0 0 16 14" width="16" height="14" aria-hidden="true"><path d="M1 3l4-2 6 2 4-2v10l-4 2-6-2-4 2z" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linejoin="round"/><path d="M5 1v10M11 3v10" stroke="currentColor" stroke-width="1.2"/></svg><span data-l="es">Mapa de carnavales</span><span data-l="en">Map of carnivals</span><span data-l="de">Karte der Karnevale</span></a><a href="constelacion.html" aria-current="page"><svg viewBox="0 0 16 14" width="16" height="14" aria-hidden="true"><path d="M2 11 6 4l5 3 3-5" stroke="currentColor" stroke-width="1" fill="none"/><circle cx="2" cy="11" r="1.6" fill="currentColor"/><circle cx="6" cy="4" r="1.6" fill="currentColor"/><circle cx="11" cy="7" r="1.6" fill="currentColor"/><circle cx="14" cy="2" r="1.6" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/></svg><span data-l="es">Constelación de elementos</span><span data-l="en">Constellation of elements</span><span data-l="de">Konstellation der Elemente</span></a></nav>
 <div>
-<div class="gr-tag"><b><span data-l="es">Laboratorio</span><span data-l="en">Lab</span><span data-l="de">Labor</span></b><span data-l="es">Datos enlazados · en línea</span><span data-l="en">Linked data · live</span><span data-l="de">Verknüpfte Daten · online</span></div>
+<div class="gr-tag"><b><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></b><span data-l="es">Datos enlazados · en línea</span><span data-l="en">Linked data · live</span><span data-l="de">Verknüpfte Daten · online</span></div>
 <h1><span data-l="es">Constelación del carnaval</span><span data-l="en">Carnival Constellation</span><span data-l="de">Karnevalskonstellation</span></h1>
 <p class="gr-intro"><span data-l="es">Todas las danzas, ritmos, personajes, agrupaciones, lugares y objetos registrados en Carnavarium, y cómo se conectan entre sí y con sus carnavales. La constelación se construye a partir de las fichas de elementos, así que crece cada vez que se crea una nueva.</span><span data-l="en">Every dance, rhythm, character, group, place and object recorded in Carnavarium, and how they connect to each other and to their carnivals. The constellation is built from the element records, so it grows every time a new one is created.</span><span data-l="de">Alle in Carnavarium erfassten Tänze, Rhythmen, Figuren, Gruppen, Orte und Objekte – und wie sie miteinander und mit ihren Karnevalen verbunden sind. Die Konstellation entsteht aus den Element-Steckbriefen und wächst mit jedem neuen Eintrag.</span></p>
 </div>
@@ -161,6 +164,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
 <li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
 <li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
+<li><a href="biblioteca.html"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a></li>
 </ul>
 </div>
 <div class="col">
@@ -343,6 +347,6 @@ drawFilters();build();set(L(),false);panel();
 var start=params.get("e");if(start&&byId[start])setTimeout(function(){goTo(start)},1400);
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(build,200)});
 })()</script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=8" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=9" defer></script>
 </body>
 </html>

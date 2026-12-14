@@ -62,6 +62,7 @@ function App() {
       <window.Timeline />
       <window.World />
       <window.Archive />
+      <window.Library />
       <window.Research />
       <window.News />
       <window.Footer />

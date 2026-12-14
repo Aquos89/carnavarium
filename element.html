@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="images/favicon-180.png" />
 <script>(function(){var L=["es","en","de"],q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("carnavarium-lang")}catch(e){}var l=L.indexOf(q)>-1?q:L.indexOf(s)>-1?s:"en";document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l})()</script>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/styles.css?v=5">
+<link rel="stylesheet" href="css/styles.css?v=6">
 <style>
 a{color:inherit}a:hover{color:var(--pink-text)}
 .legal-nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--rule)}
@@ -79,7 +79,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <nav class="legal-nav">
 <div class="shell row">
 <a class="wordmark" href="index.html"><img src="images/logo-mark.png" alt="" aria-hidden="true" class="logo-mark" /><span>carnavarium</span></a>
-<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html" class="is-current" aria-current="page"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="workshop.html"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
+<div class="nav-links"><a href="index.html#project"><span data-l="es">Proyecto</span><span data-l="en">Project</span><span data-l="de">Projekt</span></a><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a><a href="atlas.html" class="is-current" aria-current="page"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a><a href="biblioteca.html"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a><a href="workshop.html"><span data-l="es">Taller</span><span data-l="en">Workshop</span><span data-l="de">Werkstatt</span></a><a href="index.html#news"><span data-l="es">Noticias</span><span data-l="en">News</span><span data-l="de">News</span></a></div>
 <div class="nav-right">
 <div class="lang-sw" role="group" aria-label="Idioma / Language / Sprache"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button><button type="button" data-set="de">DE</button></div>
 </div>
@@ -102,6 +102,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <li><a href="the-carnival.html"><span data-l="es">El Carnaval</span><span data-l="en">The Carnival</span><span data-l="de">Der Karneval</span></a></li>
 <li><a href="index.html#world"><span data-l="es">Atlas</span><span data-l="en">Atlas</span><span data-l="de">Atlas</span></a></li>
 <li><a href="archive.html"><span data-l="es">Archivo</span><span data-l="en">Archive</span><span data-l="de">Archiv</span></a></li>
+<li><a href="biblioteca.html"><span data-l="es">Biblioteca</span><span data-l="en">Library</span><span data-l="de">Bibliothek</span></a></li>
 </ul>
 </div>
 <div class="col">
@@ -173,6 +174,6 @@ function set(l,save){document.documentElement.setAttribute("data-lang",l);docume
 [].forEach.call(document.querySelectorAll(".lang-sw button"),function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});
 set(L(),false);
 })()</script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=8" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=9" defer></script>
 </body>
 </html>
