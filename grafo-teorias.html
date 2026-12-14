@@ -119,7 +119,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .gr-panel .ty i{display:inline-block}
 .gr-panel .rh{display:flex;align-items:center;gap:8px}
 .gr-panel .rh .sw{width:8px;height:8px;border-radius:50%}
-.gr-panel p.qt{font-style:italic;margin:6px 0 8px}
+.gr-panel p.df{margin:6px 0 8px}
 .gr-panel a.rd{display:inline-block;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,233,214,.7);text-decoration:none;margin-bottom:4px}
 .gr-panel a.rd:hover{color:var(--pink)}
 .gr-panel .cv em{font-style:italic;text-transform:none;letter-spacing:.02em;font-family:var(--serif);font-size:.95rem}
@@ -208,7 +208,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </footer>
 
 
-<script src="js/conceptos-teoria.js?v=2"></script>
+<script src="js/conceptos-teoria.js?v=3"></script>
 <script src="vendor/d3.min.js"></script>
 <script>(function(){
 var LS=["es","en","de"],D=window.CONCEPTOS_TEORIA||{teorias:[],conceptos:[],relaciones:[],tipos:{}};
@@ -216,8 +216,6 @@ var TH=D.teorias,CP=D.conceptos,RL=D.relaciones,TY=D.tipos;
 function L(){return document.documentElement.getAttribute("data-lang")||"en"}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 function t(o){return LS.map(function(l){return '<span data-l="'+l+'">'+esc(o[l])+"</span>"}).join("")}
-var QM={es:["«","»"],en:["“","”"],de:["„","“"]};
-function tq(o){return LS.map(function(l){return '<span data-l="'+l+'">'+(o[l]||[]).map(function(x){return QM[l][0]+esc(x.replace(/^[«»“”„"]+|[«»“”„"]+$/g,""))+QM[l][1]}).join(" · ")+"</span>"}).join("")}
 
 /* ---- datos del grafo ---- */
 var thById={},cpById={};TH.forEach(function(x){thById[x.id]=x});CP.forEach(function(c){cpById[c.id]=c});
@@ -338,7 +336,7 @@ function panel(){
   [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});return}
  var c=d.c,shared=c.teorias.length>1;
  p.innerHTML='<div class="ty">'+dot(c)+t(shared?LBL.shared:LBL.concept)+' · '+c.teorias.map(function(x){return t(thById[x.teoria].autor)}).join(" · ")+'</div><h2>'+t(c.etiqueta)+'</h2>'+
-  c.teorias.map(function(x){var th=thById[x.teoria];return '<div class="rh"><i class="sw" style="background:'+th.color+'"></i>'+t(LBL.inT)+t(th.autor)+'</div><p class="qt">'+tq(x.texto)+'</p><a class="rd" href="'+x.href+'">'+t(LBL.read)+'</a>'}).join("")+
+  c.teorias.map(function(x){var th=thById[x.teoria];return '<div class="rh"><i class="sw" style="background:'+th.color+'"></i>'+t(LBL.inT)+t(th.autor)+'</div><p class="df">'+t(x.def)+'</p><a class="rd" href="'+x.href+'">'+t(LBL.read)+'</a>'}).join("")+
   relGroups(c.id).map(function(g){return '<div class="rh">'+t(g.lab)+'</div><div class="rl">'+g.items.map(function(o){return '<button type="button" data-go="'+o.c.id+'" title="">'+dot(o.c)+t(o.c.etiqueta)+' <span class="n">'+t(LBL.per)+t(thById[o.th].autor)+'</span></button>'}).join("")+'</div>'}).join("")+legend();
  [].forEach.call(p.querySelectorAll("[data-go]"),function(b){b.onclick=function(){goTo(b.dataset.go)}});
 }
