@@ -36,6 +36,8 @@
       t: { es: "Samba-Enredo Corpus (SEC)", en: "Samba-Enredo Corpus (SEC)", de: "Samba-Enredo Corpus (SEC)" }, kw: "sec rio de janeiro escolas letras lyrics liedtexte corpus korpus" },
     { href: "theory-bakhtin.html", img: "images/thumbs/bakhtin-card.webp", k: { es: "Teoría", en: "Theory", de: "Theorie" },
       t: { es: "El carnaval según Bajtín", en: "Carnival according to Bakhtin", de: "Der Karneval nach Bachtin" }, kw: "bajtin bajtín bakhtin bachtin rabelais teoria theory theorie carnavalesco carnivalesque karnevalesk grotesco grotesque groteske mundo al reves verkehrte welt risa laughter lachen" },
+    { href: "biblioteca.html", img: "images/thumbs/biblioteca.webp", k: { es: "Visualización", en: "Visualization", de: "Visualisierung" },
+      t: { es: "Biblioteca del carnaval", en: "Carnival Library", de: "Karnevalsbibliothek" }, kw: "biblioteca library bibliothek bibliografia bibliography bibliographie referencias references literatur citas quotes quotations zitate fichero bajtin bakhtin bachtin bernstein teoria theory theorie" },
     { href: "grafo-teorias.html", img: "images/thumbs/grafo-teorias.webp", k: { es: "Visualización", en: "Visualization", de: "Visualisierung" },
       t: { es: "Grafo de las teorías del carnaval", en: "Carnival Theories Graph", de: "Graph der Karnevalstheorien" }, kw: "grafo graph graph teorias theories theorien conceptos concepts begriffe bajtin bakhtin bachtin bernstein red netz datos enlazados linked data" },
     { href: "theory-bernstein.html", img: "images/thumbs/bernstein-card.webp", k: { es: "Teoría", en: "Theory", de: "Theorie" },
