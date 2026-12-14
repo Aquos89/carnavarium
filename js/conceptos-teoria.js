@@ -37,6 +37,24 @@ window.CONCEPTOS_TEORIA = {
       "obra": "Bitter Carnival: Ressentiment and the Abject Hero",
       "anio": 1992,
       "color": "#e2604c"
+    },
+    {
+      "id": "kinser",
+      "href": "theory-kinser.html",
+      "titulo": {
+        "es": "El carnaval de Rabelais según Kinser",
+        "en": "Rabelais’s carnival according to Kinser",
+        "de": "Rabelais’ Karneval nach Kinser"
+      },
+      "autor": {
+        "es": "Kinser",
+        "en": "Kinser",
+        "de": "Kinser"
+      },
+      "nombre": "Samuel Kinser",
+      "obra": "Rabelais’s Carnival: Text, Context, Metatext",
+      "anio": 1990,
+      "color": "#2a9d8f"
     }
   ],
   "tipos": {
@@ -388,6 +406,24 @@ window.CONCEPTOS_TEORIA = {
               "karnevalesken Prinzips"
             ]
           }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "texto": {
+            "es": [
+              "carnavalismo"
+            ],
+            "en": [
+              "carnivalism"
+            ],
+            "de": [
+              "Karnevalismus"
+            ]
+          }
         }
       ]
     },
@@ -500,6 +536,24 @@ window.CONCEPTOS_TEORIA = {
               "Ambivalenz"
             ]
           }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#quaresmeprenant",
+          "secciones": [
+            "quaresmeprenant"
+          ],
+          "texto": {
+            "es": [
+              "ambivalencia"
+            ],
+            "en": [
+              "ambivalence"
+            ],
+            "de": [
+              "Ambivalenz"
+            ]
+          }
         }
       ]
     },
@@ -544,6 +598,24 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#quaresmeprenant",
+          "secciones": [
+            "quaresmeprenant"
+          ],
+          "texto": {
+            "es": [
+              "inversiones sociales"
+            ],
+            "en": [
+              "social inversions"
+            ],
+            "de": [
+              "sozialen Umkehrungen"
             ]
           }
         }
@@ -600,6 +672,24 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "grotesken Realismus"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "texto": {
+            "es": [
+              "realismo grotesco"
+            ],
+            "en": [
+              "grotesque realism"
+            ],
+            "de": [
+              "grotesker Realismus"
             ]
           }
         }
@@ -684,6 +774,24 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Oben und unten"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#andouilles",
+          "secciones": [
+            "andouilles"
+          ],
+          "texto": {
+            "es": [
+              "el estómago instruye a la cabeza, lo bajo domina a lo alto"
+            ],
+            "en": [
+              "the stomach instructs the head, the low dominates the high"
+            ],
+            "de": [
+              "der Magen den Kopf belehrt, das Niedrige das Hohe beherrscht"
             ]
           }
         }
@@ -1414,6 +1522,606 @@ window.CONCEPTOS_TEORIA = {
           }
         }
       ]
+    },
+    {
+      "id": "quaresmeprenant",
+      "etiqueta": {
+        "es": "Quaresmeprenant",
+        "en": "Quaresmeprenant",
+        "de": "Quaresmeprenant"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#tapinos",
+          "secciones": [
+            "tapinos"
+          ],
+          "texto": {
+            "es": [
+              "Quaresmeprenant"
+            ],
+            "en": [
+              "Quaresmeprenant"
+            ],
+            "de": [
+              "Quaresmeprenant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-y-cuaresma",
+      "etiqueta": {
+        "es": "Carnaval y Cuaresma",
+        "en": "Carnival and Lent",
+        "de": "Karneval und Fastenzeit"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#tapinos",
+          "secciones": [
+            "tapinos"
+          ],
+          "texto": {
+            "es": [
+              "Carnaval"
+            ],
+            "en": [
+              "Carnival"
+            ],
+            "de": [
+              "Karneval"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "andouilles",
+      "etiqueta": {
+        "es": "Andouilles",
+        "en": "Andouilles",
+        "de": "Andouilles"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#tapinos",
+          "secciones": [
+            "tapinos"
+          ],
+          "texto": {
+            "es": [
+              "Andouilles"
+            ],
+            "en": [
+              "Andouilles"
+            ],
+            "de": [
+              "Andouilles"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "combate-carnaval-cuaresma",
+      "etiqueta": {
+        "es": "Combate de Carnaval y Cuaresma",
+        "en": "Combat of Carnival and Lent",
+        "de": "Kampf zwischen Karneval und Fastenzeit"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#combate",
+          "secciones": [
+            "combate"
+          ],
+          "texto": {
+            "es": [
+              "combate entre Carnaval y Cuaresma"
+            ],
+            "en": [
+              "combat between Carnival and Lent"
+            ],
+            "de": [
+              "Kampf zwischen Karneval und Fastenzeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "logica-inversiva",
+      "etiqueta": {
+        "es": "Lógica inversiva",
+        "en": "Inversive logic",
+        "de": "Logik der Umkehrung"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#quaresmeprenant",
+          "secciones": [
+            "quaresmeprenant",
+            "postura"
+          ],
+          "texto": {
+            "es": [
+              "lógica inversiva",
+              "Carnaval y Cuaresma son una pareja."
+            ],
+            "en": [
+              "inversive logic",
+              "Carnival and Lent are a pair."
+            ],
+            "de": [
+              "Logik der Umkehrung",
+              "Karneval und Fastenzeit sind ein Paar."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "antinatura",
+      "etiqueta": {
+        "es": "Antinaturaleza",
+        "en": "Anti-Nature",
+        "de": "Gegennatur"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#quaresmeprenant",
+          "secciones": [
+            "quaresmeprenant"
+          ],
+          "texto": {
+            "es": [
+              "Antiphysie, la Antinaturaleza"
+            ],
+            "en": [
+              "Antiphysie, Anti-Nature"
+            ],
+            "de": [
+              "Antiphysie, die Gegennatur"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sistemas-de-imagenes",
+      "etiqueta": {
+        "es": "Sistemas de imágenes",
+        "en": "Systems of images",
+        "de": "Bildsysteme"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#andouilles",
+          "secciones": [
+            "andouilles",
+            "bajtin"
+          ],
+          "texto": {
+            "es": [
+              "sistema de imágenes",
+              "sistemas de imágenes"
+            ],
+            "en": [
+              "system of images",
+              "systems of images"
+            ],
+            "de": [
+              "Bildsystem",
+              "Bildsysteme"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "idea-de-mardi-gras",
+      "etiqueta": {
+        "es": "La Idea de Mardi Gras",
+        "en": "The Idea of Mardi Gras",
+        "de": "Die Idee des Mardi Gras"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#andouilles",
+          "secciones": [
+            "andouilles"
+          ],
+          "texto": {
+            "es": [
+              "cerdo volador"
+            ],
+            "en": [
+              "flying pig"
+            ],
+            "de": [
+              "fliegendes Schwein"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contexto",
+      "etiqueta": {
+        "es": "Contexto",
+        "en": "Context",
+        "de": "Kontext"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contexto",
+          "secciones": [
+            "contexto"
+          ],
+          "texto": {
+            "es": [
+              "contexto"
+            ],
+            "en": [
+              "context"
+            ],
+            "de": [
+              "Kontext"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "intertextualidad",
+      "etiqueta": {
+        "es": "Intertextualidad",
+        "en": "Intertextuality",
+        "de": "Intertextualität"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contexto",
+          "secciones": [
+            "contexto"
+          ],
+          "texto": {
+            "es": [
+              "intertextualidad"
+            ],
+            "en": [
+              "intertextuality"
+            ],
+            "de": [
+              "Intertextualität"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "paratexto",
+      "etiqueta": {
+        "es": "Paratexto",
+        "en": "Paratext",
+        "de": "Paratext"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#paratexto",
+          "secciones": [
+            "paratexto"
+          ],
+          "texto": {
+            "es": [
+              "paratexto"
+            ],
+            "en": [
+              "paratext"
+            ],
+            "de": [
+              "Paratext"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "metatexto",
+      "etiqueta": {
+        "es": "Metatexto",
+        "en": "Metatext",
+        "de": "Metatext"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#normalizacion",
+          "secciones": [
+            "normalizacion"
+          ],
+          "texto": {
+            "es": [
+              "metatextos"
+            ],
+            "en": [
+              "metatexts"
+            ],
+            "de": [
+              "Metatexte"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "normalizacion",
+      "etiqueta": {
+        "es": "Normalización",
+        "en": "Normalisation",
+        "de": "Normalisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#normalizacion",
+          "secciones": [
+            "normalizacion"
+          ],
+          "texto": {
+            "es": [
+              "normalización"
+            ],
+            "en": [
+              "normalisation"
+            ],
+            "de": [
+              "Normalisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "percebes-y-residuos",
+      "etiqueta": {
+        "es": "Percebes y residuos",
+        "en": "Barnacles and residues",
+        "de": "Seepocken und Rückstände"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#percebes",
+          "secciones": [
+            "percebes"
+          ],
+          "texto": {
+            "es": [
+              "percebes"
+            ],
+            "en": [
+              "barnacles"
+            ],
+            "de": [
+              "Seepocken"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "catastrofe-contextual",
+      "etiqueta": {
+        "es": "Catástrofe contextual",
+        "en": "Contextual catastrophe",
+        "de": "Kontextuelle Katastrophe"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#percebes",
+          "secciones": [
+            "percebes"
+          ],
+          "texto": {
+            "es": [
+              "catástrofe contextual"
+            ],
+            "en": [
+              "Contextual catastrophe"
+            ],
+            "de": [
+              "kontextuelle Katastrophe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comunalismo",
+      "etiqueta": {
+        "es": "Comunalismo",
+        "en": "Communalism",
+        "de": "Kommunalismus"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contratexto",
+          "secciones": [
+            "contratexto",
+            "postura"
+          ],
+          "texto": {
+            "es": [
+              "comunalismo",
+              "La comunidad concreta antes que el pueblo abstracto."
+            ],
+            "en": [
+              "communalism",
+              "The concrete community before the abstract people."
+            ],
+            "de": [
+              "Kommunalismus",
+              "Die konkrete Gemeinschaft vor dem abstrakten Volk."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "convivialidad",
+      "etiqueta": {
+        "es": "Convivialidad",
+        "en": "Conviviality",
+        "de": "Geselligkeit"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contratexto",
+          "secciones": [
+            "contratexto"
+          ],
+          "texto": {
+            "es": [
+              "convivialidad"
+            ],
+            "en": [
+              "conviviality"
+            ],
+            "de": [
+              "Geselligkeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pantagruelismo",
+      "etiqueta": {
+        "es": "Pantagruelismo",
+        "en": "Pantagruelism",
+        "de": "Pantagruelismus"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contratexto",
+          "secciones": [
+            "contratexto"
+          ],
+          "texto": {
+            "es": [
+              "pantagruelismo"
+            ],
+            "en": [
+              "Pantagruelism"
+            ],
+            "de": [
+              "Pantagruelismus"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "subtexto",
+      "etiqueta": {
+        "es": "Subtexto",
+        "en": "Subtext",
+        "de": "Subtext"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contratexto",
+          "secciones": [
+            "contratexto"
+          ],
+          "texto": {
+            "es": [
+              "subtexto"
+            ],
+            "en": [
+              "subtext"
+            ],
+            "de": [
+              "Subtext"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contratexto",
+      "etiqueta": {
+        "es": "Contratexto",
+        "en": "Countertext",
+        "de": "Gegentext"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#contratexto",
+          "secciones": [
+            "contratexto"
+          ],
+          "texto": {
+            "es": [
+              "contratexto"
+            ],
+            "en": [
+              "countertext"
+            ],
+            "de": [
+              "Gegentext"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "organicismo",
+      "etiqueta": {
+        "es": "Organicismo espiritualista",
+        "en": "Spiritualised organicism",
+        "de": "Vergeistigter Organizismus"
+      },
+      "teorias": [
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "texto": {
+            "es": [
+              "organicismo espiritualista"
+            ],
+            "en": [
+              "spiritualised organicism"
+            ],
+            "de": [
+              "vergeistigter Organizismus"
+            ]
+          }
+        }
+      ]
     }
   ],
   "relaciones": [
@@ -1728,6 +2436,108 @@ window.CONCEPTOS_TEORIA = {
       "a": "violencia-carnavalesca",
       "tipo": "produce",
       "teoria": "bernstein"
+    },
+    {
+      "de": "quaresmeprenant",
+      "a": "logica-inversiva",
+      "tipo": "encarna",
+      "teoria": "kinser"
+    },
+    {
+      "de": "quaresmeprenant",
+      "a": "combate-carnaval-cuaresma",
+      "tipo": "parte-de",
+      "teoria": "kinser"
+    },
+    {
+      "de": "andouilles",
+      "a": "combate-carnaval-cuaresma",
+      "tipo": "parte-de",
+      "teoria": "kinser"
+    },
+    {
+      "de": "combate-carnaval-cuaresma",
+      "a": "carnaval-y-cuaresma",
+      "tipo": "encarna",
+      "teoria": "kinser"
+    },
+    {
+      "de": "logica-inversiva",
+      "a": "ambivalencia",
+      "tipo": "produce",
+      "teoria": "kinser"
+    },
+    {
+      "de": "antinatura",
+      "a": "organicismo",
+      "tipo": "opuesto",
+      "teoria": "kinser"
+    },
+    {
+      "de": "idea-de-mardi-gras",
+      "a": "alto-y-bajo",
+      "tipo": "encarna",
+      "teoria": "kinser"
+    },
+    {
+      "de": "contexto",
+      "a": "intertextualidad",
+      "tipo": "cuestiona",
+      "teoria": "kinser"
+    },
+    {
+      "de": "paratexto",
+      "a": "contexto",
+      "tipo": "parte-de",
+      "teoria": "kinser"
+    },
+    {
+      "de": "metatexto",
+      "a": "normalizacion",
+      "tipo": "produce",
+      "teoria": "kinser"
+    },
+    {
+      "de": "percebes-y-residuos",
+      "a": "metatexto",
+      "tipo": "parte-de",
+      "teoria": "kinser"
+    },
+    {
+      "de": "catastrofe-contextual",
+      "a": "normalizacion",
+      "tipo": "cuestiona",
+      "teoria": "kinser"
+    },
+    {
+      "de": "comunalismo",
+      "a": "convivialidad",
+      "tipo": "produce",
+      "teoria": "kinser"
+    },
+    {
+      "de": "comunalismo",
+      "a": "principio-carnavalesco",
+      "tipo": "cuestiona",
+      "teoria": "kinser"
+    },
+    {
+      "de": "pantagruelismo",
+      "a": "convivialidad",
+      "tipo": "encarna",
+      "teoria": "kinser"
+    },
+    {
+      "de": "contratexto",
+      "a": "pantagruelismo",
+      "tipo": "cuestiona",
+      "teoria": "kinser"
+    },
+    {
+      "de": "organicismo",
+      "a": "cultura-comica-popular",
+      "tipo": "cuestiona",
+      "teoria": "kinser"
     }
   ]
 };

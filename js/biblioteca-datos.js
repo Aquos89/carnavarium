@@ -37,6 +37,31 @@ fuentes: [
    [121, { es: "Cap. 5 · L’Apocalypse à crédit (Céline)", en: "Ch. 5 · L’Apocalypse à crédit (Céline)", de: "Kap. 5 · L’Apocalypse à crédit (Céline)" }],
    [157, { es: "Cap. 6 · «Estos niños que vienen hacia ti con cuchillos»", en: "Ch. 6 · “These Children That Come at You with Knives”", de: "Kap. 6 · „Diese Kinder, die mit Messern auf dich zukommen“" }]
   ]
+ },
+ {
+  id: "kinser-1990", teoria: "kinser", href: "theory-kinser.html", img: "images/thumbs/kinser-card.webp", color: "#2a9d8f", idioma: "en",
+  autor: { es: "Kinser", en: "Kinser", de: "Kinser" }, nombre: "Samuel Kinser", apellido: "Kinser", inicial: "S.", nombrePila: "Samuel",
+  titulo: "Rabelais’s Carnival", subtitulo: "Text, Context, Metatext",
+  anio: 1990, lugar: "Berkeley", editorial: "University of California Press",
+  paginas: { es: "Páginas de la edición impresa de University of California Press.", en: "Page numbers follow the University of California Press print edition.", de: "Seitenzahlen nach der Druckausgabe der University of California Press." },
+  caps: [
+   [1, { es: "Introducción", en: "Introduction", de: "Einleitung" }],
+   [9, { es: "Parte I · Texto/contexto", en: "Part One · Text/Context", de: "Teil I · Text/Kontext" }],
+   [17, { es: "Cap. 1 · Paratextos e imprenta", en: "Ch. 1 · Paratexts and Printing", de: "Kap. 1 · Paratexte und Buchdruck" }],
+   [46, { es: "Cap. 2 · Modos de representación", en: "Ch. 2 · Modes of Representation", de: "Kap. 2 · Darstellungsweisen" }],
+   [63, { es: "Parte II · Volverlo extraño", en: "Part Two · Making It Strange", de: "Teil II · Fremd machen" }],
+   [69, { es: "Cap. 3 · ¿Quién es Quaresmeprenant?", en: "Ch. 3 · Who Is Quaresmeprenant?", de: "Kap. 3 · Wer ist Quaresmeprenant?" }],
+   [93, { es: "Cap. 4 · ¿Por qué luchan las salchichas?", en: "Ch. 4 · What Makes Sausage-People Fight?", de: "Kap. 4 · Warum kämpfen die Wurstleute?" }],
+   [111, { es: "Cap. 5 · Perversidad y patriarcado", en: "Ch. 5 · Perversity and Patriarchy", de: "Kap. 5 · Perversität und Patriarchat" }],
+   [127, { es: "Parte III · Normalización", en: "Part Three · Normalization", de: "Teil III · Normalisierung" }],
+   [131, { es: "Cap. 6 · Metatextos posrenacentistas", en: "Ch. 6 · Post-Renaissance Metatexts", de: "Kap. 6 · Metatexte nach der Renaissance" }],
+   [162, { es: "Cap. 7 · Semiótica y crítica", en: "Ch. 7 · Semiotics and Criticism", de: "Kap. 7 · Semiotik und Kritik" }],
+   [183, { es: "Parte IV · Texto, subtexto, contratexto", en: "Part Four · Text, Subtext, Countertext", de: "Teil IV · Text, Subtext, Gegentext" }],
+   [187, { es: "Cap. 8 · Comunalismo", en: "Ch. 8 · Communalism", de: "Kap. 8 · Kommunalismus" }],
+   [214, { es: "Cap. 9 · Burla", en: "Ch. 9 · Mockery", de: "Kap. 9 · Spott" }],
+   [248, { es: "Cap. 10 · El descubrimiento de Bajtín", en: "Ch. 10 · Bakhtin’s Discovery", de: "Kap. 10 · Bachtins Entdeckung" }],
+   [261, { es: "Epílogo", en: "Afterword", de: "Nachwort" }]
+  ]
  }
 ],
 
@@ -49,7 +74,8 @@ temas: [
  { id: "utopia", color: "#3fa58a", etiqueta: { es: "Utopía", en: "Utopia", de: "Utopie" }, desc: { es: "La segunda vida del pueblo y la nostalgia de los teóricos.", en: "The people’s second life and the theorists’ nostalgia.", de: "Das zweite Leben des Volkes und die Nostalgie der Theoretiker." } },
  { id: "espectaculo", color: "#c99a06", etiqueta: { es: "Sin candilejas", en: "No footlights", de: "Ohne Rampenlicht" }, desc: { es: "Vivir el carnaval o mirarlo: participación y representación.", en: "Living carnival or watching it: participation and representation.", de: "Karneval leben oder anschauen: Teilhabe und Darstellung." } },
  { id: "mascara", color: "#9b4f96", etiqueta: { es: "Máscara y bufón", en: "Mask and fool", de: "Maske und Narr" }, desc: { es: "Del bufón medieval al héroe abyecto moderno.", en: "From the medieval fool to the modern Abject Hero.", de: "Vom mittelalterlichen Narren zum modernen abjekten Helden." } },
- { id: "sombra", color: "#8c2f2f", etiqueta: { es: "El lado amargo", en: "The bitter side", de: "Die bittere Seite" }, desc: { es: "Violencia, resentimiento y abyección dentro de la fiesta.", en: "Violence, ressentiment and abjection inside the feast.", de: "Gewalt, Ressentiment und Abjektion im Fest selbst." } }
+ { id: "sombra", color: "#8c2f2f", etiqueta: { es: "El lado amargo", en: "The bitter side", de: "Die bittere Seite" }, desc: { es: "Violencia, resentimiento y abyección dentro de la fiesta.", en: "Violence, ressentiment and abjection inside the feast.", de: "Gewalt, Ressentiment und Abjektion im Fest selbst." } },
+ { id: "lectura", color: "#4f6d7a", etiqueta: { es: "Texto y lectura", en: "Text and reading", de: "Text und Lektüre" }, desc: { es: "Contextos, paratextos y críticos: cómo cambia lo que significa una fiesta escrita.", en: "Contexts, paratexts and critics: how the meaning of a written feast changes.", de: "Kontexte, Paratexte und Kritiker: wie sich die Bedeutung eines geschriebenen Festes wandelt." } }
 ],
 
 tonos: {
@@ -244,6 +270,55 @@ citas: [
   t: { es: "El reconocimiento de la heterogeneidad psicológica puede convertirse en una negativa a jerarquizar las propias necesidades.", de: "Die Anerkennung psychologischer Vielfalt kann zur Weigerung werden, die eigenen Bedürfnisse in eine Rangordnung zu bringen." } },
 { id: "bn-outsider", f: "bernstein-1992", p: 183, temas: ["utopia", "mascara"], c: ["lo-prosaico", "heroe-abyecto"], tono: "advierte",
   o: "In an age still so enamored of a Romantic paradigm according to which it is the outsider and the outcast who represents the most exciting possibilities, the defense of the quotidian, prosaic world, with its undramatic practices and values, is bound to seem like an imaginatively narrow decision.",
-  t: { es: "En una época todavía tan enamorada de un paradigma romántico según el cual son el marginal y el paria quienes representan las posibilidades más estimulantes, la defensa del mundo cotidiano y prosaico, con sus prácticas y valores sin dramatismo, ha de parecer por fuerza una decisión de imaginación estrecha.", de: "In einer Zeit, die noch immer so verliebt ist in ein romantisches Paradigma, nach dem der Außenseiter und der Ausgestoßene die aufregendsten Möglichkeiten verkörpern, muss die Verteidigung der alltäglichen, prosaischen Welt mit ihren undramatischen Praktiken und Werten wie eine phantasielos enge Entscheidung wirken." } }
+  t: { es: "En una época todavía tan enamorada de un paradigma romántico según el cual son el marginal y el paria quienes representan las posibilidades más estimulantes, la defensa del mundo cotidiano y prosaico, con sus prácticas y valores sin dramatismo, ha de parecer por fuerza una decisión de imaginación estrecha.", de: "In einer Zeit, die noch immer so verliebt ist in ein romantisches Paradigma, nach dem der Außenseiter und der Ausgestoßene die aufregendsten Möglichkeiten verkörpern, muss die Verteidigung der alltäglichen, prosaischen Welt mit ihren undramatischen Praktiken und Werten wie eine phantasielos enge Entscheidung wirken." } },
+/* ---------- Kinser ---------- */
+{ id: "kn-meant-carnival", f: "kinser-1990", p: 13, temas: ["lectura", "tiempo"], c: ["quaresmeprenant", "carnaval-y-cuaresma"], tono: "analiza",
+  o: "The fact is that Quaresmeprenant meant Carnival in the sixteenth century, and Rabelais was no stranger to his times.",
+  t: { es: "El hecho es que Quaresmeprenant significaba Carnaval en el siglo XVI, y Rabelais no era ajeno a su tiempo.", de: "Tatsache ist, dass Quaresmeprenant im 16. Jahrhundert Karneval bedeutete, und Rabelais war seiner Zeit nicht fremd." } },
+{ id: "kn-context", f: "kinser-1990", p: 14, temas: ["lectura"], c: ["contexto"], tono: "analiza",
+  o: "Rabelais’s text has been misinterpreted because its context has been wrongly defined.",
+  t: { es: "El texto de Rabelais ha sido malinterpretado porque su contexto ha sido mal definido.", de: "Rabelais’ Text wurde missverstanden, weil sein Kontext falsch bestimmt wurde." } },
+{ id: "kn-aspect-of-mind", f: "kinser-1990", p: 33, temas: ["risa", "utopia"], c: ["comunalismo"], tono: "celebra",
+  o: "Rabelais is a popular author not because he wrote for a certain class of people but because he wrote for a certain aspect of mind—an aspect given its due by nearly everyone some of the time.",
+  t: { es: "Rabelais es un autor popular no porque escribiera para cierta clase de gente, sino porque escribió para cierto aspecto de la mente, un aspecto al que casi todo el mundo concede lo suyo de vez en cuando.", de: "Rabelais ist ein volkstümlicher Autor, nicht weil er für eine bestimmte Klasse von Menschen schrieb, sondern weil er für eine bestimmte Seite des Geistes schrieb – eine Seite, der fast jeder zuweilen ihr Recht lässt." } },
+{ id: "kn-fantasy", f: "kinser-1990", p: 43, temas: ["lectura"], c: ["contexto"], tono: "analiza",
+  o: "Rabelais’s fantasy intensifies rather than confuses references to reality.",
+  t: { es: "La fantasía de Rabelais intensifica, en lugar de confundir, las referencias a la realidad.", de: "Rabelais’ Fantasie verstärkt die Bezüge zur Wirklichkeit, statt sie zu verwirren." } },
+{ id: "kn-inversive-logic", f: "kinser-1990", p: 84, temas: ["inversion", "tiempo"], c: ["quaresmeprenant", "logica-inversiva", "ambivalencia"], tono: "analiza",
+  o: "This fellow represents neither Carnival nor Lent but the inversive logic that binds them together. Not ambiguity or confusion but the dynamics of ambivalence are the key to understanding Rabelais’s monster.",
+  t: { es: "Este personaje no representa ni el Carnaval ni la Cuaresma, sino la lógica inversiva que los une. No la ambigüedad ni la confusión, sino la dinámica de la ambivalencia es la clave para entender al monstruo de Rabelais.", de: "Diese Gestalt verkörpert weder den Karneval noch die Fastenzeit, sondern die Logik der Umkehrung, die beide verbindet. Nicht Mehrdeutigkeit oder Verwirrung, sondern die Dynamik der Ambivalenz ist der Schlüssel zu Rabelais’ Monster." } },
+{ id: "kn-pre-lenten", f: "kinser-1990", p: 85, temas: ["tiempo", "cuerpo"], c: ["carnaval-y-cuaresma", "logica-inversiva"], tono: "analiza",
+  o: "The pre-Lenten season is fat and full not only with feasting but also with what follows it.",
+  t: { es: "La temporada anterior a la Cuaresma está gorda y llena no solo de banquetes, sino también de lo que viene después.", de: "Die Zeit vor der Fastenzeit ist fett und voll, nicht nur vom Schmausen, sondern auch von dem, was danach kommt." } },
+{ id: "kn-stomach-head", f: "kinser-1990", p: 107, temas: ["cuerpo", "inversion"], c: ["idea-de-mardi-gras", "alto-y-bajo"], tono: "celebra",
+  o: "Simply that in Carnival time the stomach instructs the head, the low dominates the high, and earth pretends to be heaven, screaming “Mardi gras!” and flying through the air like some noble Pegasus.",
+  t: { es: "Simplemente, que en tiempo de Carnaval el estómago instruye a la cabeza, lo bajo domina a lo alto y la tierra se hace pasar por cielo, gritando «¡Mardi gras!» y volando por los aires como un noble Pegaso.", de: "Einfach, dass in der Karnevalszeit der Magen den Kopf belehrt, das Niedrige das Hohe beherrscht und die Erde sich als Himmel ausgibt, „Mardi gras!“ schreiend und wie ein edler Pegasus durch die Luft fliegend." } },
+{ id: "kn-insights", f: "kinser-1990", p: 154, temas: ["lectura"], c: ["metatexto"], tono: "analiza",
+  o: "Metatexts are interpretations; they are also insights.",
+  t: { es: "Los metatextos son interpretaciones; también son revelaciones.", de: "Metatexte sind Deutungen; sie sind auch Einsichten." } },
+{ id: "kn-barnacles", f: "kinser-1990", p: 154, temas: ["lectura"], c: ["percebes-y-residuos", "metatexto"], tono: "advierte",
+  o: "Metatextual insights collect like barnacles on specific passages of text, passages that were, for the critic or editor, points of access to their insights.",
+  t: { es: "Las revelaciones metatextuales se acumulan como percebes en pasajes concretos del texto, pasajes que fueron, para el crítico o el editor, puntos de acceso a sus revelaciones.", de: "Metatextuelle Einsichten setzen sich wie Seepocken an bestimmten Textstellen fest, an Stellen, die für den Kritiker oder Herausgeber Zugänge zu ihren Einsichten waren." } },
+{ id: "kn-irony-floods", f: "kinser-1990", p: 217, temas: ["risa", "mascara"], c: ["contratexto", "pantagruelismo"], tono: "analiza",
+  o: "In the Fourth Book mockery overtakes any and all affirmations, including those pertaining to Pantagruel and Pantagruelism. Irony floods the narrative.",
+  t: { es: "En el Cuarto libro la burla alcanza a todas y cada una de las afirmaciones, incluidas las que conciernen a Pantagruel y al pantagruelismo. La ironía inunda la narración.", de: "Im Vierten Buch holt der Spott alle Behauptungen ein, auch jene, die Pantagruel und den Pantagruelismus betreffen. Die Ironie überflutet die Erzählung." } },
+{ id: "kn-distortion", f: "kinser-1990", p: 248, temas: ["inversion", "utopia"], c: ["principio-carnavalesco", "mundo-al-reves"], tono: "advierte",
+  o: "The interpretation is nonetheless a distortion. If carnivalism means the limitless inversion of official norms during a privileged time of festive freedom, then that kind of inversion can scarcely be found in either Rabelais’s text or the behavior of people during Carnival and similar festive moments in the later Middle Ages and Renaissance.",
+  t: { es: "La interpretación es, con todo, una distorsión. Si el carnavalismo significa la inversión ilimitada de las normas oficiales durante un tiempo privilegiado de libertad festiva, entonces esa clase de inversión apenas se encuentra ni en el texto de Rabelais ni en la conducta de la gente durante el Carnaval y otros momentos festivos semejantes de la Baja Edad Media y el Renacimiento.", de: "Die Deutung ist dennoch eine Verzerrung. Wenn Karnevalismus die grenzenlose Umkehrung der offiziellen Normen in einer privilegierten Zeit festlicher Freiheit bedeutet, dann findet sich diese Art der Umkehrung kaum, weder in Rabelais’ Text noch im Verhalten der Menschen im Karneval und ähnlichen Festzeiten des Spätmittelalters und der Renaissance." } },
+{ id: "kn-fistfuls", f: "kinser-1990", p: 248, temas: ["poder", "utopia"], c: ["comunalismo"], tono: "analiza",
+  o: "Masked defiance there was, in fistfuls. But it was limited and directed by the nature of communalism, which is local, unlike the nature of socialism, which is general.",
+  t: { es: "Desafío enmascarado lo hubo, a puñados. Pero estaba limitado y dirigido por la naturaleza del comunalismo, que es local, a diferencia de la del socialismo, que es general.", de: "Maskierten Trotz gab es, handvollweise. Doch er war begrenzt und gelenkt durch das Wesen des Kommunalismus, der örtlich ist, anders als das Wesen des Sozialismus, der allgemein ist." } },
+{ id: "kn-less-carnivalesque", f: "kinser-1990", p: 249, temas: ["mascara", "inversion"], c: ["comunalismo", "contratexto"], tono: "analiza",
+  o: "Rabelais’s procedures are less carnivalesque than communal and less festively inversive than mockingly masked.",
+  t: { es: "Los procedimientos de Rabelais son menos carnavalescos que comunales, y menos festivamente inversivos que burlonamente enmascarados.", de: "Rabelais’ Verfahren sind weniger karnevalesk als kommunal und weniger festlich umkehrend als spöttisch maskiert." } },
+{ id: "kn-low-popular", f: "kinser-1990", p: 254, temas: ["cuerpo", "lectura"], c: ["sistemas-de-imagenes", "cultura-comica-popular"], tono: "celebra",
+  o: "It is no longer possible after Bakhtin’s metatextual discovery to treat Rabelais’s “low,” popular aspects as incidental decor to an essentially elite masterpiece.",
+  t: { es: "Después del descubrimiento metatextual de Bajtín ya no es posible tratar los aspectos «bajos» y populares de Rabelais como decorado accesorio de una obra maestra esencialmente de élite.", de: "Nach Bachtins metatextueller Entdeckung ist es nicht mehr möglich, Rabelais’ „niedrige“, volkstümliche Seiten als beiläufiges Dekor eines im Wesen elitären Meisterwerks zu behandeln." } },
+{ id: "kn-catastrophe", f: "kinser-1990", p: 262, temas: ["lectura", "tiempo"], c: ["catastrofe-contextual"], tono: "analiza",
+  o: "Contextual catastrophe—not reason, common linguistic understanding, or the smooth unfolding of time—is the precondition for new critical insight.",
+  t: { es: "La catástrofe contextual —no la razón, ni el entendimiento lingüístico común, ni el suave transcurrir del tiempo— es la condición previa de toda nueva revelación crítica.", de: "Die kontextuelle Katastrophe – nicht die Vernunft, nicht das gemeinsame sprachliche Verständnis, nicht der glatte Lauf der Zeit – ist die Voraussetzung neuer kritischer Einsicht." } },
+{ id: "kn-drunk", f: "kinser-1990", p: 264, temas: ["risa"], c: ["convivialidad"], tono: "celebra",
+  o: "Rabelais’s writing is not just well wrought and not just profound. It’s funny enough to get you drunk.",
+  t: { es: "La escritura de Rabelais no está solo bien hecha ni es solo profunda. Es tan divertida que emborracha.", de: "Rabelais’ Schreiben ist nicht nur gut gemacht und nicht nur tiefgründig. Es ist so komisch, dass es einen betrunken macht." } }
 ]
 };
