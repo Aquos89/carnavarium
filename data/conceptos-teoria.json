@@ -72,6 +72,24 @@
       "obra": "Rabelais’s Carnival: Text, Context, Metatext",
       "anio": 1990,
       "color": "#2a9d8f"
+    },
+    {
+      "id": "schechner",
+      "href": "theory-schechner.html",
+      "titulo": {
+        "es": "El carnaval después de Bajtín según Schechner",
+        "en": "Carnival after Bakhtin according to Schechner",
+        "de": "Der Karneval nach Bachtin laut Schechner"
+      },
+      "autor": {
+        "es": "Schechner",
+        "en": "Schechner",
+        "de": "Schechner"
+      },
+      "nombre": "Richard Schechner",
+      "obra": "Carnival (theory) after Bakhtin",
+      "anio": 2004,
+      "color": "#3b82c4"
     }
   ],
   "tipos": {
@@ -401,6 +419,29 @@
               "frei aussprechen"
             ]
           }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos"
+          ],
+          "def": {
+            "es": "Aunque nació celebrando la emancipación, el carnaval de Trinidad nunca fue «libremente libre»: desde el principio fue vigilado y controlado.",
+            "en": "Although it was born celebrating emancipation, Trinidad Carnival never was “freely free”: from its very inception it was policed and controlled.",
+            "de": "Obwohl er zur Feier der Emanzipation entstand, war der Karneval von Trinidad nie „frei und ungebunden“: Von Anfang an wurde er überwacht und kontrolliert."
+          },
+          "texto": {
+            "es": [
+              "licencioso"
+            ],
+            "en": [
+              "licentious"
+            ],
+            "de": [
+              "zügellos"
+            ]
+          }
         }
       ]
     },
@@ -455,6 +496,29 @@
             ],
             "de": [
               "volkstümliche Lachkultur"
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#hibrido",
+          "secciones": [
+            "hibrido"
+          ],
+          "def": {
+            "es": "Para Schechner, el carnaval de Trinidad no es solo ni sobre todo la liberación de una voz popular bajtiniana del pueblo, sino una coalición peligrosa de tradiciones.",
+            "en": "For Schechner, Trinidad Carnival is not only or even mostly the release of a popular Bakhtinian voice of the people, but a dangerous coalition of traditions.",
+            "de": "Für Schechner ist der Karneval von Trinidad nicht nur oder vor allem die Befreiung einer volkstümlichen bachtinschen Stimme des Volkes, sondern eine gefährliche Koalition von Traditionen."
+          },
+          "texto": {
+            "es": [
+              "voz popular bajtiniana"
+            ],
+            "en": [
+              "popular Bakhtinian voice"
+            ],
+            "de": [
+              "volkstümlichen bachtinschen Stimme"
             ]
           }
         }
@@ -771,6 +835,33 @@
             ],
             "de": [
               "sozialen Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#origen",
+          "secciones": [
+            "origen",
+            "juego"
+          ],
+          "def": {
+            "es": "Para Schechner, la inversión es solo uno de los cinco aspectos del carnaval de Trinidad: el juego de abajo arriba, el modo bajtiniano de rebelión, que necesita a su contrario.",
+            "en": "For Schechner, inversion is only one of the five aspects of Trinidad Carnival: bottom-up play, the Bakhtinian mode of rebellion, which needs its opposite.",
+            "de": "Für Schechner ist die Umkehrung nur einer der fünf Aspekte des Karnevals von Trinidad: das Spiel von unten, die bachtinsche Form der Rebellion, die ihr Gegenteil braucht."
+          },
+          "texto": {
+            "es": [
+              "inversión",
+              "mundo al revés"
+            ],
+            "en": [
+              "reversal",
+              "world upside down"
+            ],
+            "de": [
+              "Umkehrung",
+              "verkehrte Welt"
             ]
           }
         }
@@ -1371,6 +1462,29 @@
               "offizielle Fest"
             ]
           }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#origen",
+          "secciones": [
+            "origen"
+          ],
+          "def": {
+            "es": "Para Schechner, el carnaval de Trinidad critica la cultura oficial y a la vez la apoya: es a la vez «del pueblo» y «de la nación».",
+            "en": "For Schechner, Trinidad Carnival both critiques official culture and supports it: it is both “of the people” and “of the nation”.",
+            "de": "Für Schechner kritisiert der Karneval von Trinidad die offizielle Kultur und stützt sie zugleich: Er ist zugleich „des Volkes“ und „der Nation“."
+          },
+          "texto": {
+            "es": [
+              "cultura oficial"
+            ],
+            "en": [
+              "official culture"
+            ],
+            "de": [
+              "offiziellen Kultur"
+            ]
+          }
         }
       ]
     },
@@ -1427,6 +1541,29 @@
               "Hierarchien und Verbote fielen"
             ]
           }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#jerarquia",
+          "secciones": [
+            "jerarquia"
+          ],
+          "def": {
+            "es": "Schechner la ve en el modelo de Bajtín, pensado para una sociedad estratificada; en el carnaval de Trinidad las jerarquías no se suspenden, se exhiben.",
+            "en": "Schechner finds it in Bakhtin’s model, designed for a stratified society; in Trinidad Carnival hierarchies are not suspended but displayed.",
+            "de": "Schechner findet sie in Bachtins Modell, das für eine geschichtete Gesellschaft gedacht ist; im Karneval von Trinidad werden Hierarchien nicht aufgehoben, sondern ausgestellt."
+          },
+          "texto": {
+            "es": [
+              "jerarquías suspendidas"
+            ],
+            "en": [
+              "suspended hierarchies"
+            ],
+            "de": [
+              "aufgehobenen Hierarchien"
+            ]
+          }
         }
       ]
     },
@@ -1481,6 +1618,29 @@
             ],
             "de": [
               "„ohne Rampenlicht“"
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#jerarquia",
+          "secciones": [
+            "jerarquia"
+          ],
+          "def": {
+            "es": "En el Savannah hay escenario, pasarela, jueces y dos tribunas: los intérpretes juegan para dos públicos, el de la cultura oficial y el del «pueblo».",
+            "en": "At the Savannah there are a stage, a runway, judges and two stands: performers play to two audiences, official culture and “the people”.",
+            "de": "In der Savannah gibt es Bühne, Laufsteg, Juroren und zwei Tribünen: Die Darsteller spielen für zwei Publika, die offizielle Kultur und „das Volk“."
+          },
+          "texto": {
+            "es": [
+              "carnaval sin candilejas"
+            ],
+            "en": [
+              "carnival without footlights"
+            ],
+            "de": [
+              "Karneval ohne Rampenlicht"
             ]
           }
         }
@@ -3346,6 +3506,587 @@
           }
         }
       ]
+    },
+    {
+      "id": "democracia-ilusoria",
+      "etiqueta": {
+        "es": "Ilusión de democracia",
+        "en": "Illusion of democracy",
+        "de": "Illusion der Demokratie"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#contra-quien",
+          "secciones": [
+            "contra-quien",
+            "postura"
+          ],
+          "def": {
+            "es": "La base social de los carnavales de hoy: el pueblo no tiene de verdad el poder, pero se cree soberano. Si es así, el carnaval ya no sabe contra qué autoridad se dirige.",
+            "en": "The social baseline of today’s carnivals: the people do not really have power, but believe they are sovereign. If so, carnival no longer knows which authority it is aimed at.",
+            "de": "Die gesellschaftliche Grundlage heutiger Karnevale: Das Volk hat nicht wirklich die Macht, hält sich aber für souverän. Dann weiß der Karneval nicht mehr, gegen welche Autorität er sich richtet."
+          },
+          "texto": {
+            "es": [
+              "ilusión de democracia",
+              "Preguntar contra quién se juega."
+            ],
+            "en": [
+              "illusion of democracy",
+              "Ask whom the play is against."
+            ],
+            "de": [
+              "Illusion der Demokratie",
+              "Fragen, gegen wen gespielt wird."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "centripeto-centrifugo",
+      "etiqueta": {
+        "es": "Centrípeto y centrífugo",
+        "en": "Centripetal and centrifugal",
+        "de": "Zentripetal und zentrifugal"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#origen",
+          "secciones": [
+            "origen"
+          ],
+          "def": {
+            "es": "El carnaval de Trinidad atrae estilos de carnaval, música y máscaras de África, Europa y Asia, y los irradia hacia la diáspora y el mundo.",
+            "en": "Trinidad Carnival draws in carnival, musical and masking styles from Africa, Europe and Asia, and radiates them out to the diaspora and the world.",
+            "de": "Der Karneval von Trinidad zieht Karnevals-, Musik- und Maskenstile aus Afrika, Europa und Asien an und strahlt sie in die Diaspora und die Welt aus."
+          },
+          "texto": {
+            "es": [
+              "centro que atrae y una fuerza que irradia"
+            ],
+            "en": [
+              "centripetal hub and a centrifugal force"
+            ],
+            "de": [
+              "Zentrum, das anzieht, und eine Kraft, die ausstrahlt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuatro-puntos-cardinales",
+      "etiqueta": {
+        "es": "Cuatro puntos cardinales de la fiesta",
+        "en": "Four cardinal points of festivity",
+        "de": "Vier Himmelsrichtungen des Festes"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#origen",
+          "secciones": [
+            "origen"
+          ],
+          "def": {
+            "es": "Según Falassi, citado por Schechner: inversión, intensificación, transgresión y abstinencia. La fiesta no se explica por la inversión sola.",
+            "en": "According to Falassi, quoted by Schechner: reversal, intensification, trespassing and abstinence. Festival cannot be explained by reversal alone.",
+            "de": "Nach Falassi, den Schechner zitiert: Umkehrung, Steigerung, Übertretung und Enthaltung. Das Fest lässt sich nicht durch Umkehrung allein erklären."
+          },
+          "texto": {
+            "es": [
+              "cuatro puntos cardinales"
+            ],
+            "en": [
+              "four cardinal points"
+            ],
+            "de": [
+              "vier Himmelsrichtungen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tres-polos",
+      "etiqueta": {
+        "es": "Permitido, perpetrado, restituido",
+        "en": "Permitted, perpetrated, reinstated",
+        "de": "Erlaubt, verübt, wiederhergestellt"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos",
+            "postura"
+          ],
+          "def": {
+            "es": "Lo que en el carnaval parece libre y espontáneo ocurre entre tres polos: lo que se autoriza, el exceso que se comete y lo tradicional que se reintroduce.",
+            "en": "What appears free and spontaneous in carnival occurs between three poles: what is authorised, the excess that is committed and the tradition that is reintroduced.",
+            "de": "Was im Karneval frei und spontan scheint, spielt sich zwischen drei Polen ab: dem Genehmigten, dem begangenen Exzess und der wieder eingeführten Tradition."
+          },
+          "texto": {
+            "es": [
+              "lo permitido, lo perpetrado y lo restituido",
+              "Desconfiar de lo «libremente libre»."
+            ],
+            "en": [
+              "the permitted, the perpetrated and the reinstated",
+              "Distrust the “freely free”."
+            ],
+            "de": [
+              "dem Erlaubten, dem Verübten und dem Wiederhergestellten",
+              "Dem „frei und Ungebundenen“ misstrauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producto-cultural",
+      "etiqueta": {
+        "es": "Producto cultural",
+        "en": "Cultural product",
+        "de": "Kulturprodukt"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos"
+          ],
+          "def": {
+            "es": "Tras el petróleo, el carnaval es la segunda fuente de valor de Trinidad: un recurso cultural que gobierno, empresas y estudiosos quieren entender, difundir, explotar y vender.",
+            "en": "After oil, carnival is Trinidad’s second source of value: a cultural resource that government, businesses and scholars want to understand, broadcast, exploit and sell.",
+            "de": "Nach dem Erdöl ist der Karneval Trinidads zweite Wertquelle: eine kulturelle Ressource, die Regierung, Unternehmen und Wissenschaft verstehen, verbreiten, ausbeuten und verkaufen wollen."
+          },
+          "texto": {
+            "es": [
+              "«producto cultural»"
+            ],
+            "en": [
+              "“cultural product”"
+            ],
+            "de": [
+              "„Kulturprodukt“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comunidades-de-carnaval",
+      "etiqueta": {
+        "es": "Comunidades de carnaval",
+        "en": "Carnival communities",
+        "de": "Karnevalsgemeinschaften"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos"
+          ],
+          "def": {
+            "es": "Los mas camps, los patios de steel band y las carpas de calipso forman comunidades pequeñas y muy unidas que el carnaval sostiene durante todo el año.",
+            "en": "The mas camps, steel band yards and calypso tents form small, tight-knit communities that carnival sustains all year round.",
+            "de": "Mas Camps, Steelband-Höfe und Calypso-Zelte bilden kleine, eng verbundene Gemeinschaften, die der Karneval das ganze Jahr über trägt."
+          },
+          "texto": {
+            "es": [
+              "comunidades pequeñas y locales"
+            ],
+            "en": [
+              "smaller, local communities"
+            ],
+            "de": [
+              "kleinere, lokale Gemeinschaften"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hibridez",
+      "etiqueta": {
+        "es": "Hibridez",
+        "en": "Hybridity",
+        "de": "Hybridität"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#hibrido",
+          "secciones": [
+            "hibrido"
+          ],
+          "def": {
+            "es": "El carnaval reúne actuaciones y prácticas africanas, europeas, sudasiáticas y chinas que se juntaron por razones históricas y que, aun así, forman artes coherentes.",
+            "en": "Carnival brings together African, European, South Asian and Chinese performances and practices that came together for historical reasons and still form coherent arts.",
+            "de": "Der Karneval vereint afrikanische, europäische, südasiatische und chinesische Aufführungen und Praktiken, die aus historischen Gründen zusammenkamen und dennoch stimmige Künste bilden."
+          },
+          "texto": {
+            "es": [
+              "híbrido"
+            ],
+            "en": [
+              "hybrid"
+            ],
+            "de": [
+              "Hybrid"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "perdon-de-lo-ilogico",
+      "etiqueta": {
+        "es": "Perdón de lo ilógico",
+        "en": "Forgiveness of illogic",
+        "de": "Nachsicht mit dem Unlogischen"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#hibrido",
+          "secciones": [
+            "hibrido"
+          ],
+          "def": {
+            "es": "Durante el tiempo de carnaval, las contradicciones se sostienen sin ser desafiadas: valores contradictorios pueden expresarse a la vez.",
+            "en": "During carnival time, contradictions are supported and not challenged: contradictory values can be simultaneously expressed.",
+            "de": "In der Karnevalszeit werden Widersprüche getragen und nicht angefochten: Widersprüchliche Werte können zugleich ausgedrückt werden."
+          },
+          "texto": {
+            "es": [
+              "«perdón de lo ilógico»"
+            ],
+            "en": [
+              "“forgiveness of illogic”"
+            ],
+            "de": [
+              "„Nachsicht mit dem Unlogischen“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "retrocolonizacion",
+      "etiqueta": {
+        "es": "Retrocolonización",
+        "en": "Retro-colonization",
+        "de": "Retrokolonisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#hibrido",
+          "secciones": [
+            "hibrido"
+          ],
+          "def": {
+            "es": "Prácticas, estilos y creencias de las antiguas colonias, de África y el subcontinente indio a través de la diáspora, transforman las culturas de las antiguas metrópolis.",
+            "en": "Practices, styles and beliefs from the former colonies, from Africa and the Indian subcontinent via the diaspora, are affecting the cultures of the former colonial homelands.",
+            "de": "Praktiken, Stile und Glaubensformen der ehemaligen Kolonien, aus Afrika und dem indischen Subkontinent über die Diaspora, verändern die Kulturen der früheren Mutterländer."
+          },
+          "texto": {
+            "es": [
+              "retrocolonización"
+            ],
+            "en": [
+              "retro-colonization"
+            ],
+            "de": [
+              "Retrokolonisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "interculturalidad",
+      "etiqueta": {
+        "es": "Interculturalidad",
+        "en": "Interculturality",
+        "de": "Interkulturalität"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#hibrido",
+          "secciones": [
+            "hibrido",
+            "postura"
+          ],
+          "def": {
+            "es": "Frente a lo multicultural, donde cada cultura actúa en su lugar asignado, lo intercultural obliga a compartir el mismo tiempo-espacio, con tensiones que el carnaval exhibe.",
+            "en": "Unlike the multicultural, where each culture performs in its assigned place, the intercultural obliges cultures to share the same time-space, with tensions that carnival displays.",
+            "de": "Anders als das Multikulturelle, wo jede Kultur an ihrem zugewiesenen Platz auftritt, zwingt das Interkulturelle dazu, denselben Zeit-Raum zu teilen, mit Spannungen, die der Karneval ausstellt."
+          },
+          "texto": {
+            "es": [
+              "intercultural",
+              "Tomar las diferencias como el corazón de la fiesta."
+            ],
+            "en": [
+              "intercultural",
+              "Take differences as the heart of the feast."
+            ],
+            "de": [
+              "interkulturell",
+              "Die Unterschiede als Herz des Festes begreifen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "competencia-y-jerarquia",
+      "etiqueta": {
+        "es": "Competencia y jerarquía",
+        "en": "Competition and hierarchy",
+        "de": "Wettbewerb und Hierarchie"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#jerarquia",
+          "secciones": [
+            "jerarquia"
+          ],
+          "def": {
+            "es": "A diferencia de la democracia popular de Bajtín, el carnaval de Trinidad es ferozmente competitivo y jerárquico: concursos, jueces, tribunas y rankings obsesivos.",
+            "en": "Unlike Bakhtin’s popular democracy, Trinidad Carnival is fiercely competitive and hierarchical: competitions, judges, stands and obsessive rankings.",
+            "de": "Anders als Bachtins Volksdemokratie ist der Karneval von Trinidad erbittert wettbewerbsorientiert und hierarchisch: Wettbewerbe, Juroren, Tribünen und obsessive Ranglisten."
+          },
+          "texto": {
+            "es": [
+              "competitivo y jerárquico"
+            ],
+            "en": [
+              "competitive and hierarchical"
+            ],
+            "de": [
+              "wettbewerbsorientiert und hierarchisch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-1",
+      "etiqueta": {
+        "es": "Carnaval 1",
+        "en": "Carnival 1",
+        "de": "Karneval 1"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#dos-carnavales",
+          "secciones": [
+            "dos-carnavales",
+            "postura"
+          ],
+          "def": {
+            "es": "El carnaval de los escenarios y concursos oficiales: meses de preparación y disciplina, un orden previsto y una jerarquía extrema.",
+            "en": "The carnival of the official stages and competitions: months of preparation and discipline, a pre-arranged sequence and extreme hierarchy.",
+            "de": "Der Karneval der offiziellen Bühnen und Wettbewerbe: monatelange Vorbereitung und Disziplin, eine festgelegte Abfolge und äußerste Hierarchie."
+          },
+          "texto": {
+            "es": [
+              "Carnaval 1",
+              "Mirar los dos carnavales a la vez."
+            ],
+            "en": [
+              "Carnival 1",
+              "Look at both carnivals at once."
+            ],
+            "de": [
+              "Karneval 1",
+              "Beide Karnevale zugleich ansehen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-2",
+      "etiqueta": {
+        "es": "Carnaval 2",
+        "en": "Carnival 2",
+        "de": "Karneval 2"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#dos-carnavales",
+          "secciones": [
+            "dos-carnavales"
+          ],
+          "def": {
+            "es": "El carnaval de las calles y las fiestas: un juego salvaje y caótico, de pintura y barro, que empieza en el jouvay y disuelve las fronteras entre lo privado y lo público.",
+            "en": "The carnival of the streets and parties: a wild, chaotic play of paint and mud that begins at jouvay and dissolves the boundaries between private and public.",
+            "de": "Der Karneval der Straßen und Partys: ein wildes, chaotisches Spiel mit Farbe und Schlamm, das mit Jouvay beginnt und die Grenzen zwischen privat und öffentlich auflöst."
+          },
+          "texto": {
+            "es": [
+              "Carnaval 2"
+            ],
+            "en": [
+              "Carnival 2"
+            ],
+            "de": [
+              "Karneval 2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "restitucion-tradicional",
+      "etiqueta": {
+        "es": "Restauración de la tradición",
+        "en": "Restoration of tradition",
+        "de": "Wiederherstellung der Tradition"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#dos-carnavales",
+          "secciones": [
+            "dos-carnavales",
+            "postura"
+          ],
+          "def": {
+            "es": "La reintroducción de personajes tradicionales en peligro, como el Midnight Robber o la Dame Lorraine. Schechner la apoya, pero recuerda que lo protegido no es lo salvaje.",
+            "en": "The reinstatement of endangered traditional characters such as the Midnight Robber or Dame Lorraine. Schechner supports it, but recalls that the protected is not the wild.",
+            "de": "Die Wiedereinführung bedrohter traditioneller Figuren wie des Midnight Robber oder der Dame Lorraine. Schechner unterstützt sie, erinnert aber daran, dass das Geschützte nicht das Wilde ist."
+          },
+          "texto": {
+            "es": [
+              "restauraciones",
+              "Restaurar sin embalsamar."
+            ],
+            "en": [
+              "restorations",
+              "Restore without embalming."
+            ],
+            "de": [
+              "Wiederherstellungen",
+              "Wiederherstellen, ohne einzubalsamieren."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "escenario-mundial",
+      "etiqueta": {
+        "es": "Escenario mundial",
+        "en": "World stage",
+        "de": "Weltbühne"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#dos-carnavales",
+          "secciones": [
+            "dos-carnavales"
+          ],
+          "def": {
+            "es": "El carnaval de Trinidad se juega ante el mundo: diáspora, turismo y mercados. Lejos de ser una erupción del pueblo, es el acontecimiento de una nación entera.",
+            "en": "Trinidad Carnival is played before the world: diaspora, tourism and markets. Far from being an eruption of the people, it is the happening of an entire nation.",
+            "de": "Der Karneval von Trinidad wird vor der Welt gespielt: Diaspora, Tourismus und Märkte. Weit davon entfernt, ein Ausbruch des Volkes zu sein, ist er das Ereignis einer ganzen Nation."
+          },
+          "texto": {
+            "es": [
+              "escenario mundial"
+            ],
+            "en": [
+              "world stage"
+            ],
+            "de": [
+              "Weltbühne"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "juego-descendente",
+      "etiqueta": {
+        "es": "Juego de arriba abajo",
+        "en": "Top-down play",
+        "de": "Spiel von oben"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#juego",
+          "secciones": [
+            "juego"
+          ],
+          "def": {
+            "es": "Según Handelman y Shulman: el juego como parte del orden del cosmos, como en la maya-lila hindú. En el carnaval, festivo pero no rebelde; las autoridades lo fomentan.",
+            "en": "According to Handelman and Shulman: play as part of the cosmic order, as in Hindu maya-lila. In carnival, celebratory but not rebellious; the authorities encourage it.",
+            "de": "Nach Handelman und Shulman: Spiel als Teil der kosmischen Ordnung, wie in der hinduistischen maya-lila. Im Karneval festlich, aber nicht rebellisch; die Autoritäten fördern es."
+          },
+          "texto": {
+            "es": [
+              "juego de arriba abajo"
+            ],
+            "en": [
+              "Top-down playing"
+            ],
+            "de": [
+              "Spiel von oben"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "juego-ascendente",
+      "etiqueta": {
+        "es": "Juego de abajo arriba",
+        "en": "Bottom-up play",
+        "de": "Spiel von unten"
+      },
+      "teorias": [
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#juego",
+          "secciones": [
+            "juego"
+          ],
+          "def": {
+            "es": "El juego que brota desde abajo y desde los márgenes, como negación del orden de las cosas. Es el modo bajtiniano de rebelión, pero necesita a su contrario.",
+            "en": "Play that erupts from the bottom and the margins, as a negation of the order of things. It is the Bakhtinian mode of rebellion, but it needs its opposite.",
+            "de": "Spiel, das von unten und von den Rändern hervorbricht, als Verneinung der Ordnung der Dinge. Es ist die bachtinsche Form der Rebellion, braucht aber sein Gegenteil."
+          },
+          "texto": {
+            "es": [
+              "juego de abajo arriba"
+            ],
+            "en": [
+              "Bottom-up play"
+            ],
+            "de": [
+              "Spiel von unten"
+            ]
+          }
+        }
+      ]
     }
   ],
   "relaciones": [
@@ -3876,6 +4617,114 @@
       "a": "cultura-comica-popular",
       "tipo": "cuestiona",
       "teoria": "kinser"
+    },
+    {
+      "de": "democracia-ilusoria",
+      "a": "suspension-de-jerarquias",
+      "tipo": "cuestiona",
+      "teoria": "schechner"
+    },
+    {
+      "de": "centripeto-centrifugo",
+      "a": "retrocolonizacion",
+      "tipo": "produce",
+      "teoria": "schechner"
+    },
+    {
+      "de": "mundo-al-reves",
+      "a": "cuatro-puntos-cardinales",
+      "tipo": "parte-de",
+      "teoria": "schechner"
+    },
+    {
+      "de": "tres-polos",
+      "a": "licencia",
+      "tipo": "limita",
+      "teoria": "schechner"
+    },
+    {
+      "de": "producto-cultural",
+      "a": "restitucion-tradicional",
+      "tipo": "produce",
+      "teoria": "schechner"
+    },
+    {
+      "de": "hibridez",
+      "a": "cultura-comica-popular",
+      "tipo": "cuestiona",
+      "teoria": "schechner"
+    },
+    {
+      "de": "hibridez",
+      "a": "perdon-de-lo-ilogico",
+      "tipo": "produce",
+      "teoria": "schechner"
+    },
+    {
+      "de": "interculturalidad",
+      "a": "hibridez",
+      "tipo": "parte-de",
+      "teoria": "schechner"
+    },
+    {
+      "de": "competencia-y-jerarquia",
+      "a": "suspension-de-jerarquias",
+      "tipo": "cuestiona",
+      "teoria": "schechner"
+    },
+    {
+      "de": "competencia-y-jerarquia",
+      "a": "sin-candilejas",
+      "tipo": "cuestiona",
+      "teoria": "schechner"
+    },
+    {
+      "de": "carnaval-1",
+      "a": "fiesta-oficial",
+      "tipo": "encarna",
+      "teoria": "schechner"
+    },
+    {
+      "de": "carnaval-1",
+      "a": "juego-descendente",
+      "tipo": "encarna",
+      "teoria": "schechner"
+    },
+    {
+      "de": "carnaval-1",
+      "a": "carnaval-2",
+      "tipo": "opuesto",
+      "teoria": "schechner"
+    },
+    {
+      "de": "carnaval-2",
+      "a": "juego-ascendente",
+      "tipo": "encarna",
+      "teoria": "schechner"
+    },
+    {
+      "de": "restitucion-tradicional",
+      "a": "tres-polos",
+      "tipo": "parte-de",
+      "teoria": "schechner"
+    },
+    {
+      "de": "escenario-mundial",
+      "a": "producto-cultural",
+      "tipo": "produce",
+      "teoria": "schechner"
+    },
+    {
+      "de": "juego-descendente",
+      "a": "juego-ascendente",
+      "tipo": "opuesto",
+      "teoria": "schechner"
+    },
+    {
+      "de": "juego-ascendente",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "schechner"
     }
   ]
 }
