@@ -301,6 +301,9 @@ function HeroHeadline() {
 }
 
 function Hero() {
+  /* Cifras del inicio: carnavales y regiones salen de js/carnavales.js; las publicaciones son los textos del Taller (TX en Research) */
+  const CD = window.CARNAVALES || [];
+  const nCarn = CD.length || 57, nReg = new Set(CD.map(c => c.region && c.region.es).filter(Boolean)).size || 10, nPubs = 11;
   return (
     <section className="hero">
       <div className="shell">
@@ -326,9 +329,9 @@ function Hero() {
             )}
           </p>
           <div className="stats">
-            <div className="stat"><span className="num">57</span><span className="lab">{T("Carnavales en el atlas", "Carnivals in the Atlas", "Karnevale im Atlas")}</span></div>
-            <div className="stat"><span className="num">10</span><span className="lab">{T("Regiones culturales", "Cultural Regions", "Kulturregionen")}</span></div>
-            <div className="stat"><span className="num">6</span><span className="lab">{T("Publicaciones", "Publications", "Publikationen")}</span></div>
+            <div className="stat"><span className="num">{nCarn}</span><span className="lab">{T("Carnavales en el atlas", "Carnivals in the Atlas", "Karnevale im Atlas")}</span></div>
+            <div className="stat"><span className="num">{nReg}</span><span className="lab">{T("Regiones culturales", "Cultural Regions", "Kulturregionen")}</span></div>
+            <div className="stat"><span className="num">{nPubs}</span><span className="lab">{T("Publicaciones", "Publications", "Publikationen")}</span></div>
             <div className="stat"><span className="num">1</span><span className="lab">{T("Dataset abierto", "Open Dataset", "Offener Datensatz")}</span></div>
           </div>
         </div>
@@ -343,7 +346,7 @@ function ProjectSection() {
       <div className="shell">
         <div className="sec-head">
           <div className="num">§ 01</div>
-          <h2 className="title">{T("El proyecto y yo", "The Project & Me", "Das Projekt und ich")}</h2>
+          <h2 className="title">{T("El proyecto", "The Project", "Das Projekt")}</h2>
         </div>
         <div className="project">
           <div className="text">
@@ -361,21 +364,6 @@ function ProjectSection() {
                 "Es öffnet Raum für kreative Arbeit – Essays, Kulturjournalismus, Kunst und Literatur – neben Forschung aus Musikethnologie, Anthropologie, Politikwissenschaft, Gender Studies und vergleichender Kulturanalyse. Ein Korpus entsteht und mit ihm neue Werkzeuge der Digital Humanities."
               )}
             </p>
-          </div>
-          <div className="card">
-            <div className="portrait">
-              <img loading="lazy" decoding="async" src="images/thumbs/oscar-aquite.webp" alt="Oscar Aquite Peña" />
-            </div>
-            <div className="name"><a href="author-oscar-aquite.html">Oscar Aquite</a></div>
-            <div className="role">{T("Fundador · Humanista digital", "Founder · Digital Humanist", "Gründer · Digital Humanist")}</div>
-            <p className="blurb">
-              {T(
-                "Investigador de las culturas del carnaval y de sus expresiones musicales y sociales. Master of Arts en Humanidades Digitales — Universität Regensburg (Alemania). Master of Arts en Etnomusicología — Universität Würzburg (Alemania). Maestría en Estudios Interdisciplinarios sobre Desarrollo — Universidad de los Andes (Bogotá, Colombia).",
-                "Researcher of carnival cultures and their musical and social expressions. Master of Arts, Digital Humanities — Universität Regensburg (Germany). Master of Arts, Ethnomusicology — Universität Würzburg (Germany). Master of Arts, Interdisciplinary Development Studies — Universidad de los Andes (Bogotá, Colombia).",
-                "Forscher zu Karnevalskulturen und ihren musikalischen und gesellschaftlichen Ausdrucksformen. Master of Arts, Digital Humanities — Universität Regensburg. Master of Arts, Musikethnologie — Universität Würzburg. Master of Arts, Interdisziplinäre Entwicklungsstudien — Universidad de los Andes (Bogotá, Kolumbien)."
-              )}
-            </p>
-            <a className="pf-more" href="author-oscar-aquite.html">{T("Ver perfil →", "View profile →", "Profil ansehen →")}</a>
           </div>
         </div>
       </div>
@@ -1079,7 +1067,7 @@ function Research() {
 const NFDI4C_LOGO = "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/NFDI4Culture_Logo.png/1920px-NFDI4Culture_Logo.png";
 const NEWS = [
   { logo: NFDI4C_LOGO, day: "9–11", month: T("nov 2026", "Nov 2026", "Nov. 2026"), date: T("Publicado el 20 oct 2026", "Posted 20 Oct 2026", "Veröffentlicht am 20. Okt. 2026"), title: T("Carnavarium se presenta en el 6.º Culture Community Plenary de NFDI4Culture", "Carnavarium presents at NFDI4Culture's 6th Culture Community Plenary", "Carnavarium auf dem 6. Culture Community Plenary von NFDI4Culture"), short: T("Carnavarium en el 6.º Plenary de NFDI4Culture · Bochum, 9–11 nov", "Carnavarium at NFDI4Culture's 6th Plenary · Bochum, 9–11 Nov", "Carnavarium beim 6. Plenary von NFDI4Culture · Bochum, 9.–11. Nov."), place: "Deutsches Bergbau-Museum · Bochum, DE", tag: T("Congreso", "Conference", "Konferenz"), href: "https://nfdi4culture.de/de/veranstaltungen/details/6th-culture-community-plenary.html" },
-  { day: "7", month: T("nov 2026", "Nov 2026", "Nov. 2026"), date: T("Publicado el 8 nov 2026", "Posted 8 Nov 2026", "Veröffentlicht am 8. Nov. 2026"), title: T("Oscar Aquite y Carnavarium en el workshop «Kultursensible Musikvermittlung», con la ponencia y actividad práctica «Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik»", "Oscar Aquite and Carnavarium at the workshop “Kultursensible Musikvermittlung”, with the talk and hands-on activity “Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik”", "Oscar Aquite und Carnavarium beim Workshop „Kultursensible Musikvermittlung“ mit Vortrag und Praxisübung „Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik“"), short: T("Carnavarium en el workshop «Kultursensible Musikvermittlung» · 7 nov", "Carnavarium at the workshop “Kultursensible Musikvermittlung” · 7 Nov", "Carnavarium beim Workshop „Kultursensible Musikvermittlung“ · 7. Nov."), tag: T("Workshop", "Workshop", "Workshop") },
+  { day: "7", month: T("nov 2026", "Nov 2026", "Nov. 2026"), date: T("Publicado el 8 nov 2026", "Posted 8 Nov 2026", "Veröffentlicht am 8. Nov. 2026"), title: T("Carnavarium en el workshop «Kultursensible Musikvermittlung», con la ponencia y actividad práctica «Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik»", "Carnavarium at the workshop “Kultursensible Musikvermittlung”, with the talk and hands-on activity “Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik”", "Carnavarium beim Workshop „Kultursensible Musikvermittlung“ mit Vortrag und Praxisübung „Ein Karneval voller Spannungen: Musikalische Aneignung in der kolumbianischen Karibik“"), short: T("Carnavarium en el workshop «Kultursensible Musikvermittlung» · 7 nov", "Carnavarium at the workshop “Kultursensible Musikvermittlung” · 7 Nov", "Carnavarium beim Workshop „Kultursensible Musikvermittlung“ · 7. Nov."), tag: T("Workshop", "Workshop", "Workshop") },
 ];
 
 function News() {
@@ -1143,7 +1131,7 @@ function Footer() {
         <div className="col">
           <h5>{T("Secciones", "Sections", "Rubriken")}</h5>
           <ul>
-            <li><a href="#project">{T("El proyecto y yo", "Project & Me", "Projekt und ich")}</a></li>
+            <li><a href="#project">{T("El proyecto", "The Project", "Das Projekt")}</a></li>
             <li><a href="#timeline">{T("El Carnaval", "The Carnival", "Der Karneval")}</a></li>
             <li><a href="#world">{T("Atlas", "Atlas", "Atlas")}</a></li>
             <li><a href="archive.html">{T("Archivo", "Archive", "Archiv")}</a></li>

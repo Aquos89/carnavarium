@@ -135,7 +135,7 @@ const UI = {
   nav: [["project", tr("Proyecto", "Project", "Projekt")], ["timeline", tr("El Carnaval", "The Carnival", "Der Karneval")], ["world", tr("Atlas", "Atlas", "Atlas")], ["archive", tr("Archivo", "Archive", "Archiv")], ["library", tr("Biblioteca", "Library", "Bibliothek")], ["research", tr("Taller", "Workshop", "Werkstatt")], ["news", tr("Noticias", "News", "News")]],
   sections: tr("Secciones", "Sections", "Rubriken"), contact: tr("Contacto", "Contact", "Kontakt"),
   dh: tr("Un proyecto de humanidades digitales", "A Digital Humanities Project", "Ein Digital-Humanities-Projekt"),
-  me: tr("El proyecto y yo", "Project & Me", "Projekt und ich"),
+  me: tr("El proyecto", "The Project", "Das Projekt"),
 };
 
 function ArchivePage() {
