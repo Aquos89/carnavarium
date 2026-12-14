@@ -62,6 +62,20 @@ fuentes: [
    [248, { es: "Cap. 10 · El descubrimiento de Bajtín", en: "Ch. 10 · Bakhtin’s Discovery", de: "Kap. 10 · Bachtins Entdeckung" }],
    [261, { es: "Epílogo", en: "Afterword", de: "Nachwort" }]
   ]
+ },
+ {
+  id: "aching-2002", teoria: "aching", href: "theory-aching.html", img: "images/thumbs/aching-card.webp", color: "#8a5cc2", idioma: "en",
+  autor: { es: "Aching", en: "Aching", de: "Aching" }, nombre: "Gerard Aching", apellido: "Aching", inicial: "G.", nombrePila: "Gerard",
+  titulo: "Masking and Power", subtitulo: "Carnival and Popular Culture in the Caribbean",
+  anio: 2002, lugar: "Minneapolis", editorial: "University of Minnesota Press",
+  paginas: { es: "Páginas de la edición impresa de University of Minnesota Press.", en: "Page numbers follow the University of Minnesota Press print edition.", de: "Seitenzahlen nach der Druckausgabe der University of Minnesota Press." },
+  caps: [
+   [1, { es: "Introducción · Máscara, desconocimiento, mímica", en: "Introduction · Masking, Misrecognition, Mimicry", de: "Einleitung · Maskierung, Verkennung, Mimikry" }],
+   [51, { es: "Cap. 1 · Desposesión, no posesión y autoposesión (Lovelace)", en: "Ch. 1 · Dispossession, Nonpossession, and Self-Possession (Lovelace)", de: "Kap. 1 · Enteignung, Nichtbesitz und Selbstbesitz (Lovelace)" }],
+   [73, { es: "Cap. 2 · Las nuevas visibilidades", en: "Ch. 2 · The New Visibilities", de: "Kap. 2 · Die neuen Sichtbarkeiten" }],
+   [101, { es: "Cap. 3 · Especularidad y lenguaje de la corpulencia (Cabrera Infante)", en: "Ch. 3 · Specularity and the Language of Corpulence (Cabrera Infante)", de: "Kap. 3 · Spiegelung und die Sprache der Leibesfülle (Cabrera Infante)" }],
+   [126, { es: "Cap. 4 · Hacer la vista gorda en nombre de la ley (Chamoiseau)", en: "Ch. 4 · Turning a Blind Eye in the Name of the Law (Chamoiseau)", de: "Kap. 4 · Im Namen des Gesetzes ein Auge zudrücken (Chamoiseau)" }]
+  ]
  }
 ],
 
@@ -73,7 +87,7 @@ temas: [
  { id: "poder", color: "#3f7cc0", etiqueta: { es: "Fiesta, licencia y poder", en: "Feast, licence and power", de: "Fest, Lizenz und Macht" }, desc: { es: "Fiesta oficial, libertad autorizada, válvula de escape.", en: "Official feast, authorised freedom, safety valve.", de: "Offizielles Fest, erlaubte Freiheit, Ventil." } },
  { id: "utopia", color: "#3fa58a", etiqueta: { es: "Utopía", en: "Utopia", de: "Utopie" }, desc: { es: "La segunda vida del pueblo y la nostalgia de los teóricos.", en: "The people’s second life and the theorists’ nostalgia.", de: "Das zweite Leben des Volkes und die Nostalgie der Theoretiker." } },
  { id: "espectaculo", color: "#c99a06", etiqueta: { es: "Sin candilejas", en: "No footlights", de: "Ohne Rampenlicht" }, desc: { es: "Vivir el carnaval o mirarlo: participación y representación.", en: "Living carnival or watching it: participation and representation.", de: "Karneval leben oder anschauen: Teilhabe und Darstellung." } },
- { id: "mascara", color: "#9b4f96", etiqueta: { es: "Máscara y bufón", en: "Mask and fool", de: "Maske und Narr" }, desc: { es: "Del bufón medieval al héroe abyecto moderno.", en: "From the medieval fool to the modern Abject Hero.", de: "Vom mittelalterlichen Narren zum modernen abjekten Helden." } },
+ { id: "mascara", color: "#9b4f96", etiqueta: { es: "Máscara y bufón", en: "Mask and fool", de: "Maske und Narr" }, desc: { es: "Del bufón medieval al héroe abyecto moderno y la máscara caribeña que revela.", en: "From the medieval fool to the modern Abject Hero and the Caribbean mask that reveals.", de: "Vom mittelalterlichen Narren zum modernen abjekten Helden und zur karibischen Maske, die enthüllt." } },
  { id: "sombra", color: "#8c2f2f", etiqueta: { es: "El lado amargo", en: "The bitter side", de: "Die bittere Seite" }, desc: { es: "Violencia, resentimiento y abyección dentro de la fiesta.", en: "Violence, ressentiment and abjection inside the feast.", de: "Gewalt, Ressentiment und Abjektion im Fest selbst." } },
  { id: "lectura", color: "#4f6d7a", etiqueta: { es: "Texto y lectura", en: "Text and reading", de: "Text und Lektüre" }, desc: { es: "Contextos, paratextos y críticos: cómo cambia lo que significa una fiesta escrita.", en: "Contexts, paratexts and critics: how the meaning of a written feast changes.", de: "Kontexte, Paratexte und Kritiker: wie sich die Bedeutung eines geschriebenen Festes wandelt." } }
 ],
@@ -319,6 +333,52 @@ citas: [
   t: { es: "La catástrofe contextual —no la razón, ni el entendimiento lingüístico común, ni el suave transcurrir del tiempo— es la condición previa de toda nueva revelación crítica.", de: "Die kontextuelle Katastrophe – nicht die Vernunft, nicht das gemeinsame sprachliche Verständnis, nicht der glatte Lauf der Zeit – ist die Voraussetzung neuer kritischer Einsicht." } },
 { id: "kn-drunk", f: "kinser-1990", p: 264, temas: ["risa"], c: ["convivialidad"], tono: "celebra",
   o: "Rabelais’s writing is not just well wrought and not just profound. It’s funny enough to get you drunk.",
-  t: { es: "La escritura de Rabelais no está solo bien hecha ni es solo profunda. Es tan divertida que emborracha.", de: "Rabelais’ Schreiben ist nicht nur gut gemacht und nicht nur tiefgründig. Es ist so komisch, dass es einen betrunken macht." } }
+  t: { es: "La escritura de Rabelais no está solo bien hecha ni es solo profunda. Es tan divertida que emborracha.", de: "Rabelais’ Schreiben ist nicht nur gut gemacht und nicht nur tiefgründig. Es ist so komisch, dass es einen betrunken macht." } },
+/* ---------- Aching ---------- */
+{ id: "ac-call-attention", f: "aching-2002", p: 2, temas: ["mascara"], c: ["mascara"], tono: "analiza",
+  o: "These reflections on forms of masking that call attention to rather than hide their practitioners have influenced the way I approach carnival and popular culture in this book.",
+  t: { es: "Estas reflexiones sobre formas de enmascaramiento que llaman la atención sobre quienes las practican, en lugar de esconderlos, han influido en mi manera de abordar el carnaval y la cultura popular en este libro.", de: "Diese Überlegungen zu Formen der Maskierung, die ihre Träger nicht verbergen, sondern die Aufmerksamkeit auf sie lenken, haben meine Herangehensweise an Karneval und Volkskultur in diesem Buch geprägt." } },
+{ id: "ac-shock", f: "aching-2002", p: 6, temas: ["mascara", "espectaculo"], c: ["desenmascaramiento"], tono: "analiza",
+  o: "In these accounts, demasking may be understood as an unexpected and undesirable ideological self-recognition (the shock of self-recognition) that is brought on by contact with a masked subject.",
+  t: { es: "En estos relatos, el desenmascaramiento puede entenderse como un autorreconocimiento ideológico inesperado e indeseado (el choque del autorreconocimiento) que provoca el contacto con un sujeto enmascarado.", de: "In diesen Berichten lässt sich Demaskierung als unerwartete und unerwünschte ideologische Selbsterkenntnis verstehen (der Schock der Selbsterkenntnis), die durch die Begegnung mit einem maskierten Subjekt ausgelöst wird." } },
+{ id: "ac-cynical-reason", f: "aching-2002", p: 7, temas: ["poder", "mascara"], c: ["razon-cinica"], tono: "advierte",
+  o: "[…] Žižek’s important argument that cynicism and, in particular, the mask of cynical reason are the ruling class’s response to the “plebian rejection of the official culture by means of irony and sarcasm” […].",
+  t: { es: "[…] el importante argumento de Žižek según el cual el cinismo y, en particular, la máscara de la razón cínica son la respuesta de la clase dominante al «rechazo plebeyo de la cultura oficial por medio de la ironía y el sarcasmo» […].", de: "[…] Žižeks wichtiges Argument, dass der Zynismus und insbesondere die Maske der zynischen Vernunft die Antwort der herrschenden Klasse auf die „plebejische Ablehnung der offiziellen Kultur durch Ironie und Sarkasmus“ sind […]." } },
+{ id: "ac-lower-frequency", f: "aching-2002", p: 8, temas: ["poder", "utopia"], c: ["frecuencia-baja"], tono: "analiza",
+  o: "[…] I recruit what Paul Gilroy has called politics “on a lower frequency,” a phrase that he employs to refer to traditions within the Black Atlantic in which the slaves’ expressions of their desire for liberation were played out under the noses of overseers in partly hidden public spaces […].",
+  t: { es: "[…] recurro a lo que Paul Gilroy ha llamado la política «en una frecuencia más baja», una expresión con la que se refiere a tradiciones del Atlántico negro en las que los esclavos expresaban su deseo de liberación bajo las narices de los capataces, en espacios públicos a medias ocultos […].", de: "[…] greife ich auf das zurück, was Paul Gilroy Politik „auf einer niedrigeren Frequenz“ genannt hat, eine Wendung für Traditionen des Black Atlantic, in denen die Sklaven ihren Wunsch nach Befreiung unter den Augen der Aufseher äußerten, in halb verborgenen öffentlichen Räumen […]." } },
+{ id: "ac-limited", f: "aching-2002", p: 15, temas: ["utopia", "inversion"], c: ["cultura-comica-popular"], tono: "advierte",
+  o: "Bakhtin’s work on Rabelais’s literature is of limited application to Caribbean carnivals and manifestations of popular culture because it elucidates homogeneous class formations […].",
+  t: { es: "La obra de Bajtín sobre la literatura de Rabelais tiene una aplicación limitada a los carnavales y las manifestaciones de la cultura popular del Caribe, porque explica formaciones de clase homogéneas […].", de: "Bachtins Arbeit über Rabelais’ Literatur ist auf die Karnevale und Erscheinungsformen der Volkskultur in der Karibik nur begrenzt anwendbar, weil sie homogene Klassenformationen erklärt […]." } },
+{ id: "ac-expertise", f: "aching-2002", p: 21, temas: ["poder"], c: ["frecuencia-baja"], tono: "celebra",
+  o: "Artistic and political expertise in the multiple uses of partly hidden public spaces is more complex a notion than the idea that carnivals are compulsively and ultimately subversive for the sake of being subversive.",
+  t: { es: "Saber usar de muchas maneras los espacios públicos a medias ocultos es algo más complejo que la idea de que los carnavales son compulsiva y definitivamente subversivos por el gusto de serlo.", de: "Die künstlerische und politische Kunst, halb verborgene öffentliche Räume vielfältig zu nutzen, ist komplexer als die Vorstellung, Karnevale seien zwanghaft und letztlich subversiv, nur um subversiv zu sein." } },
+{ id: "ac-mirror", f: "aching-2002", p: 30, temas: ["mascara", "cuerpo"], c: ["desconocimiento", "espejo-deformante", "negritud-hiperreal"], tono: "analiza",
+  o: "If misrecognition, in the way that I have posited it, is the result of an externally imposed image, a deformative mirror against which the black subjects that I have described struggled, then exaggeration, overdetermination, and hyperreal strategies may be considered the means by which they sought to repel these forms of destructive specularity.",
+  t: { es: "Si el desconocimiento, tal como lo he planteado, es el resultado de una imagen impuesta desde fuera, un espejo deformante contra el que lucharon los sujetos negros que he descrito, la exageración, la sobredeterminación y las estrategias hiperreales pueden considerarse los medios con que intentaron repeler estas formas de especularidad destructiva.", de: "Wenn die Verkennung, so wie ich sie gefasst habe, das Ergebnis eines von außen aufgezwungenen Bildes ist, eines verzerrenden Spiegels, gegen den die beschriebenen schwarzen Subjekte ankämpften, dann können Übertreibung, Überdeterminierung und hyperreale Strategien als die Mittel gelten, mit denen sie diese Formen zerstörerischer Spiegelung abzuwehren suchten." } },
+{ id: "ac-dragon", f: "aching-2002", p: 71, temas: ["mascara", "espectaculo"], c: ["desenmascaramiento", "enmascaramiento-sin-disfraz"], tono: "celebra",
+  o: "Frightening the population into seeing and acknowledging social injustices, that is to say, demasking the public, is the mark of a successful dragon mask and dance.",
+  t: { es: "Asustar a la población para que vea y reconozca las injusticias sociales, es decir, desenmascarar al público, es la marca de una máscara y una danza de dragón logradas.", de: "Die Bevölkerung so zu erschrecken, dass sie soziale Ungerechtigkeiten sieht und anerkennt, das heißt das Publikum zu demaskieren, ist das Kennzeichen einer gelungenen Drachenmaske und eines gelungenen Drachentanzes." } },
+{ id: "ac-big-business", f: "aching-2002", p: 79, temas: ["poder", "utopia"], c: ["todos-somos-uno", "nuevas-visibilidades"], tono: "advierte",
+  o: "“Carnival is big business” is the saying that seems to have replaced the “all o’ we is one” […].",
+  t: { es: "«El carnaval es un gran negocio» es el dicho que parece haber sustituido al «all o’ we is one» («todos somos uno») […].", de: "„Karneval ist ein großes Geschäft“ ist der Spruch, der das „all o’ we is one“ („wir sind alle eins“) abgelöst zu haben scheint […]." } },
+{ id: "ac-mimicry", f: "aching-2002", p: 95, temas: ["mascara", "poder"], c: ["mimica", "respetabilidad"], tono: "advierte",
+  o: "Mimicry is not the property of the oppressed.",
+  t: { es: "La mímica no es propiedad de los oprimidos.", de: "Mimikry ist nicht das Eigentum der Unterdrückten." } },
+{ id: "ac-seriousness", f: "aching-2002", p: 98, temas: ["poder", "espectaculo"], c: ["privatizacion", "todos-somos-uno"], tono: "advierte",
+  o: "[…] it is peculiar to be writing about dancing, masquerading, and having a good time with such weighty seriousness. But there exists a deeper and more troubling seriousness than the one that I have assumed in this chapter in particular—and that is the official espousing and staging of an ideology of national unity at the same time that the privatization of public space is given free rein.",
+  t: { es: "[…] resulta curioso escribir sobre bailar, disfrazarse y pasarlo bien con una seriedad tan grave. Pero existe una seriedad más profunda y más inquietante que la que he adoptado en este capítulo en particular: la adopción y la puesta en escena oficiales de una ideología de unidad nacional al mismo tiempo que se da rienda suelta a la privatización del espacio público.", de: "[…] es ist seltsam, mit solch gewichtigem Ernst über Tanzen, Maskerade und Vergnügen zu schreiben. Doch es gibt einen tieferen und beunruhigenderen Ernst als den, den ich in diesem Kapitel angenommen habe: das offizielle Bekenntnis zu einer Ideologie nationaler Einheit und ihre Inszenierung, während zugleich der Privatisierung des öffentlichen Raums freie Hand gelassen wird." } },
+{ id: "ac-crowd-control", f: "aching-2002", p: 98, temas: ["poder", "espectaculo"], c: ["privatizacion"], tono: "advierte",
+  o: "Hence, the economics of participation in carnival is currently the favored form of crowd control.",
+  t: { es: "Por eso, la economía de la participación en el carnaval es hoy la forma preferida de controlar a la multitud.", de: "Daher ist die Ökonomie der Teilnahme am Karneval derzeit die bevorzugte Form der Massenkontrolle." } },
+{ id: "ac-choteo", f: "aching-2002", p: 125, temas: ["risa", "mascara"], c: ["choteo"], tono: "analiza",
+  o: "Códac’s choteo is never uttered openly but thought in privacy and as nostalgia.",
+  t: { es: "El choteo de Códac nunca se dice en voz alta: se piensa en privado y como nostalgia.", de: "Códacs Choteo wird nie offen ausgesprochen, sondern im Stillen und als Nostalgie gedacht." } },
+{ id: "ac-conteur", f: "aching-2002", p: 131, temas: ["mascara", "poder"], c: ["conteur"], tono: "celebra",
+  o: "With the gradual disappearance of the maroon, day-to-day anticolonial resistance was left to the conteur, the principal disseminator on the plantation of an “oraliture créole” […].",
+  t: { es: "Con la desaparición gradual del cimarrón, la resistencia anticolonial cotidiana quedó en manos del conteur, el principal difusor en la plantación de una «oraliture créole» […].", de: "Mit dem allmählichen Verschwinden der Maroons blieb der alltägliche antikoloniale Widerstand dem Conteur überlassen, dem wichtigsten Verbreiter einer „oraliture créole“ auf der Plantage […]." } },
+{ id: "ac-demasking-task", f: "aching-2002", p: 151, temas: ["poder", "mascara"], c: ["desenmascaramiento", "ceguera-oficial"], tono: "advierte",
+  o: "Demasking the means by which private interests get promoted as collective or national will still remain a straightforward critical task.",
+  t: { es: "Desenmascarar los medios con que se promueven intereses privados como si fueran la voluntad colectiva o nacional sigue siendo una tarea crítica sencilla.", de: "Die Mittel zu demaskieren, mit denen private Interessen als kollektiver oder nationaler Wille ausgegeben werden, bleibt eine schlichte kritische Aufgabe." } }
 ]
 };

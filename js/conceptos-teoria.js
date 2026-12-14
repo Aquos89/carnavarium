@@ -3,6 +3,24 @@ window.CONCEPTOS_TEORIA = {
   "descripcion": "Conceptos clave de las páginas de teoría del carnaval de Carnavarium y sus relaciones. Generado por tools/build-conceptos.mjs a partir de theory-*.html; no editar a mano.",
   "teorias": [
     {
+      "id": "aching",
+      "href": "theory-aching.html",
+      "titulo": {
+        "es": "El carnaval caribeño según Aching",
+        "en": "Caribbean carnival according to Aching",
+        "de": "Der karibische Karneval nach Aching"
+      },
+      "autor": {
+        "es": "Aching",
+        "en": "Aching",
+        "de": "Aching"
+      },
+      "nombre": "Gerard Aching",
+      "obra": "Masking and Power: Carnival and Popular Culture in the Caribbean",
+      "anio": 2002,
+      "color": "#8a5cc2"
+    },
+    {
       "id": "bakhtin",
       "href": "theory-bakhtin.html",
       "titulo": {
@@ -132,6 +150,262 @@ window.CONCEPTOS_TEORIA = {
   },
   "conceptos": [
     {
+      "id": "mascara",
+      "etiqueta": {
+        "es": "Máscara",
+        "en": "Mask",
+        "de": "Maske"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#revelar",
+          "secciones": [
+            "revelar"
+          ],
+          "def": {
+            "es": "Para Aching, en el Caribe la máscara no siempre esconde: puede llamar la atención sobre quien la lleva. Es una táctica para negociar quién ve, quién no ve y quién se niega a ver.",
+            "en": "For Aching, in the Caribbean the mask does not always hide: it can call attention to its wearer. It is a tactic for negotiating who sees, who fails to see and who refuses to see.",
+            "de": "Für Aching verbirgt die Maske in der Karibik nicht immer: Sie kann die Aufmerksamkeit auf ihren Träger lenken. Sie ist eine Taktik, um auszuhandeln, wer sieht, wer nicht sieht und wer nicht sehen will."
+          },
+          "texto": {
+            "es": [
+              "máscaras"
+            ],
+            "en": [
+              "masks"
+            ],
+            "de": [
+              "Masken"
+            ]
+          }
+        },
+        {
+          "teoria": "bakhtin",
+          "href": "theory-bakhtin.html#romantico",
+          "secciones": [
+            "romantico"
+          ],
+          "def": {
+            "es": "Encarna el principio de juego de la vida: transferencias, metamorfosis, violación de las fronteras naturales, burla y apodos. De ella derivan la parodia y la caricatura.",
+            "en": "It embodies life as play: transfers, metamorphoses, the breaking of natural boundaries, mockery and nicknames. Parody and caricature derive from it.",
+            "de": "Sie verkörpert das Spielprinzip des Lebens: Übertragungen, Verwandlungen, Grenzüberschreitungen, Spott und Spitznamen. Parodie und Karikatur leiten sich von ihr ab."
+          },
+          "texto": {
+            "es": [
+              "la máscara"
+            ],
+            "en": [
+              "the mask"
+            ],
+            "de": [
+              "die Maske"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desenmascaramiento",
+      "etiqueta": {
+        "es": "Desenmascaramiento",
+        "en": "Demasking",
+        "de": "Demaskierung"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#revelar",
+          "secciones": [
+            "revelar",
+            "postura"
+          ],
+          "def": {
+            "es": "El momento en que quien mira descubre su propia posición ideológica ante el enmascarado: un choque de autorreconocimiento. También, la tarea crítica de quitar la máscara a los poderosos.",
+            "en": "The moment in which the onlooker discovers his or her own ideological position before the masked subject: a shock of self-recognition. Also the critical task of removing the mask from the powerful.",
+            "de": "Der Augenblick, in dem der Betrachter seine eigene ideologische Stellung gegenüber dem Maskierten erkennt: ein Schock der Selbsterkenntnis. Auch die kritische Aufgabe, den Mächtigen die Maske abzunehmen."
+          },
+          "texto": {
+            "es": [
+              "desenmascaramiento",
+              "Mirar otra vez, de otra manera."
+            ],
+            "en": [
+              "demasking",
+              "Look again, differently."
+            ],
+            "de": [
+              "Demaskierung",
+              "Noch einmal anders hinsehen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "razon-cinica",
+      "etiqueta": {
+        "es": "Máscara de la razón cínica",
+        "en": "Mask of cynical reason",
+        "de": "Maske der zynischen Vernunft"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#revelar",
+          "secciones": [
+            "revelar"
+          ],
+          "def": {
+            "es": "Tomada de Žižek: quienes mandan saben que su máscara ideológica no coincide con la realidad y la conservan igualmente. Exigen moral y obediencia mientras siguen con sus prácticas.",
+            "en": "Taken from Žižek: those in power know their ideological mask does not match reality and keep it on anyway. They demand morality and obedience while carrying on with their practices.",
+            "de": "Von Žižek übernommen: Die Herrschenden wissen, dass ihre ideologische Maske nicht der Wirklichkeit entspricht, und behalten sie trotzdem. Sie fordern Moral und Gehorsam und setzen ihre Praktiken fort."
+          },
+          "texto": {
+            "es": [
+              "máscara de la razón cínica"
+            ],
+            "en": [
+              "mask of cynical reason"
+            ],
+            "de": [
+              "Maske der zynischen Vernunft"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "frecuencia-baja",
+      "etiqueta": {
+        "es": "Política en una frecuencia más baja",
+        "en": "Politics on a lower frequency",
+        "de": "Politik auf niedrigerer Frequenz"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#revelar",
+          "secciones": [
+            "revelar",
+            "postura"
+          ],
+          "def": {
+            "es": "Idea de Gilroy: la política de quienes expresan su deseo de libertad bajo las narices del poder, en espacios públicos a medias ocultos. Busca visibilidad, no derribar el orden.",
+            "en": "Gilroy’s idea: the politics of those who express their desire for freedom under the noses of power, in partly hidden public spaces. It seeks visibility, not the overthrow of the order.",
+            "de": "Gilroys Idee: die Politik derer, die ihren Freiheitswunsch unter den Augen der Macht äußern, in halb verborgenen öffentlichen Räumen. Sie sucht Sichtbarkeit, nicht den Sturz der Ordnung."
+          },
+          "texto": {
+            "es": [
+              "política «en una frecuencia más baja»",
+              "Juzgar la fiesta por lo que hace visible."
+            ],
+            "en": [
+              "politics “on a lower frequency”",
+              "Judge the feast by what it makes visible."
+            ],
+            "de": [
+              "Politik „auf einer niedrigeren Frequenz“",
+              "Das Fest nach dem beurteilen, was es sichtbar macht."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "negritud-hiperreal",
+      "etiqueta": {
+        "es": "Negrura hiperreal",
+        "en": "Hyperreal blackness",
+        "de": "Hyperreale Schwärze"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#negro",
+          "secciones": [
+            "negro",
+            "postura"
+          ],
+          "def": {
+            "es": "Los enmascarados negros que se pintaban aún más de negro en Trinidad, Cuba y Martinica. Su exageración no oculta: maximiza la visibilidad social y desenmascara a quien mira.",
+            "en": "The black maskers who painted themselves blacker still in Trinidad, Cuba and Martinique. Their exaggeration does not conceal: it maximizes social visibility and demasks the onlooker.",
+            "de": "Die schwarzen Maskierten, die sich in Trinidad, Kuba und Martinique noch schwärzer anmalten. Ihre Übertreibung verbirgt nicht: Sie maximiert die soziale Sichtbarkeit und demaskiert den Betrachter."
+          },
+          "texto": {
+            "es": [
+              "negrura hiperreal",
+              "Una máscara puede decir «aquí estoy»."
+            ],
+            "en": [
+              "hyperreal blackness",
+              "A mask can say “here I am”."
+            ],
+            "de": [
+              "hyperreale Schwärze",
+              "Eine Maske kann „hier bin ich“ sagen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "licencia",
+      "etiqueta": {
+        "es": "Licencia",
+        "en": "Licence",
+        "de": "Lizenz"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#negro",
+          "secciones": [
+            "negro"
+          ],
+          "def": {
+            "es": "El breve periodo de licencia social del carnaval permitió a los enmascarados negros exagerar su negrura en público. Pero la licencia tiene sus pactos, como la propina que calma al enmascarado.",
+            "en": "Carnival’s brief period of social license allowed black maskers to exaggerate their blackness in public. But license has its pacts, like the small fee that calms the masker.",
+            "de": "Die kurze Zeit karnevalesker Freizügigkeit erlaubte den schwarzen Maskierten, ihre Schwärze öffentlich zu übertreiben. Doch die Lizenz hat ihre Abmachungen, wie das Trinkgeld, das den Maskierten besänftigt."
+          },
+          "texto": {
+            "es": [
+              "licencia social"
+            ],
+            "en": [
+              "license"
+            ],
+            "de": [
+              "Freizügigkeit"
+            ]
+          }
+        },
+        {
+          "teoria": "bernstein",
+          "href": "theory-bernstein.html#saturnales",
+          "secciones": [
+            "saturnales"
+          ],
+          "def": {
+            "es": "El permiso para decir lo que se piensa sin importar el rango, como en las Saturnales romanas. Una libertad concedida, y por tanto limitada.",
+            "en": "Permission to speak one’s mind regardless of rank, as in the Roman Saturnalia. A granted freedom, and therefore a limited one.",
+            "de": "Die Erlaubnis, ungeachtet des Ranges seine Meinung zu sagen, wie bei den römischen Saturnalien. Eine gewährte und darum begrenzte Freiheit."
+          },
+          "texto": {
+            "es": [
+              "licencia"
+            ],
+            "en": [
+              "licence"
+            ],
+            "de": [
+              "frei aussprechen"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "cultura-comica-popular",
       "etiqueta": {
         "es": "Cultura cómica popular",
@@ -139,6 +413,29 @@ window.CONCEPTOS_TEORIA = {
         "de": "Volkstümliche Lachkultur"
       },
       "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "Aching critica el populismo optimista de Bajtín: un pueblo indiferenciado que poco tiene que ver con las poblaciones multiétnicas y divididas por clase de los carnavales caribeños.",
+            "en": "Aching criticises Bakhtin’s optimistic populism: an undifferentiated people that has little to do with the multiethnic, class-divided populations of Caribbean carnivals.",
+            "de": "Aching kritisiert Bachtins optimistischen Populismus: ein undifferenziertes Volk, das wenig mit den multiethnischen, nach Klassen geteilten Bevölkerungen karibischer Karnevale zu tun hat."
+          },
+          "texto": {
+            "es": [
+              "populismo optimista"
+            ],
+            "en": [
+              "optimistic populism"
+            ],
+            "de": [
+              "optimistischen Populismus"
+            ]
+          }
+        },
         {
           "teoria": "bakhtin",
           "href": "theory-bakhtin.html#segunda-vida",
@@ -159,6 +456,854 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "volkstümliche Lachkultur"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "alto-y-bajo",
+      "etiqueta": {
+        "es": "Lo alto y lo bajo",
+        "en": "High and low",
+        "de": "Oben und unten"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "La pareja de Bajtín sirvió para equiparar lo alto con el colonizador y lo bajo con el colonizado. Tras la independencia, señala Aching, habla sobre todo de antagonismos locales.",
+            "en": "Bakhtin’s pair was recruited to equate high with the colonizer and low with the colonized. After independence, Aching notes, it mostly speaks of local antagonisms.",
+            "de": "Bachtins Begriffspaar diente dazu, oben mit dem Kolonisator und unten mit den Kolonisierten gleichzusetzen. Nach der Unabhängigkeit, so Aching, spricht es vor allem von lokalen Gegensätzen."
+          },
+          "texto": {
+            "es": [
+              "lo alto y lo bajo"
+            ],
+            "en": [
+              "high and low"
+            ],
+            "de": [
+              "Oben und Unten"
+            ]
+          }
+        },
+        {
+          "teoria": "bakhtin",
+          "href": "theory-bakhtin.html#grotesco",
+          "secciones": [
+            "grotesco"
+          ],
+          "def": {
+            "es": "En el grotesco, lo alto y lo bajo tienen sentido topográfico: el cielo y la tierra en el cosmos; el rostro y el vientre en el cuerpo.",
+            "en": "In the grotesque, high and low have a topographical meaning: sky and earth in the cosmos; face and belly in the body.",
+            "de": "Im Grotesken haben Oben und Unten einen topografischen Sinn: Himmel und Erde im Kosmos, Gesicht und Bauch im Körper."
+          },
+          "texto": {
+            "es": [
+              "lo alto y lo bajo"
+            ],
+            "en": [
+              "high and low"
+            ],
+            "de": [
+              "Oben und unten"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#andouilles",
+          "secciones": [
+            "andouilles"
+          ],
+          "def": {
+            "es": "La lección del cerdo a Minerva: en carnaval el estómago instruye a la cabeza, lo bajo domina a lo alto y la tierra se hace pasar por cielo.",
+            "en": "The pig’s lesson to Minerva: in carnival the stomach instructs the head, the low rules the high and earth passes for heaven.",
+            "de": "Die Lektion des Schweins an Minerva: Im Karneval belehrt der Magen den Kopf, das Niedere beherrscht das Hohe, und die Erde gibt sich als Himmel aus."
+          },
+          "texto": {
+            "es": [
+              "el estómago instruye a la cabeza, lo bajo domina a lo alto"
+            ],
+            "en": [
+              "the stomach instructs the head, the low dominates the high"
+            ],
+            "de": [
+              "der Magen den Kopf belehrt, das Niedrige das Hohe beherrscht"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "realismo-grotesco",
+      "etiqueta": {
+        "es": "Realismo grotesco",
+        "en": "Grotesque realism",
+        "de": "Grotesker Realismus"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "Siguiendo a Holquist, Aching lo lee como un ataque enmascarado al realismo socialista: una sobredeterminación política, la misma estrategia que usan los enmascarados para hacerse ver.",
+            "en": "Following Holquist, Aching reads it as a masked attack on socialist realism: a political overdetermination, the same strategy maskers use to make themselves seen.",
+            "de": "Mit Holquist liest Aching ihn als maskierten Angriff auf den sozialistischen Realismus: eine politische Überdeterminierung, dieselbe Strategie, mit der Maskierte sich sichtbar machen."
+          },
+          "texto": {
+            "es": [
+              "realismo grotesco"
+            ],
+            "en": [
+              "grotesque realism"
+            ],
+            "de": [
+              "grotesken Realismus"
+            ]
+          }
+        },
+        {
+          "teoria": "bakhtin",
+          "href": "theory-bakhtin.html#grotesco",
+          "secciones": [
+            "grotesco"
+          ],
+          "def": {
+            "es": "El sistema de imágenes de la cultura cómica popular, en el que comer, beber, el vientre, el sexo y el parto son universales, festivos y positivos.",
+            "en": "The image system of folk humour, in which eating, drinking, the belly, sex and birth are universal, festive and positive.",
+            "de": "Das Bildsystem der volkstümlichen Lachkultur, in dem Essen, Trinken, Bauch, Sexualität und Geburt universal, festlich und positiv sind."
+          },
+          "texto": {
+            "es": [
+              "realismo grotesco"
+            ],
+            "en": [
+              "grotesque realism"
+            ],
+            "de": [
+              "grotesken Realismus"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "Lo que Kinser salva de Bajtín: la agresividad, el ciclo de nacimiento y renacimiento y el cuerpo inacabado del humor popular tienen una coherencia filosófica propia.",
+            "en": "What Kinser keeps from Bakhtin: the aggressiveness, the cycle of birth and rebirth and the unfinished body of folk humour have a philosophical coherence of their own.",
+            "de": "Was Kinser von Bachtin bewahrt: Aggressivität, der Kreislauf von Geburt und Wiedergeburt und der unfertige Körper des Volkshumors haben eine eigene philosophische Kohärenz."
+          },
+          "texto": {
+            "es": [
+              "realismo grotesco"
+            ],
+            "en": [
+              "grotesque realism"
+            ],
+            "de": [
+              "grotesker Realismus"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grotesco-romantico",
+      "etiqueta": {
+        "es": "Grotesco romántico",
+        "en": "Romantic grotesque",
+        "de": "Romantische Groteske"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "Según la historia de Bajtín que Aching retoma, el romanticismo dio a la máscara su negatividad: oculta, engaña, y detrás acecha la nada. De ahí viene la sospecha de los poderosos ante la máscara.",
+            "en": "According to Bakhtin’s history, which Aching takes up, Romanticism gave the mask its negativity: it hides, deceives, and nothingness lurks behind it. Hence the suspicion of the powerful toward the mask.",
+            "de": "Nach Bachtins Geschichte, die Aching aufgreift, gab die Romantik der Maske ihre Negativität: Sie verbirgt, täuscht, und dahinter lauert das Nichts. Daher rührt der Verdacht der Mächtigen gegenüber der Maske."
+          },
+          "texto": {
+            "es": [
+              "máscara romántica"
+            ],
+            "en": [
+              "Romantic mask"
+            ],
+            "de": [
+              "romantische Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "bakhtin",
+          "href": "theory-bakhtin.html#historia",
+          "secciones": [
+            "historia"
+          ],
+          "def": {
+            "es": "Un «grotesco de cámara»: el carnaval que el individuo vive a solas. La risa se atenúa en humor, ironía y sarcasmo, y el mundo se vuelve terrible y ajeno.",
+            "en": "A “chamber grotesque”: carnival experienced by the individual alone. Laughter fades into humour, irony and sarcasm, and the world turns terrible and alien.",
+            "de": "Ein „Kammergroteskes“: ein Karneval, den der Einzelne allein erlebt. Das Lachen schwächt sich zu Humor, Ironie und Sarkasmus ab, die Welt wird schrecklich und fremd."
+          },
+          "texto": {
+            "es": [
+              "«grotesco de cámara»"
+            ],
+            "en": [
+              "“chamber grotesque”"
+            ],
+            "de": [
+              "„Kammergroteske“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mundo-al-reves",
+      "etiqueta": {
+        "es": "Mundo al revés",
+        "en": "World upside down",
+        "de": "Verkehrte Welt"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#bajtin",
+          "secciones": [
+            "bajtin"
+          ],
+          "def": {
+            "es": "Aching desconfía de la simple inversión: afirmar que existe una historia «no oficial» solo cambia la perspectiva de lo alto a lo bajo, sin explicar cómo la máscara reordena quién sabe qué.",
+            "en": "Aching distrusts mere inversion: claiming that an “unofficial” history exists only shifts the perspective from high to low, without explaining how the mask rearranges who knows what.",
+            "de": "Aching misstraut der bloßen Umkehrung: Zu behaupten, es gebe eine „inoffizielle“ Geschichte, verschiebt nur die Perspektive von oben nach unten, ohne zu erklären, wie die Maske neu ordnet, wer was weiß."
+          },
+          "texto": {
+            "es": [
+              "inversión"
+            ],
+            "en": [
+              "inversion"
+            ],
+            "de": [
+              "Umkehrung"
+            ]
+          }
+        },
+        {
+          "teoria": "bakhtin",
+          "href": "theory-bakhtin.html#al-reves",
+          "secciones": [
+            "al-reves"
+          ],
+          "def": {
+            "es": "La segunda vida del carnaval como parodia de la vida ordinaria: lo alto y lo bajo, el derecho y el revés, permutan sin cesar. Al negar, renueva.",
+            "en": "Carnival’s second life as a parody of ordinary life: high and low, front and back, constantly change places. In negating, it renews.",
+            "de": "Das zweite Leben des Karnevals als Parodie des gewöhnlichen Lebens: Oben und unten, Vorder- und Rückseite tauschen ständig die Plätze. Indem es verneint, erneuert es."
+          },
+          "texto": {
+            "es": [
+              "«mundo al revés»"
+            ],
+            "en": [
+              "“world inside out”"
+            ],
+            "de": [
+              "„verkehrte Welt“"
+            ]
+          }
+        },
+        {
+          "teoria": "bernstein",
+          "href": "theory-bernstein.html#postura",
+          "secciones": [
+            "postura"
+          ],
+          "def": {
+            "es": "Las inversiones carnavalescas también tuvieron víctimas: motines, pogromos, burlas contra los más débiles. La risa que golpea hacia abajo no es la que golpea hacia arriba.",
+            "en": "Carnival inversions had victims too: riots, pogroms, mockery of the weakest. Laughter that punches down is not the same as laughter that punches up.",
+            "de": "Karnevaleske Umkehrungen hatten auch Opfer: Unruhen, Pogrome, Spott über die Schwächsten. Lachen, das nach unten tritt, ist nicht dasselbe wie Lachen nach oben."
+          },
+          "texto": {
+            "es": [
+              "inversiones carnavalescas"
+            ],
+            "en": [
+              "inversions"
+            ],
+            "de": [
+              "Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#quaresmeprenant",
+          "secciones": [
+            "quaresmeprenant"
+          ],
+          "def": {
+            "es": "Las inversiones sociales del carnaval: los hombres se vuelven animales, las mujeres se visten de hombre, los cristianos se portan como paganos. Para Kinser, limitadas y locales.",
+            "en": "Carnival’s social inversions: men become animals, women dress as men, Christians act as pagans. For Kinser they are limited and local.",
+            "de": "Die sozialen Umkehrungen des Karnevals: Männer werden zu Tieren, Frauen kleiden sich als Männer, Christen benehmen sich wie Heiden. Für Kinser begrenzt und lokal."
+          },
+          "texto": {
+            "es": [
+              "inversiones sociales"
+            ],
+            "en": [
+              "social inversions"
+            ],
+            "de": [
+              "sozialen Umkehrungen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desconocimiento",
+      "etiqueta": {
+        "es": "Desconocimiento",
+        "en": "Misrecognition",
+        "de": "Verkennung"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#espejos",
+          "secciones": [
+            "espejos"
+          ],
+          "def": {
+            "es": "La méconnaissance de Lacan: el sujeto se identifica de manera imperfecta con su imagen en el espejo. Aching la lleva a lo social, donde la imagen la imponen otros.",
+            "en": "Lacan’s méconnaissance: the subject identifies imperfectly with its image in the mirror. Aching carries it into the social, where the image is imposed by others.",
+            "de": "Lacans méconnaissance: Das Subjekt identifiziert sich unvollkommen mit seinem Spiegelbild. Aching überträgt sie ins Soziale, wo andere das Bild aufzwingen."
+          },
+          "texto": {
+            "es": [
+              "desconocimiento"
+            ],
+            "en": [
+              "misrecognition"
+            ],
+            "de": [
+              "Verkennung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "espejo-deformante",
+      "etiqueta": {
+        "es": "Espejo deformante",
+        "en": "Deformative mirror",
+        "de": "Verzerrender Spiegel"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#espejos",
+          "secciones": [
+            "espejos"
+          ],
+          "def": {
+            "es": "La imagen degradante que una sociedad racista sostiene ante sujetos que no la han pedido. Hay que luchar a la vez contra el espejo y contra las manos que lo sostienen.",
+            "en": "The degrading image a racist society holds up to unwilling subjects. One must struggle at once against the mirror and against the hands that extend it.",
+            "de": "Das herabsetzende Bild, das eine rassistische Gesellschaft Subjekten vorhält, die es nicht wollen. Man muss zugleich gegen den Spiegel und gegen die Hände kämpfen, die ihn halten."
+          },
+          "texto": {
+            "es": [
+              "espejo deformante"
+            ],
+            "en": [
+              "deformative mirror"
+            ],
+            "de": [
+              "verzerrender Spiegel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "doble-conciencia",
+      "etiqueta": {
+        "es": "Doble conciencia",
+        "en": "Double-consciousness",
+        "de": "Doppeltes Bewusstsein"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#espejos",
+          "secciones": [
+            "espejos"
+          ],
+          "def": {
+            "es": "La idea de Du Bois: mirarse siempre a través de los ojos de los demás. Aching la ve cuando el espejo deformante se interioriza, como en el poeta de Césaire que se ríe de otro hombre negro.",
+            "en": "Du Bois’s idea: always looking at oneself through the eyes of others. Aching sees it when the deformative mirror is internalised, as in Césaire’s poet laughing at another black man.",
+            "de": "Du Bois’ Idee: sich immer durch die Augen anderer sehen. Aching findet sie, wenn der verzerrende Spiegel verinnerlicht wird, wie bei Césaires Dichter, der über einen anderen Schwarzen lacht."
+          },
+          "texto": {
+            "es": [
+              "doble conciencia"
+            ],
+            "en": [
+              "double-consciousness"
+            ],
+            "de": [
+              "doppeltes Bewusstsein"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mimica",
+      "etiqueta": {
+        "es": "Mímica",
+        "en": "Mimicry",
+        "de": "Mimikry"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#mimica",
+          "secciones": [
+            "mimica"
+          ],
+          "def": {
+            "es": "No imitación estéril, sino camuflaje: la manera de inscribirse en el cuadro y hacerse reconocer en el espacio público. Para Aching, una forma de acción improvisada.",
+            "en": "Not sterile imitation but camouflage: the way of being inscribed in the picture and acknowledged in public space. For Aching, a form of improvisational agency.",
+            "de": "Keine sterile Nachahmung, sondern Tarnung: die Art, sich ins Bild einzuschreiben und im öffentlichen Raum anerkannt zu werden. Für Aching eine Form improvisierten Handelns."
+          },
+          "texto": {
+            "es": [
+              "mímica"
+            ],
+            "en": [
+              "mimicry"
+            ],
+            "de": [
+              "Mimikry"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "repeticion-e-improvisacion",
+      "etiqueta": {
+        "es": "Repetición e improvisación",
+        "en": "Repetition and improvisation",
+        "de": "Wiederholung und Improvisation"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#mimica",
+          "secciones": [
+            "mimica"
+          ],
+          "def": {
+            "es": "Siguiendo a Drewal: lo repetido nunca es igual a su original, y dentro de la repetición cabe la improvisación, como en la llamada y respuesta o en el combate de los dragones.",
+            "en": "Following Drewal: what is repeated is never the same as its original, and within repetition there is room for improvisation, as in call and response or the dragons’ fight.",
+            "de": "Mit Drewal: Das Wiederholte ist nie gleich seinem Original, und in der Wiederholung ist Platz für Improvisation, wie in Ruf und Antwort oder im Kampf der Drachen."
+          },
+          "texto": {
+            "es": [
+              "repetición"
+            ],
+            "en": [
+              "repetition"
+            ],
+            "de": [
+              "Wiederholung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desposesion",
+      "etiqueta": {
+        "es": "Desposesión",
+        "en": "Dispossession",
+        "de": "Enteignung"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#dragon",
+          "secciones": [
+            "dragon"
+          ],
+          "def": {
+            "es": "El abandono político de los barrios pobres de Puerto España tras la independencia de 1962, que la retórica de la nación libre oculta.",
+            "en": "The political abandonment of Port of Spain’s poor neighbourhoods after independence in 1962, disguised by the rhetoric of the free nation.",
+            "de": "Das politische Im-Stich-Lassen der armen Viertel von Port of Spain nach der Unabhängigkeit 1962, das die Rhetorik der freien Nation verdeckt."
+          },
+          "texto": {
+            "es": [
+              "desposesión"
+            ],
+            "en": [
+              "Dispossession"
+            ],
+            "de": [
+              "Enteignung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-posesion",
+      "etiqueta": {
+        "es": "No posesión",
+        "en": "Nonpossession",
+        "de": "Nichtbesitz"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#dragon",
+          "secciones": [
+            "dragon"
+          ],
+          "def": {
+            "es": "La ideología de Calvary Hill en la novela de Lovelace: llevar la pobreza como una posesión, herencia de la resistencia de cimarrones y rebeldes.",
+            "en": "The ideology of Calvary Hill in Lovelace’s novel: holding poverty as a possession, the legacy of the resistance of maroons and rebels.",
+            "de": "Die Ideologie des Calvary Hill in Lovelaces Roman: die Armut wie einen Besitz halten, als Erbe des Widerstands von Maroons und Rebellen."
+          },
+          "texto": {
+            "es": [
+              "no posesión"
+            ],
+            "en": [
+              "Nonpossession"
+            ],
+            "de": [
+              "Nichtbesitz"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "autoposesion",
+      "etiqueta": {
+        "es": "Autoposesión",
+        "en": "Self-possession",
+        "de": "Selbstbesitz"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#dragon",
+          "secciones": [
+            "dragon"
+          ],
+          "def": {
+            "es": "La búsqueda de Aldrick cuando abandona el dragón: poseer cosas sin ser poseído por ellas. No es individualismo, sino una manera de vivir las contradicciones de la nación.",
+            "en": "Aldrick’s quest once he gives up the dragon: to possess things without being possessed by them. Not individualism but a way of living the nation’s contradictions.",
+            "de": "Aldricks Suche, als er den Drachen aufgibt: Dinge besitzen, ohne von ihnen besessen zu werden. Kein Individualismus, sondern eine Art, die Widersprüche der Nation zu leben."
+          },
+          "texto": {
+            "es": [
+              "autoposesión"
+            ],
+            "en": [
+              "self-possession"
+            ],
+            "de": [
+              "Selbstbesitz"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "todos-somos-uno",
+      "etiqueta": {
+        "es": "«All o’ we is one»",
+        "en": "“All o’ we is one”",
+        "de": "„All o’ we is one“"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#dragon",
+          "secciones": [
+            "dragon",
+            "postura"
+          ],
+          "def": {
+            "es": "«Todos somos uno»: el grito de unidad del carnaval trinitense. En la novela suena falso, y lo repiten sobre todo quienes han dejado la colina. Si hubiera unidad, no haría falta proclamarla.",
+            "en": "The cry of unity of Trinidad’s carnival. In the novel it rings false, and it is mostly uttered by those who have left the hill. Had there been unity, there would have been no need to proclaim it.",
+            "de": "„Wir sind alle eins“: der Einheitsruf des Karnevals von Trinidad. Im Roman klingt er falsch, und ihn sprechen vor allem die aus, die den Hügel verlassen haben. Gäbe es Einheit, müsste man sie nicht ausrufen."
+          },
+          "texto": {
+            "es": [
+              "all o’ we is one",
+              "Desconfiar de la unidad proclamada."
+            ],
+            "en": [
+              "all o’ we is one",
+              "Distrust proclaimed unity."
+            ],
+            "de": [
+              "all o’ we is one",
+              "Der ausgerufenen Einheit misstrauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "enmascaramiento-sin-disfraz",
+      "etiqueta": {
+        "es": "Enmascaramiento sin disfraz",
+        "en": "Undisguised masking",
+        "de": "Unverhüllte Maskierung"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#dragon",
+          "secciones": [
+            "dragon"
+          ],
+          "def": {
+            "es": "Cuando la máscara ya no basta, Aldrick y Fisheye llevan la amenaza del dragón a cara descubierta: la rebelión abierta. «Jugamos un dragón», dirán después en la cárcel.",
+            "en": "When the mask is no longer enough, Aldrick and Fisheye carry the dragon’s threat barefaced: open rebellion. “We played a dragon,” they will later say in prison.",
+            "de": "Als die Maske nicht mehr genügt, tragen Aldrick und Fisheye die Drohung des Drachen mit offenem Gesicht: offene Rebellion. „Wir haben einen Drachen gespielt“, sagen sie später im Gefängnis."
+          },
+          "texto": {
+            "es": [
+              "enmascaramiento sin disfraz"
+            ],
+            "en": [
+              "undisguised masking"
+            ],
+            "de": [
+              "unverhüllte Maskierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuevas-visibilidades",
+      "etiqueta": {
+        "es": "Nuevas visibilidades",
+        "en": "New visibilities",
+        "de": "Neue Sichtbarkeiten"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#visibilidades",
+          "secciones": [
+            "visibilidades"
+          ],
+          "def": {
+            "es": "Las que trae la ley de 1991 y el carnaval como gran negocio: la clase media criolla hace del carnaval su escaparate nacional y decide qué imágenes se ven.",
+            "en": "Those brought by the 1991 act and carnival as big business: the Creole middle class turns carnival into its national showpiece and decides which images are seen.",
+            "de": "Die, die das Gesetz von 1991 und der Karneval als großes Geschäft bringen: Die kreolische Mittelschicht macht den Karneval zu ihrem nationalen Schaufenster und entscheidet, welche Bilder man sieht."
+          },
+          "texto": {
+            "es": [
+              "nuevas visibilidades"
+            ],
+            "en": [
+              "new visibilities"
+            ],
+            "de": [
+              "neuen Sichtbarkeiten"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "respetabilidad",
+      "etiqueta": {
+        "es": "Reputación y respetabilidad",
+        "en": "Reputation and respectability",
+        "de": "Ruf und Ehrbarkeit"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#visibilidades",
+          "secciones": [
+            "visibilidades"
+          ],
+          "def": {
+            "es": "La pareja de Peter J. Wilson para las sociedades caribeñas. Las mujeres de clase media que bailan el winin’ ante las cámaras juegan con la frontera entre ambas desde una posición de poder.",
+            "en": "Peter J. Wilson’s pair for Caribbean societies. Middle-class women who dance winin’ for the cameras play with the boundary between the two from a position of power.",
+            "de": "Peter J. Wilsons Begriffspaar für karibische Gesellschaften. Frauen der Mittelschicht, die vor den Kameras Winin’ tanzen, spielen aus einer Machtposition mit der Grenze zwischen beiden."
+          },
+          "texto": {
+            "es": [
+              "reputación y respetabilidad"
+            ],
+            "en": [
+              "reputation and respectability"
+            ],
+            "de": [
+              "Ruf und Ehrbarkeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "privatizacion",
+      "etiqueta": {
+        "es": "Privatización de la calle",
+        "en": "Privatization of the street",
+        "de": "Privatisierung der Straße"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#visibilidades",
+          "secciones": [
+            "visibilidades"
+          ],
+          "def": {
+            "es": "El precio de los disfraces y los vigilantes con camisetas de la banda trazan una cuerda invisible: la calle del carnaval, más privada que nunca, controla a la multitud con dinero.",
+            "en": "Costume prices and security personnel in band T-shirts draw an invisible rope: the carnival street, more private than ever, controls the crowd with money.",
+            "de": "Kostümpreise und Sicherheitsleute in Band-T-Shirts ziehen ein unsichtbares Seil: Die Karnevalsstraße, privater denn je, kontrolliert die Menge mit Geld."
+          },
+          "texto": {
+            "es": [
+              "privatizada"
+            ],
+            "en": [
+              "privatized"
+            ],
+            "de": [
+              "privatisierter"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "choteo",
+      "etiqueta": {
+        "es": "Choteo",
+        "en": "Choteo",
+        "de": "Choteo"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#choteo",
+          "secciones": [
+            "choteo"
+          ],
+          "def": {
+            "es": "La burla cubana de «no tomar nada en serio», estudiada por Mañach. En Cabrera Infante enmascara con hipérboles el cuerpo de La Estrella: la hace visible y a la vez tapa su negrura.",
+            "en": "The Cuban mockery of “not taking anything seriously”, studied by Mañach. In Cabrera Infante it masks La Estrella’s body in hyperbole: it makes her visible and at the same time hides her blackness.",
+            "de": "Der kubanische Spott des „nichts ernst nehmen“, den Mañach untersuchte. Bei Cabrera Infante maskiert er La Estrellas Körper mit Übertreibungen: Er macht sie sichtbar und verdeckt zugleich ihre Schwärze."
+          },
+          "texto": {
+            "es": [
+              "choteo"
+            ],
+            "en": [
+              "choteo"
+            ],
+            "de": [
+              "Choteo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conteur",
+      "etiqueta": {
+        "es": "Conteur",
+        "en": "Conteur",
+        "de": "Conteur"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#solibo",
+          "secciones": [
+            "solibo"
+          ],
+          "def": {
+            "es": "El cuentista de las Antillas francesas, nacido en las plantaciones: historiador, juez moral y animador, «el que da voz al grupo» con la llamada y respuesta. Solibo muere estrangulado por la palabra.",
+            "en": "The storyteller of the French Antilles, born on the plantations: historian, moral arbiter and entertainer, “he who gives voice to the group” through call and response. Solibo dies choked by the word.",
+            "de": "Der Erzähler der französischen Antillen, auf den Plantagen entstanden: Historiker, moralischer Richter und Unterhalter, „der, der der Gruppe eine Stimme gibt“, mit Ruf und Antwort. Solibo stirbt, vom Wort erwürgt."
+          },
+          "texto": {
+            "es": [
+              "conteur"
+            ],
+            "en": [
+              "conteur"
+            ],
+            "de": [
+              "Conteur"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ceguera-oficial",
+      "etiqueta": {
+        "es": "Ceguera oficial",
+        "en": "Official blindness",
+        "de": "Amtliche Blindheit"
+      },
+      "teorias": [
+        {
+          "teoria": "aching",
+          "href": "theory-aching.html#solibo",
+          "secciones": [
+            "solibo"
+          ],
+          "def": {
+            "es": "Hacer la vista gorda en nombre de la ley: las autoridades martiniquesas usan un francés «correcto» y la violencia para no ver su propio papel en la muerte de la cultura popular.",
+            "en": "Turning a blind eye in the name of the law: the Martinican authorities use “proper” French and violence so as not to see their own role in the death of popular culture.",
+            "de": "Im Namen des Gesetzes ein Auge zudrücken: Die martinikanischen Behörden nutzen „korrektes“ Französisch und Gewalt, um ihre eigene Rolle beim Tod der Volkskultur nicht zu sehen."
+          },
+          "texto": {
+            "es": [
+              "ceguera oficial"
+            ],
+            "en": [
+              "official blindness"
+            ],
+            "de": [
+              "amtliche Blindheit"
             ]
           }
         }
@@ -643,85 +1788,6 @@ window.CONCEPTOS_TEORIA = {
       ]
     },
     {
-      "id": "mundo-al-reves",
-      "etiqueta": {
-        "es": "Mundo al revés",
-        "en": "World upside down",
-        "de": "Verkehrte Welt"
-      },
-      "teorias": [
-        {
-          "teoria": "bakhtin",
-          "href": "theory-bakhtin.html#al-reves",
-          "secciones": [
-            "al-reves"
-          ],
-          "def": {
-            "es": "La segunda vida del carnaval como parodia de la vida ordinaria: lo alto y lo bajo, el derecho y el revés, permutan sin cesar. Al negar, renueva.",
-            "en": "Carnival’s second life as a parody of ordinary life: high and low, front and back, constantly change places. In negating, it renews.",
-            "de": "Das zweite Leben des Karnevals als Parodie des gewöhnlichen Lebens: Oben und unten, Vorder- und Rückseite tauschen ständig die Plätze. Indem es verneint, erneuert es."
-          },
-          "texto": {
-            "es": [
-              "«mundo al revés»"
-            ],
-            "en": [
-              "“world inside out”"
-            ],
-            "de": [
-              "„verkehrte Welt“"
-            ]
-          }
-        },
-        {
-          "teoria": "bernstein",
-          "href": "theory-bernstein.html#postura",
-          "secciones": [
-            "postura"
-          ],
-          "def": {
-            "es": "Las inversiones carnavalescas también tuvieron víctimas: motines, pogromos, burlas contra los más débiles. La risa que golpea hacia abajo no es la que golpea hacia arriba.",
-            "en": "Carnival inversions had victims too: riots, pogroms, mockery of the weakest. Laughter that punches down is not the same as laughter that punches up.",
-            "de": "Karnevaleske Umkehrungen hatten auch Opfer: Unruhen, Pogrome, Spott über die Schwächsten. Lachen, das nach unten tritt, ist nicht dasselbe wie Lachen nach oben."
-          },
-          "texto": {
-            "es": [
-              "inversiones carnavalescas"
-            ],
-            "en": [
-              "inversions"
-            ],
-            "de": [
-              "Umkehrungen"
-            ]
-          }
-        },
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#quaresmeprenant",
-          "secciones": [
-            "quaresmeprenant"
-          ],
-          "def": {
-            "es": "Las inversiones sociales del carnaval: los hombres se vuelven animales, las mujeres se visten de hombre, los cristianos se portan como paganos. Para Kinser, limitadas y locales.",
-            "en": "Carnival’s social inversions: men become animals, women dress as men, Christians act as pagans. For Kinser they are limited and local.",
-            "de": "Die sozialen Umkehrungen des Karnevals: Männer werden zu Tieren, Frauen kleiden sich als Männer, Christen benehmen sich wie Heiden. Für Kinser begrenzt und lokal."
-          },
-          "texto": {
-            "es": [
-              "inversiones sociales"
-            ],
-            "en": [
-              "social inversions"
-            ],
-            "de": [
-              "sozialen Umkehrungen"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "coronar-y-derrocar",
       "etiqueta": {
         "es": "Coronar y derrocar",
@@ -749,62 +1815,6 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "närrische Krönungen und Entthronungen"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "realismo-grotesco",
-      "etiqueta": {
-        "es": "Realismo grotesco",
-        "en": "Grotesque realism",
-        "de": "Grotesker Realismus"
-      },
-      "teorias": [
-        {
-          "teoria": "bakhtin",
-          "href": "theory-bakhtin.html#grotesco",
-          "secciones": [
-            "grotesco"
-          ],
-          "def": {
-            "es": "El sistema de imágenes de la cultura cómica popular, en el que comer, beber, el vientre, el sexo y el parto son universales, festivos y positivos.",
-            "en": "The image system of folk humour, in which eating, drinking, the belly, sex and birth are universal, festive and positive.",
-            "de": "Das Bildsystem der volkstümlichen Lachkultur, in dem Essen, Trinken, Bauch, Sexualität und Geburt universal, festlich und positiv sind."
-          },
-          "texto": {
-            "es": [
-              "realismo grotesco"
-            ],
-            "en": [
-              "grotesque realism"
-            ],
-            "de": [
-              "grotesken Realismus"
-            ]
-          }
-        },
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#bajtin",
-          "secciones": [
-            "bajtin"
-          ],
-          "def": {
-            "es": "Lo que Kinser salva de Bajtín: la agresividad, el ciclo de nacimiento y renacimiento y el cuerpo inacabado del humor popular tienen una coherencia filosófica propia.",
-            "en": "What Kinser keeps from Bakhtin: the aggressiveness, the cycle of birth and rebirth and the unfinished body of folk humour have a philosophical coherence of their own.",
-            "de": "Was Kinser von Bachtin bewahrt: Aggressivität, der Kreislauf von Geburt und Wiedergeburt und der unfertige Körper des Volkshumors haben eine eigene philosophische Kohärenz."
-          },
-          "texto": {
-            "es": [
-              "realismo grotesco"
-            ],
-            "en": [
-              "grotesque realism"
-            ],
-            "de": [
-              "grotesker Realismus"
             ]
           }
         }
@@ -871,62 +1881,6 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Erniedrigung"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "alto-y-bajo",
-      "etiqueta": {
-        "es": "Lo alto y lo bajo",
-        "en": "High and low",
-        "de": "Oben und unten"
-      },
-      "teorias": [
-        {
-          "teoria": "bakhtin",
-          "href": "theory-bakhtin.html#grotesco",
-          "secciones": [
-            "grotesco"
-          ],
-          "def": {
-            "es": "En el grotesco, lo alto y lo bajo tienen sentido topográfico: el cielo y la tierra en el cosmos; el rostro y el vientre en el cuerpo.",
-            "en": "In the grotesque, high and low have a topographical meaning: sky and earth in the cosmos; face and belly in the body.",
-            "de": "Im Grotesken haben Oben und Unten einen topografischen Sinn: Himmel und Erde im Kosmos, Gesicht und Bauch im Körper."
-          },
-          "texto": {
-            "es": [
-              "lo alto y lo bajo"
-            ],
-            "en": [
-              "high and low"
-            ],
-            "de": [
-              "Oben und unten"
-            ]
-          }
-        },
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#andouilles",
-          "secciones": [
-            "andouilles"
-          ],
-          "def": {
-            "es": "La lección del cerdo a Minerva: en carnaval el estómago instruye a la cabeza, lo bajo domina a lo alto y la tierra se hace pasar por cielo.",
-            "en": "The pig’s lesson to Minerva: in carnival the stomach instructs the head, the low rules the high and earth passes for heaven.",
-            "de": "Die Lektion des Schweins an Minerva: Im Karneval belehrt der Magen den Kopf, das Niedere beherrscht das Hohe, und die Erde gibt sich als Himmel aus."
-          },
-          "texto": {
-            "es": [
-              "el estómago instruye a la cabeza, lo bajo domina a lo alto"
-            ],
-            "en": [
-              "the stomach instructs the head, the low dominates the high"
-            ],
-            "de": [
-              "der Magen den Kopf belehrt, das Niedrige das Hohe beherrscht"
             ]
           }
         }
@@ -1088,72 +2042,6 @@ window.CONCEPTOS_TEORIA = {
       ]
     },
     {
-      "id": "grotesco-romantico",
-      "etiqueta": {
-        "es": "Grotesco romántico",
-        "en": "Romantic grotesque",
-        "de": "Romantische Groteske"
-      },
-      "teorias": [
-        {
-          "teoria": "bakhtin",
-          "href": "theory-bakhtin.html#historia",
-          "secciones": [
-            "historia"
-          ],
-          "def": {
-            "es": "Un «grotesco de cámara»: el carnaval que el individuo vive a solas. La risa se atenúa en humor, ironía y sarcasmo, y el mundo se vuelve terrible y ajeno.",
-            "en": "A “chamber grotesque”: carnival experienced by the individual alone. Laughter fades into humour, irony and sarcasm, and the world turns terrible and alien.",
-            "de": "Ein „Kammergroteskes“: ein Karneval, den der Einzelne allein erlebt. Das Lachen schwächt sich zu Humor, Ironie und Sarkasmus ab, die Welt wird schrecklich und fremd."
-          },
-          "texto": {
-            "es": [
-              "«grotesco de cámara»"
-            ],
-            "en": [
-              "“chamber grotesque”"
-            ],
-            "de": [
-              "„Kammergroteske“"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "mascara",
-      "etiqueta": {
-        "es": "Máscara",
-        "en": "Mask",
-        "de": "Maske"
-      },
-      "teorias": [
-        {
-          "teoria": "bakhtin",
-          "href": "theory-bakhtin.html#romantico",
-          "secciones": [
-            "romantico"
-          ],
-          "def": {
-            "es": "Encarna el principio de juego de la vida: transferencias, metamorfosis, violación de las fronteras naturales, burla y apodos. De ella derivan la parodia y la caricatura.",
-            "en": "It embodies life as play: transfers, metamorphoses, the breaking of natural boundaries, mockery and nicknames. Parody and caricature derive from it.",
-            "de": "Sie verkörpert das Spielprinzip des Lebens: Übertragungen, Verwandlungen, Grenzüberschreitungen, Spott und Spitznamen. Parodie und Karikatur leiten sich von ihr ab."
-          },
-          "texto": {
-            "es": [
-              "la máscara"
-            ],
-            "en": [
-              "the mask"
-            ],
-            "de": [
-              "die Maske"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "utopia-carnavalesca",
       "etiqueta": {
         "es": "Utopía carnavalesca",
@@ -1214,39 +2102,6 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "bittere Seite"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "licencia",
-      "etiqueta": {
-        "es": "Licencia",
-        "en": "Licence",
-        "de": "Lizenz"
-      },
-      "teorias": [
-        {
-          "teoria": "bernstein",
-          "href": "theory-bernstein.html#saturnales",
-          "secciones": [
-            "saturnales"
-          ],
-          "def": {
-            "es": "El permiso para decir lo que se piensa sin importar el rango, como en las Saturnales romanas. Una libertad concedida, y por tanto limitada.",
-            "en": "Permission to speak one’s mind regardless of rank, as in the Roman Saturnalia. A granted freedom, and therefore a limited one.",
-            "de": "Die Erlaubnis, ungeachtet des Ranges seine Meinung zu sagen, wie bei den römischen Saturnalien. Eine gewährte und darum begrenzte Freiheit."
-          },
-          "texto": {
-            "es": [
-              "licencia"
-            ],
-            "en": [
-              "licence"
-            ],
-            "de": [
-              "frei aussprechen"
             ]
           }
         }
@@ -2495,6 +3350,120 @@ window.CONCEPTOS_TEORIA = {
     }
   ],
   "relaciones": [
+    {
+      "de": "mascara",
+      "a": "desenmascaramiento",
+      "tipo": "produce",
+      "teoria": "aching"
+    },
+    {
+      "de": "mascara",
+      "a": "grotesco-romantico",
+      "tipo": "opuesto",
+      "teoria": "aching"
+    },
+    {
+      "de": "desenmascaramiento",
+      "a": "razon-cinica",
+      "tipo": "opuesto",
+      "teoria": "aching"
+    },
+    {
+      "de": "frecuencia-baja",
+      "a": "mundo-al-reves",
+      "tipo": "cuestiona",
+      "teoria": "aching"
+    },
+    {
+      "de": "negritud-hiperreal",
+      "a": "desenmascaramiento",
+      "tipo": "produce",
+      "teoria": "aching"
+    },
+    {
+      "de": "negritud-hiperreal",
+      "a": "espejo-deformante",
+      "tipo": "opuesto",
+      "teoria": "aching"
+    },
+    {
+      "de": "desconocimiento",
+      "a": "doble-conciencia",
+      "tipo": "produce",
+      "teoria": "aching"
+    },
+    {
+      "de": "espejo-deformante",
+      "a": "desconocimiento",
+      "tipo": "encarna",
+      "teoria": "aching"
+    },
+    {
+      "de": "mimica",
+      "a": "frecuencia-baja",
+      "tipo": "parte-de",
+      "teoria": "aching"
+    },
+    {
+      "de": "repeticion-e-improvisacion",
+      "a": "mimica",
+      "tipo": "parte-de",
+      "teoria": "aching"
+    },
+    {
+      "de": "no-posesion",
+      "a": "desposesion",
+      "tipo": "opuesto",
+      "teoria": "aching"
+    },
+    {
+      "de": "no-posesion",
+      "a": "autoposesion",
+      "tipo": "precede",
+      "teoria": "aching"
+    },
+    {
+      "de": "todos-somos-uno",
+      "a": "nuevas-visibilidades",
+      "tipo": "precede",
+      "teoria": "aching"
+    },
+    {
+      "de": "enmascaramiento-sin-disfraz",
+      "a": "desenmascaramiento",
+      "tipo": "produce",
+      "teoria": "aching"
+    },
+    {
+      "de": "nuevas-visibilidades",
+      "a": "privatizacion",
+      "tipo": "produce",
+      "teoria": "aching"
+    },
+    {
+      "de": "respetabilidad",
+      "a": "nuevas-visibilidades",
+      "tipo": "parte-de",
+      "teoria": "aching"
+    },
+    {
+      "de": "choteo",
+      "a": "mascara",
+      "tipo": "encarna",
+      "teoria": "aching"
+    },
+    {
+      "de": "ceguera-oficial",
+      "a": "razon-cinica",
+      "tipo": "encarna",
+      "teoria": "aching"
+    },
+    {
+      "de": "ceguera-oficial",
+      "a": "conteur",
+      "tipo": "limita",
+      "teoria": "aching"
+    },
     {
       "de": "cultura-comica-popular",
       "a": "segunda-vida",
