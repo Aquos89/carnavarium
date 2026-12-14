@@ -6,7 +6,9 @@
 // (en los tres idiomas) y los resume en la sección #conceptos:
 //   <section class="ch" id="conceptos" data-autor-es="…" data-autor-en="…" data-autor-de="…"
 //            data-nombre="…" data-obra="…" data-anio="…" data-color="#…">
-//   <ul class="cpt-list"><li data-c="id" data-rel="tipo:otro-id tipo:otro-id">…etiqueta es/en/de…</li>
+//   <ul class="cpt-list"><li data-c="id" data-rel="tipo:otro-id tipo:otro-id"
+//        data-def-es="…" data-def-en="…" data-def-de="…">…etiqueta es/en/de…</li>
+// data-def-* es una explicación breve del concepto tal como lo entiende esa teoría (la muestra el grafo).
 // Un mismo id en dos páginas es un concepto compartido. Cada relación de data-rel la afirma la
 // teoría de esa página; sus tipos están en TIPOS (abajo).
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
@@ -54,10 +56,14 @@ for (const file of pages) {
   // etiquetas canónicas y relaciones: la lista de la sección #conceptos
   const list = (html.match(/<ul class="cpt-list">([\s\S]*?)<\/ul>/) || [, ""])[1];
   const labels = new Map();
+  const defs = new Map();
   for (const li of list.matchAll(/<li( [^>]*)><a class="c" href="#[^"]*">([\s\S]*?)<\/a>/g)) {
     const id = attr(li[1], "data-c"), lab = {};
     for (const l of LANGS) lab[l] = strip((li[2].match(new RegExp(`<span data-l="${l}">(.*?)</span>`, "s")) || [, ""])[1]);
     labels.set(id, lab);
+    const def = {};
+    for (const l of LANGS) { def[l] = attr(li[1], `data-def-${l}`).trim(); if (!def[l]) throw new Error(`${file}: falta data-def-${l} en «${id}»`); }
+    defs.set(id, def);
     for (const r of attr(li[1], "data-rel").split(/\s+/).filter(Boolean)) {
       const [tipo, a] = r.split(":");
       if (!TIPOS[tipo]) throw new Error(`${file}: tipo de relación desconocido «${tipo}» en «${id}»`);
@@ -80,7 +86,7 @@ for (const file of pages) {
   for (const [id, o] of seen) {
     if (!labels.has(id)) throw new Error(`${file}: «${id}» está marcado en el texto pero falta en la lista #conceptos`);
     if (!conceptos.has(id)) conceptos.set(id, { id, etiqueta: labels.get(id), teorias: [] });
-    conceptos.get(id).teorias.push({ teoria: slug, href: `${file}#${o.secciones[0]}`, secciones: o.secciones, texto: o.texto });
+    conceptos.get(id).teorias.push({ teoria: slug, href: `${file}#${o.secciones[0]}`, secciones: o.secciones, def: defs.get(id), texto: o.texto });
   }
   for (const id of labels.keys()) if (!seen.has(id)) throw new Error(`${file}: «${id}» está en la lista #conceptos pero no marcado en el texto`);
 }
