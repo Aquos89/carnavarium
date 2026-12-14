@@ -56,6 +56,42 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .bb-spine.ghost:hover{transform:none}
 .bb-spine.ghost .nm{font-family:var(--mono);font-weight:400;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase}
 .bb-shelf-note{font-family:var(--serif);color:var(--ink-soft);font-size:.95rem;line-height:1.5;margin-top:22px}
+/* libro sacado de la estantería: portada + ficha de préstamo */
+.bb-open{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;margin-top:26px;align-items:start;perspective:1100px}
+@media(max-width:480px){.bb-open{grid-template-columns:1fr}.bb-cover{max-width:170px}}
+.bb-cover{position:relative;aspect-ratio:2/3;border-radius:3px 9px 9px 3px;padding:16px 14px 14px 22px;display:flex;flex-direction:column;color:var(--ink);box-shadow:inset 10px 0 0 rgba(0,0,0,.16),inset 12px 0 0 rgba(255,255,255,.18),0 22px 30px -18px rgba(28,26,22,.7);transform-origin:left center;animation:bbCover .7s cubic-bezier(.2,.9,.3,1.15) both}
+.bb-cover::before{content:"";position:absolute;inset:8px 8px 8px 16px;border:1.5px solid rgba(28,26,22,.45);border-radius:2px;pointer-events:none}
+.bb-cover .yr{font-family:var(--mono);font-size:.56rem;letter-spacing:.16em}
+.bb-cover .ti{font-family:var(--serif);font-weight:700;font-size:1.02rem;line-height:1.12;margin-top:auto;text-wrap:balance}
+.bb-cover .st{font-family:var(--serif);font-style:italic;font-size:.74rem;line-height:1.25;margin-top:6px;opacity:.85}
+.bb-cover .au{margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;border-top:1px solid rgba(28,26,22,.4)}
+@keyframes bbCover{from{transform:rotateY(-80deg) translateX(-40px);opacity:0}to{transform:rotateY(-6deg);opacity:1}}
+.bb-loan{position:relative;background-color:var(--canvas-soft);background-image:repeating-linear-gradient(to bottom,transparent 0 25px,rgba(63,124,192,.14) 25px 26px);border:1px solid rgba(28,26,22,.45);border-top:6px solid var(--lc);border-radius:2px;padding:12px 16px 14px;box-shadow:0 10px 22px -16px rgba(28,26,22,.55);animation:bbIn .5s .15s both}
+.bb-loan .lh{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);border-bottom:1.5px solid rgba(204,60,60,.55);padding-bottom:6px;margin-bottom:8px}
+.bb-loan .stamp{position:absolute;right:14px;top:30px;transform:rotate(-11deg);border:2px solid #b8322a;color:#b8322a;border-radius:4px;padding:3px 8px;font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.35;text-align:center;opacity:.78;mix-blend-mode:multiply;animation:bbStamp .35s .55s both}
+@keyframes bbStamp{from{transform:rotate(-11deg) scale(2.2);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:.78}}
+.bb-loan dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:0}
+.bb-loan dt{font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);line-height:26px}
+.bb-loan dd{margin:0;font-family:var(--serif);font-size:.92rem;line-height:26px;color:var(--ink)}
+.bb-loan dd em{font-weight:600}
+.bb-caps{margin-top:10px;display:flex;flex-direction:column;gap:3px}
+.bb-caps .h{font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:2px}
+.bb-caps button{display:grid;grid-template-columns:minmax(0,1fr) 80px 22px;gap:8px;align-items:center;text-align:left;background:none;border:0;border-radius:3px;padding:3px 6px;cursor:pointer;font-family:var(--serif);font-size:.84rem;color:var(--ink)}
+.bb-caps button span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bb-caps button i{display:block;height:8px;border-radius:2px;background:var(--lc);min-width:2px}
+.bb-caps button b{font-family:var(--mono);font-size:.62rem;font-weight:400;text-align:right;color:var(--ink-soft)}
+.bb-caps button:hover{background:rgba(28,26,22,.06)}
+.bb-caps button.on{background:var(--ink);color:var(--canvas)}.bb-caps button.on b{color:var(--canvas)}
+.bb-caps button:disabled{opacity:.35;cursor:default;background:none}
+.bb-loan .la{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;padding-top:8px;border-top:1px solid rgba(28,26,22,.15);font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase}
+.bb-loan .la a,.bb-loan .la button{font:inherit;background:none;border:0;padding:0;color:var(--ink);border-bottom:1px solid currentColor;cursor:pointer;text-decoration:none}
+.bb-loan .la a:hover,.bb-loan .la button:hover{color:var(--pink-text)}
+/* el libro en la barra fija */
+.bb-badge{display:inline-flex;align-items:center;gap:9px;background:var(--canvas-soft);border:1px solid var(--ink);border-radius:4px;padding:3px 4px 3px 3px;text-transform:none;letter-spacing:0;animation:bbIn .35s both}
+.bb-badge .mc{width:16px;height:23px;border-radius:1px 3px 3px 1px;box-shadow:inset 3px 0 0 rgba(0,0,0,.18);flex:none}
+.bb-badge span{font-family:var(--serif);font-size:.86rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+.bb-badge span small{font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.bb-badge button{border:0!important;background:var(--ink)!important;color:var(--canvas)!important;width:20px;height:20px;border-radius:3px;line-height:20px;font-size:.7rem!important;text-align:center;padding:0!important}
 
 /* ---- cajones de temas ---- */
 .bb-drawers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
@@ -220,7 +256,8 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <div>
 <div class="bb-sec-h"><h2><span data-l="es">La estantería</span><span data-l="en">The shelf</span><span data-l="de">Das Regal</span></h2><span class="bb-k"><span data-l="es">Fuentes</span><span data-l="en">Sources</span><span data-l="de">Quellen</span></span></div>
 <div class="bb-shelf" id="bb-shelf"></div>
-<p class="bb-shelf-note"><span data-l="es">Cada lomo es una fuente; su altura crece con las citas fichadas. Pulse uno para ver solo sus citas. Los huecos esperan las próximas lecturas.</span><span data-l="en">Each spine is a source; its height grows with the quotations catalogued. Click one to see only its quotations. The gaps are waiting for the next readings.</span><span data-l="de">Jeder Buchrücken ist eine Quelle; seine Höhe wächst mit den erfassten Zitaten. Klicken Sie auf einen, um nur seine Zitate zu sehen. Die Lücken warten auf die nächsten Lektüren.</span></p>
+<div id="bb-open"></div>
+<p class="bb-shelf-note" id="bb-shelf-note"><span data-l="es">Cada lomo es una fuente; su altura crece con las citas fichadas. Pulse uno para ver solo sus citas. Los huecos esperan las próximas lecturas.</span><span data-l="en">Each spine is a source; its height grows with the quotations catalogued. Click one to see only its quotations. The gaps are waiting for the next readings.</span><span data-l="de">Jeder Buchrücken ist eine Quelle; seine Höhe wächst mit den erfassten Zitaten. Klicken Sie auf einen, um nur seine Zitate zu sehen. Die Lücken warten auf die nächsten Lektüren.</span></p>
 </div>
 <div>
 <div class="bb-sec-h"><h2><span data-l="es">Los cajones</span><span data-l="en">The drawers</span><span data-l="de">Die Schubladen</span></h2><span class="bb-k"><span data-l="es">Temas</span><span data-l="en">Themes</span><span data-l="de">Themen</span></span></div>
@@ -340,15 +377,18 @@ var TX={
  readTh:{es:"Página de teoría",en:"Theory page",de:"Theorieseite"},seeQ:{es:"Ver sus citas",en:"See its quotations",de:"Ihre Zitate ansehen"},copyRef:{es:"Copiar referencia",en:"Copy reference",de:"Literaturangabe kopieren"},
  inShelf:{es:"citas fichadas",en:"quotations catalogued",de:"erfasste Zitate"},
  transl:{es:"Trad.",en:"Trans.",de:"Übers."},by:{es:"Traducido por",en:"Translated by",de:"Übersetzt von"},origPub:{es:"Obra original publicada en",en:"Original work published",de:"Originalwerk veröffentlicht"},
- trNote:{es:"trad. de Carnavarium",en:"trans. Carnavarium",de:"Übers. Carnavarium"}
+ trNote:{es:"trad. de Carnavarium",en:"trans. Carnavarium",de:"Übers. Carnavarium"},
+ loan:{es:"Ficha de préstamo",en:"Loan card",de:"Leihkarte"},lent:{es:"Prestado",en:"On loan",de:"Ausgeliehen"},back:{es:"Devolver a la estantería",en:"Return to the shelf",de:"Zurück ins Regal"},
+ auL:{es:"Autor",en:"Author",de:"Autor"},tiL:{es:"Título",en:"Title",de:"Titel"},firstL:{es:"Original",en:"First published",de:"Erstausgabe"},edL:{es:"Edición",en:"Edition",de:"Ausgabe"},trL:{es:"Traducción",en:"Translation",de:"Übersetzung"},
+ capsL:{es:"Citas por capítulo · pulse para filtrar",en:"Quotations by chapter · click to filter",de:"Zitate nach Kapitel · zum Filtern klicken"},bibL:{es:"Referencia",en:"Reference",de:"Literaturangabe"},bookL:{es:"Libro escogido",en:"Chosen book",de:"Gewähltes Buch"}
 };
 
 /* ---- estado (y URL) ---- */
 var P=new URLSearchParams(location.search);
-var S={tema:P.get("tema")||"",fuente:P.get("fuente")||"",tono:P.get("tono")||"",c:P.get("c")||"",q:P.get("q")||"",vista:P.get("vista")||"fichero",orig:P.get("orig")==="1",estilo:"apa",orden:null};
-if(!tById[S.tema])S.tema="";if(!fById[S.fuente])S.fuente="";if(!TO[S.tono])S.tono="";if(["fichero","contrapunto","quien"].indexOf(S.vista)<0)S.vista="fichero";
+var S={tema:P.get("tema")||"",fuente:P.get("fuente")||"",tono:P.get("tono")||"",c:P.get("c")||"",q:P.get("q")||"",vista:P.get("vista")||"fichero",orig:P.get("orig")==="1",estilo:"apa",orden:null,cap:+P.get("cap")||0};
+if(!tById[S.tema])S.tema="";if(!fById[S.fuente])S.fuente="";if(!S.fuente||!fById[S.fuente].caps.some(function(x){return x[0]===S.cap}))S.cap=0;if(!TO[S.tono])S.tono="";if(["fichero","contrapunto","quien"].indexOf(S.vista)<0)S.vista="fichero";
 var flip={};/* fichas con el idioma alternado a mano */
-function syncURL(){var u=new URL(location.href);["tema","fuente","tono","c","q"].forEach(function(k){if(S[k])u.searchParams.set(k,S[k]);else u.searchParams.delete(k)});if(S.vista!=="fichero")u.searchParams.set("vista",S.vista);else u.searchParams.delete("vista");if(S.orig)u.searchParams.set("orig","1");else u.searchParams.delete("orig");history.replaceState(null,"",u)}
+function syncURL(){var u=new URL(location.href);["tema","fuente","tono","c","q","cap"].forEach(function(k){if(S[k])u.searchParams.set(k,S[k]);else u.searchParams.delete(k)});if(S.vista!=="fichero")u.searchParams.set("vista",S.vista);else u.searchParams.delete("vista");if(S.orig)u.searchParams.set("orig","1");else u.searchParams.delete("orig");history.replaceState(null,"",u)}
 
 /* ---- textos de una cita ---- */
 function isOrig(q){var o=S.orig||q.src.idioma===L()||!q.t[L()];return flip[q.id]?!o:o}
@@ -363,9 +403,11 @@ function base(skip){return CI.filter(function(q){
  if(skip!=="fuente"&&S.fuente&&q.f!==S.fuente)return false;
  if(skip!=="tema"&&S.tema&&q.temas.indexOf(S.tema)<0)return false;
  if(skip!=="tono"&&S.tono&&q.tono!==S.tono)return false;
+ if(skip!=="cap"&&S.cap&&S.fuente){var r=capRange(fById[S.fuente],S.cap);if(q.p<r[0]||q.p>=r[1])return false}
  if(skip!=="c"&&S.c&&q.c.indexOf(S.c)<0)return false;
  if(S.q.trim()){var v=norm(S.q.trim()),hay=norm([q.o,q.t.es||"",q.t.en||"",q.t.de||"",q.c.map(function(c){return cLbl[c]?LS.map(function(l){return cLbl[c][l]}).join(" "):c}).join(" ")].join(" "));if(hay.indexOf(v)<0)return false}
  return true})}
+function capRange(f,start){var c=f.caps,i=c.findIndex(function(x){return x[0]===start});return [start,i>-1&&c[i+1]?c[i+1][0]:Infinity]}
 function sorted(list){if(!S.orden)return list.slice().sort(function(a,b){return a.f===b.f?a.p-b.p:FU.indexOf(a.src)-FU.indexOf(b.src)});var o=S.orden;return list.slice().sort(function(a,b){return o[a.id]-o[b.id]})}
 
 /* ---- cabecera: cifras ---- */
@@ -377,7 +419,26 @@ function shelf(){var el=document.getElementById("bb-shelf"),max=Math.max.apply(n
  el.classList.toggle("has-on",!!S.fuente);
  el.innerHTML=FU.map(function(f){var n=CI.filter(function(q){return q.f===f.id}).length;return '<button type="button" class="bb-spine'+(S.fuente===f.id?" on":"")+'" data-f="'+f.id+'" style="background:'+f.color+';height:'+(150+90*n/max)+'px" title="'+esc(f.nombre+", "+f.titulo+" ("+f.anio+")")+'" aria-pressed="'+(S.fuente===f.id)+'"><span class="yr">'+(f.anioOrig||f.anio)+'</span><span class="nm">'+esc(f.autor[L()])+'<small>'+esc(f.titulo)+'</small></span><span class="ct">'+n+'</span></button>'}).join("")+
   [0,1,2].map(function(i){return '<span class="bb-spine ghost" aria-hidden="true" style="height:'+[176,150,198][i]+'px;width:'+[48,56,44][i]+'px"><span class="yr">?</span><span class="nm">'+esc(tl(TX.soon))+'</span><span></span></span>'}).join("");
- [].forEach.call(el.querySelectorAll("button.bb-spine"),function(b){b.onclick=function(){S.fuente=S.fuente===b.dataset.f?"":b.dataset.f;update()}})}
+ [].forEach.call(el.querySelectorAll("button.bb-spine"),function(b){b.onclick=function(){S.fuente=S.fuente===b.dataset.f?"":b.dataset.f;S.cap=0;update()}})}
+
+/* ---- el libro abierto: portada y ficha de préstamo ---- */
+function openBook(){var box=document.getElementById("bb-open"),note=document.getElementById("bb-shelf-note");
+ if(!S.fuente){box.innerHTML="";note.style.display="";return}
+ note.style.display="none";
+ var f=fById[S.fuente],all=CI.filter(function(q){return q.f===f.id}),bs=base("cap").filter(function(q){return q.f===f.id});
+ var counts=f.caps.map(function(c){var r=capRange(f,c[0]);return bs.filter(function(q){return q.p>=r[0]&&q.p<r[1]}).length}),mx=Math.max(1,Math.max.apply(null,counts));
+ var today=new Date().toLocaleDateString({es:"es-ES",en:"en-GB",de:"de-DE"}[L()],{day:"numeric",month:"short",year:"numeric"});
+ var ed=f.editorial+", "+f.lugar+", "+f.anio;
+ box.innerHTML='<div class="bb-cover" style="background:'+f.color+'"><span class="yr">'+(f.anioOrig||f.anio)+'</span><span class="ti">'+esc(f.titulo)+'</span>'+(f.subtitulo?'<span class="st">'+esc(f.subtitulo)+'</span>':'')+'<span class="au">'+esc(f.nombre)+'</span></div>'+
+  '<div class="bb-loan" style="--lc:'+f.color+'"><div class="lh"><span>'+esc(tl(TX.loan))+'</span><span>'+all.length+' '+esc(tl(TX.cit))+'</span></div>'+
+  '<span class="stamp">'+esc(tl(TX.lent))+'<br>'+esc(today)+'</span>'+
+  '<dl><dt>'+esc(tl(TX.auL))+'</dt><dd>'+esc(f.nombre)+'</dd><dt>'+esc(tl(TX.tiL))+'</dt><dd><em>'+esc(f.titulo)+'</em>'+(f.subtitulo?'. '+esc(f.subtitulo):'')+'</dd>'+
+  (f.anioOrig?'<dt>'+esc(tl(TX.firstL))+'</dt><dd>'+f.anioOrig+'</dd>':'')+
+  '<dt>'+esc(tl(TX.edL))+'</dt><dd>'+esc(ed)+'</dd>'+(f.trad?'<dt>'+esc(tl(TX.trL))+'</dt><dd>'+esc(f.trad)+'</dd>':'')+'</dl>'+
+  '<div class="bb-caps"><span class="h">'+esc(tl(TX.capsL))+'</span>'+f.caps.map(function(c,i){return '<button type="button" data-cap="'+c[0]+'" class="'+(S.cap===c[0]?"on":"")+'"'+(counts[i]||S.cap===c[0]?'':' disabled')+'><span>'+esc(c[1][L()])+'</span><i style="width:'+(counts[i]/mx*100)+'%"></i><b>'+counts[i]+'</b></button>'}).join("")+'</div>'+
+  '<div class="la"><a href="'+f.href+'">'+esc(tl(TX.readTh))+' →</a><a href="#bibliografia">'+esc(tl(TX.bibL))+' ↓</a><button type="button" id="bb-back">'+esc(tl(TX.back))+'</button></div></div>';
+ [].forEach.call(box.querySelectorAll("[data-cap]"),function(b){b.onclick=function(){var v=+b.dataset.cap;S.cap=S.cap===v?0:v;update()}});
+ document.getElementById("bb-back").onclick=function(){S.fuente="";S.cap=0;update()}}
 
 /* ---- cajones ---- */
 function drawers(){var el=document.getElementById("bb-drawers"),bs=base("tema");
@@ -397,9 +458,11 @@ function chips(){var bs=base("c"),cnt={};bs.forEach(function(q){q.c.forEach(func
  to.innerHTML=Object.keys(TO).map(function(k){var n=bt.filter(function(q){return q.tono===k}).length;return '<button type="button" class="bb-chip'+(S.tono===k?" on":"")+'" data-o="'+k+'">'+esc(tl(TO[k]))+' <span class="n">'+n+'</span></button>'}).join("");
  [].forEach.call(to.querySelectorAll("button"),function(b){b.onclick=function(){S.tono=S.tono===b.dataset.o?"":b.dataset.o;update()}})}
 
-function status(list){var parts=[];if(S.fuente)parts.push(fById[S.fuente].autor[L()]);if(S.tema)parts.push(tl(tById[S.tema].etiqueta));if(S.c)parts.push(cLbl[S.c]?cLbl[S.c][L()]:S.c);if(S.tono)parts.push(tl(TO[S.tono]));if(S.q.trim())parts.push("“"+S.q.trim()+"”");
- document.getElementById("bb-status").innerHTML='<span>'+esc(tl(TX.show))+' '+list.length+' '+esc(tl(TX.of))+' '+CI.length+' '+esc(tl(TX.cit))+'</span>'+(parts.length?'<span>· '+esc(parts.join(" · "))+'</span><button type="button" id="bb-reset">'+esc(tl(TX.reset))+'</button>':'');
- var r=document.getElementById("bb-reset");if(r)r.onclick=function(){S.tema=S.fuente=S.tono=S.c=S.q="";document.getElementById("bb-q").value="";update()}}
+function status(list){var parts=[];if(S.cap&&S.fuente)parts.push(fById[S.fuente].caps.filter(function(x){return x[0]===S.cap})[0][1][L()]);if(S.tema)parts.push(tl(tById[S.tema].etiqueta));if(S.c)parts.push(cLbl[S.c]?cLbl[S.c][L()]:S.c);if(S.tono)parts.push(tl(TO[S.tono]));if(S.q.trim())parts.push("“"+S.q.trim()+"”");
+ var bf=S.fuente&&fById[S.fuente];
+ document.getElementById("bb-status").innerHTML=(bf?'<span class="bb-badge" title="'+esc(tl(TX.bookL))+'"><i class="mc" style="background:'+bf.color+'"></i><span><em>'+esc(bf.titulo)+'</em> <small>· '+esc(bf.autor[L()])+' '+bf.anio+'</small></span><button type="button" id="bb-unbook" aria-label="'+esc(tl(TX.back))+'">✕</button></span>':'')+'<span>'+esc(tl(TX.show))+' '+list.length+' '+esc(tl(TX.of))+' '+CI.length+' '+esc(tl(TX.cit))+'</span>'+((parts.length||bf)?(parts.length?'<span>· '+esc(parts.join(" · "))+'</span>':'')+'<button type="button" id="bb-reset">'+esc(tl(TX.reset))+'</button>':'');
+ var ub=document.getElementById("bb-unbook");if(ub)ub.onclick=function(){S.fuente="";S.cap=0;update()};
+ var r=document.getElementById("bb-reset");if(r)r.onclick=function(){S.tema=S.fuente=S.tono=S.c=S.q="";S.cap=0;document.getElementById("bb-q").value="";update()}}
 
 /* ---- una ficha ---- */
 function card(q,i){var f=q.src,o=isOrig(q),txt=qText(q);
@@ -491,8 +554,8 @@ function bib(){document.getElementById("bb-styles").innerHTML=STY.map(function(s
  [].forEach.call(document.querySelectorAll("[data-sq]"),function(b){b.onclick=function(){S.fuente=b.dataset.sq;update();document.getElementById("bb-ctrl").scrollIntoView({behavior:"smooth"})}})}
 
 /* ---- todo junto ---- */
-function update(){shelf();drawers();chips();render();syncURL()}
-var qIn=document.getElementById("bb-q"),qT;qIn.value=S.q;qIn.addEventListener("input",function(){clearTimeout(qT);qT=setTimeout(function(){S.q=qIn.value;chips();drawers();render();syncURL()},160)});
+function update(){shelf();openBook();drawers();chips();render();syncURL()}
+var qIn=document.getElementById("bb-q"),qT;qIn.value=S.q;qIn.addEventListener("input",function(){clearTimeout(qT);qT=setTimeout(function(){S.q=qIn.value;openBook();chips();drawers();render();syncURL()},160)});
 var oIn=document.getElementById("bb-orig");oIn.checked=S.orig;oIn.addEventListener("change",function(){S.orig=oIn.checked;flip={};render();syncURL()});
 [].forEach.call(document.querySelectorAll("#bb-views button"),function(b){b.onclick=function(){S.vista=b.dataset.v;render();syncURL()}});
 document.getElementById("bb-shuffle").onclick=function(){var o={};CI.forEach(function(q){o[q.id]=Math.random()});S.orden=o;render()};
@@ -505,7 +568,7 @@ function set(l,save){document.documentElement.setAttribute("data-lang",l);docume
 
 nums();set(L(),false);
 /* enlace directo a una ficha: #c-id */
-var h=location.hash.replace(/^#c-/,"");if(h&&byId[h]){if(base().indexOf(byId[h])<0){S.tema=S.fuente=S.tono=S.c=S.q="";qIn.value="";update()}setTimeout(function(){var el=document.getElementById("c-"+h);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash")}},300)}
+var h=location.hash.replace(/^#c-/,"");if(h&&byId[h]){if(base().indexOf(byId[h])<0){S.tema=S.fuente=S.tono=S.c=S.q="";S.cap=0;qIn.value="";update()}setTimeout(function(){var el=document.getElementById("c-"+h);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash")}},300)}
 })()</script>
 <script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=5" defer></script>
 </body>
