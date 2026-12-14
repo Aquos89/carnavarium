@@ -391,7 +391,7 @@ function Pillars() {
       bullets: [T("Cronología 1268 — hoy", "Timeline 1268 — Now", "Chronik 1268 — heute"), T("Contexto histórico", "Historical context", "Historischer Kontext"), T("Teoría del carnaval", "Carnival theory", "Karnevalstheorie")],
     },
     {
-      n: "03", href: "#world", title: T("El carnaval en el mundo", "Carnival in the World", "Karneval in der Welt"),
+      n: "03", href: "#world", title: T("Atlas", "Atlas", "Atlas"),
       blurb: T("Una perspectiva global y comparada de las tradiciones del carnaval: calendario anual y estudios regionales.", "A global, comparative perspective on carnival traditions — annual calendar, regional studies.", "Eine globale, vergleichende Perspektive auf Karnevalstraditionen – Jahreskalender, Regionalstudien."),
       bullets: [T("Atlas de 57 carnavales", "Atlas of 57 carnivals", "Atlas mit 57 Karnevalen"), T("10 regiones culturales", "10 cultural regions", "10 Kulturregionen"), T("Calendario de próximas ediciones", "Calendar of upcoming editions", "Kalender der nächsten Ausgaben")],
     },
@@ -406,7 +406,7 @@ function Pillars() {
       bullets: [T("Fuentes y citas", "Sources & quotations", "Quellen & Zitate"), T("Temas y conceptos", "Themes & concepts", "Themen & Begriffe"), T("Grafo de conceptos", "Concept graph", "Begriffsgraph")],
     },
     {
-      n: "06", href: "#research", title: T("Investigación y creación", "Research & Creation", "Forschung & Kreation"),
+      n: "06", href: "#research", title: T("Taller", "Workshop", "Werkstatt"),
       blurb: T("Donde la investigación humanística se encuentra con la experimentación digital. Ensayos, datasets, visualizaciones.", "Where humanistic research meets digital experimentation. Essays, datasets, visualizations.", "Wo geisteswissenschaftliche Forschung auf digitales Experimentieren trifft. Essays, Datensätze, Visualisierungen."),
       bullets: [T("Artículos y especiales", "Articles & specials", "Artikel & Spezials"), T("Datasets abiertos", "Open datasets", "Offene Datensätze"), T("Líneas de investigación", "Research lines", "Forschungslinien")],
     },
