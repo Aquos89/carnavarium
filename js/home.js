@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    gaignebet: {
+      href: "theory-gaignebet.html",
+      img: "images/thumbs/gaignebet-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval sagrado según Gaignebet", "The sacred carnival according to Gaignebet", "Der heilige Karneval nach Gaignebet"),
+      deck: T("¿Y si el carnaval fuera lo que queda de una religión? Lunas nuevas, osos que despiertan y almas que salen al mundo.", "What if carnival were what remains of a religion? New moons, waking bears and souls let out into the world.", "Was, wenn der Karneval das wäre, was von einer Religion übrig ist? Neumonde, erwachende Bären und Seelen, die in die Welt hinausgehen.")
+    },
     schechner: {
       href: "theory-schechner.html",
       img: "images/thumbs/schechner-card.webp",
@@ -3055,7 +3063,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3089,7 +3097,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",

@@ -57,6 +57,24 @@ window.CONCEPTOS_TEORIA = {
       "color": "#e2604c"
     },
     {
+      "id": "gaignebet",
+      "href": "theory-gaignebet.html",
+      "titulo": {
+        "es": "El carnaval sagrado según Gaignebet",
+        "en": "The sacred carnival according to Gaignebet",
+        "de": "Der heilige Karneval nach Gaignebet"
+      },
+      "autor": {
+        "es": "Gaignebet",
+        "en": "Gaignebet",
+        "de": "Gaignebet"
+      },
+      "nombre": "Claude Gaignebet",
+      "obra": "Le carnaval. Essais de mythologie populaire",
+      "anio": 1974,
+      "color": "#6a994e"
+    },
+    {
       "id": "kinser",
       "href": "theory-kinser.html",
       "titulo": {
@@ -218,6 +236,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "die Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#bestiario",
+          "secciones": [
+            "bestiario"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la máscara animal no es un doble del ser que representa: quien la lleva imita al animal y se apropia de algunas de sus cualidades. Nadie se disfraza impunemente.",
+            "en": "For Gaignebet, the animal mask is not a double of the being it represents: its wearer imitates the animal and appropriates some of its qualities. No one dresses up with impunity.",
+            "de": "Für Gaignebet ist die Tiermaske kein Doppelgänger des dargestellten Wesens: Wer sie trägt, ahmt das Tier nach und eignet sich einige seiner Eigenschaften an. Niemand verkleidet sich ungestraft."
+          },
+          "texto": {
+            "es": [
+              "máscara"
+            ],
+            "en": [
+              "mask"
+            ],
+            "de": [
+              "Maske"
             ]
           }
         }
@@ -418,6 +459,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "frei aussprechen"
+            ]
+          }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "La licencia como válvula de escape, idea medieval y moderna que Gaignebet rechaza: no da a la liturgia el lugar que le corresponde, y para invertir los ritos primero hay que comprenderlos.",
+            "en": "Licence as a safety valve, a medieval and modern idea that Gaignebet rejects: it does not give liturgy its due place, and to invert rites one must first understand them.",
+            "de": "Die Freizügigkeit als Ventil, eine mittelalterliche und moderne Vorstellung, die Gaignebet ablehnt: Sie gibt der Liturgie nicht ihren Platz, und wer Riten umkehrt, muss sie zuerst verstehen."
+          },
+          "texto": {
+            "es": [
+              "licencia"
+            ],
+            "en": [
+              "licence"
+            ],
+            "de": [
+              "Lizenz"
             ]
           }
         },
@@ -813,6 +877,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la inversión no reduce el orden a la nada: es una imagen que une ritos, fechas y edades, y que exige conocer bien lo que se invierte.",
+            "en": "For Gaignebet, inversion does not reduce order to nothing: it is an image that links rites, dates and ages, and it requires knowing well what is being inverted.",
+            "de": "Für Gaignebet macht die Umkehrung die Ordnung nicht zunichte: Sie ist ein Bild, das Riten, Daten und Lebensalter verbindet, und verlangt, das Umgekehrte gut zu kennen."
+          },
+          "texto": {
+            "es": [
+              "mundo al revés"
+            ],
+            "en": [
+              "world upside down"
+            ],
+            "de": [
+              "verkehrten Welt"
             ]
           }
         },
@@ -1888,6 +1975,29 @@ window.CONCEPTOS_TEORIA = {
               "karnevaleske Lachen"
             ]
           }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#soplos",
+          "secciones": [
+            "soplos"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la risa es una de las válvulas de la bomba de almas, junto a los gritos, los pedos y los soplaculos; la vincula a la Risa Pascual y a las Hilarias.",
+            "en": "For Gaignebet, laughter is one of the valves of the soul pump, along with shouts, farts and bottom-blowing; he links it to Easter laughter and the Hilaria.",
+            "de": "Für Gaignebet ist das Lachen eines der Ventile der Seelenpumpe, neben Schreien, Fürzen und Hinternblasen; er verbindet es mit dem Osterlachen und den Hilarien."
+          },
+          "texto": {
+            "es": [
+              "risa"
+            ],
+            "en": [
+              "laughter"
+            ],
+            "de": [
+              "Lachen"
+            ]
+          }
         }
       ]
     },
@@ -2804,6 +2914,897 @@ window.CONCEPTOS_TEORIA = {
       ]
     },
     {
+      "id": "religion-del-carnaval",
+      "etiqueta": {
+        "es": "Religión del carnaval",
+        "en": "Religion of carnival",
+        "de": "Religion des Karnevals"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#religion",
+          "secciones": [
+            "religion",
+            "postura"
+          ],
+          "def": {
+            "es": "Para Gaignebet, el carnaval es una religión muy antigua, con fiestas, ritos, símbolos, lugares sagrados, sacerdotes, mitos y leyendas, que sobrevive bajo el calendario cristiano.",
+            "en": "For Gaignebet, carnival is a very ancient religion, with feasts, rites, symbols, sacred places, priests, myths and legends, which survives beneath the Christian calendar.",
+            "de": "Für Gaignebet ist der Karneval eine sehr alte Religion mit Festen, Riten, Symbolen, heiligen Orten, Priestern, Mythen und Legenden, die unter dem christlichen Kalender fortlebt."
+          },
+          "texto": {
+            "es": [
+              "como una religión",
+              "Tomarse en serio lo que parece broma."
+            ],
+            "en": [
+              "as a religion",
+              "Take seriously what looks like a joke."
+            ],
+            "de": [
+              "als Religion",
+              "Ernst nehmen, was wie ein Scherz aussieht."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "folklore-por-el-folklore",
+      "etiqueta": {
+        "es": "Explicar el folklore por el folklore",
+        "en": "Explaining folklore through folklore",
+        "de": "Volkskunde durch Volkskunde erklären"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#religion",
+          "secciones": [
+            "religion",
+            "postura"
+          ],
+          "def": {
+            "es": "El método de Gaignebet: explicar las costumbres relacionándolas con otras del mismo período (santos, ritos, cuentos, comidas), sin recurrir a teorías psicológicas o filosóficas de fuera.",
+            "en": "Gaignebet’s method: explaining customs by relating them to others of the same period (saints, rites, tales, foods), without resorting to outside psychological or philosophical theories.",
+            "de": "Gaignebets Methode: Bräuche erklären, indem man sie mit anderen derselben Zeit verbindet (Heilige, Riten, Märchen, Speisen), ohne auf psychologische oder philosophische Theorien von außen zurückzugreifen."
+          },
+          "texto": {
+            "es": [
+              "explicar el folklore por el folklore",
+              "Buscar las correlaciones."
+            ],
+            "en": [
+              "explaining folklore through folklore",
+              "Look for the correlations."
+            ],
+            "de": [
+              "die Volkskunde durch die Volkskunde erklären",
+              "Die Zusammenhänge suchen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "primavera-popular",
+      "etiqueta": {
+        "es": "Primavera popular",
+        "en": "Popular spring",
+        "de": "Volksfrühling"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#calendario",
+          "secciones": [
+            "calendario"
+          ],
+          "def": {
+            "es": "La primavera no empieza en el equinoccio, sino «40 días desde el 2 de febrero», cuando el oso sale a mirar el tiempo. A primera vista, el carnaval es su fiesta.",
+            "en": "Spring does not begin at the equinox but “40 days from 2 February”, when the bear comes out to look at the weather. At first sight, carnival is its feast.",
+            "de": "Der Frühling beginnt nicht mit der Tagundnachtgleiche, sondern „40 Tage nach dem 2. Februar“, wenn der Bär nach dem Wetter schaut. Auf den ersten Blick ist der Karneval sein Fest."
+          },
+          "texto": {
+            "es": [
+              "primavera popular"
+            ],
+            "en": [
+              "Popular spring"
+            ],
+            "de": [
+              "Volksfrühling"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ciclo-cuarentenal",
+      "etiqueta": {
+        "es": "Ciclo de cuarenta días",
+        "en": "Forty-day cycle",
+        "de": "Vierzigtagezyklus"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#calendario",
+          "secciones": [
+            "calendario"
+          ],
+          "def": {
+            "es": "La división del año en «meses» de cuarenta días, una lunación y media cada uno. En ella se inscriben las fechas del carnaval, de la Cuaresma y de las fiestas de los santos.",
+            "en": "The division of the year into forty-day “months”, a lunation and a half each. The dates of carnival, Lent and the saints’ feasts fit into it.",
+            "de": "Die Einteilung des Jahres in „Monate“ von vierzig Tagen, je anderthalb Mondumläufe. In sie fügen sich die Daten von Karneval, Fastenzeit und Heiligenfesten."
+          },
+          "texto": {
+            "es": [
+              "períodos sucesivos de cuarenta días"
+            ],
+            "en": [
+              "successive periods of forty days"
+            ],
+            "de": [
+              "aufeinanderfolgenden Abschnitten von vierzig Tagen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "calendario-popular",
+      "etiqueta": {
+        "es": "Calendario popular",
+        "en": "Popular calendar",
+        "de": "Volkskalender"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#calendario",
+          "secciones": [
+            "calendario",
+            "postura"
+          ],
+          "def": {
+            "es": "Una figuración del tiempo distinta de la oficial, gobernada por la luna y no por el zodíaco, en la que cada fecha tiene su sentido: solo en ella se entiende el carnaval.",
+            "en": "A picture of time different from the official one, ruled by the moon rather than the zodiac, in which every date has its meaning: carnival can only be understood within it.",
+            "de": "Eine von der offiziellen verschiedene Vorstellung der Zeit, vom Mond statt vom Tierkreis bestimmt, in der jedes Datum seinen Sinn hat: Nur in ihr versteht man den Karneval."
+          },
+          "texto": {
+            "es": [
+              "calendario popular",
+              "Preguntar por la fecha."
+            ],
+            "en": [
+              "The popular calendar",
+              "Ask about the date."
+            ],
+            "de": [
+              "Volkskalender",
+              "Nach dem Datum fragen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "luna-nueva",
+      "etiqueta": {
+        "es": "Luna nueva",
+        "en": "New moon",
+        "de": "Neumond"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#calendario",
+          "secciones": [
+            "calendario"
+          ],
+          "def": {
+            "es": "El Martes de Carnaval marca la última luna nueva del invierno. La luna nueva es tiempo infecundo y de licencia, y su forma de cuerno trae la figura del cornudo.",
+            "en": "Shrove Tuesday marks the last new moon of winter. The new moon is a barren time of licence, and its horn shape brings the figure of the cuckold.",
+            "de": "Der Fastnachtsdienstag markiert den letzten Neumond des Winters. Der Neumond ist eine unfruchtbare Zeit der Freizügigkeit, und seine Hornform bringt die Figur des Gehörnten hervor."
+          },
+          "texto": {
+            "es": [
+              "luna nueva"
+            ],
+            "en": [
+              "new moon"
+            ],
+            "de": [
+              "Neumond"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clave-anterior",
+      "etiqueta": {
+        "es": "Clave anterior",
+        "en": "Earliest key",
+        "de": "Früher Schlüssel"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#calendario",
+          "secciones": [
+            "calendario"
+          ],
+          "def": {
+            "es": "La primera fecha posible de una fiesta móvil. La Candelaria es la clave anterior del Martes de Carnaval; San Blas, la del Miércoles de Ceniza. Así se unen fechas fijas y móviles.",
+            "en": "The earliest possible date of a movable feast. Candlemas is the earliest key of Shrove Tuesday; St Blaise’s Day that of Ash Wednesday. This links fixed and movable dates.",
+            "de": "Das frühestmögliche Datum eines beweglichen Festes. Lichtmess ist der frühe Schlüssel des Fastnachtsdienstags, Blasius der des Aschermittwochs. So verbinden sich feste und bewegliche Daten."
+          },
+          "texto": {
+            "es": [
+              "clave anterior"
+            ],
+            "en": [
+              "earliest key"
+            ],
+            "de": [
+              "frühesten Schlüsseldatums"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fiesta-de-locos",
+      "etiqueta": {
+        "es": "Fiesta de los Locos",
+        "en": "Feast of Fools",
+        "de": "Narrenfest"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "Las fiestas de finales de diciembre en que subdiáconos y niños ocupaban el lugar del clero y daban órdenes jocosas. Para Gaignebet, quienes las dirigían eran especialistas de la liturgia.",
+            "en": "The late-December feasts in which subdeacons and children took the clergy’s place and gave mock orders. For Gaignebet, those who led them were specialists of the liturgy.",
+            "de": "Die Feste Ende Dezember, bei denen Subdiakone und Kinder den Platz des Klerus einnahmen und Scherzbefehle gaben. Für Gaignebet waren ihre Leiter Spezialisten der Liturgie."
+          },
+          "texto": {
+            "es": [
+              "fiestas de los Locos"
+            ],
+            "en": [
+              "Feasts of Fools"
+            ],
+            "de": [
+              "Narrenfeste"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reino-de-la-infancia",
+      "etiqueta": {
+        "es": "Reino de la infancia",
+        "en": "Reign of childhood",
+        "de": "Reich der Kindheit"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "Una de las formas del mundo al revés entre los Inocentes y el Carnaval: se cede a los niños el lugar y la autoridad, y los adultos se disfrazan de recién nacidos.",
+            "en": "One of the forms of the world upside down between Holy Innocents and Carnival: children are given place and authority, and adults dress up as newborns.",
+            "de": "Eine der Formen der verkehrten Welt zwischen Unschuldige Kinder und Karneval: Den Kindern werden Platz und Autorität überlassen, Erwachsene verkleiden sich als Neugeborene."
+          },
+          "texto": {
+            "es": [
+              "reino de la infancia"
+            ],
+            "en": [
+              "reign of childhood"
+            ],
+            "de": [
+              "Reichs der Kindheit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "locura",
+      "etiqueta": {
+        "es": "Locura",
+        "en": "Folly",
+        "de": "Narrheit"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "El loco del carnaval no es el bufón ni el enfermo: es un inocente que vacía la cabeza para que el espíritu, el pneuma, la llene y hable por su boca.",
+            "en": "The carnival fool is neither jester nor madman: he is an innocent who empties his head so that the spirit, the pneuma, can fill it and speak through his mouth.",
+            "de": "Der Karnevalsnarr ist weder Spaßmacher noch Kranker: Er ist ein Unschuldiger, der den Kopf leert, damit der Geist, das Pneuma, ihn füllt und durch seinen Mund spricht."
+          },
+          "texto": {
+            "es": [
+              "locura"
+            ],
+            "en": [
+              "folly"
+            ],
+            "de": [
+              "Narrentum"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cristianizacion-del-tiempo",
+      "etiqueta": {
+        "es": "Cristianización del tiempo",
+        "en": "Christianisation of time",
+        "de": "Christianisierung der Zeit"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#santos",
+          "secciones": [
+            "santos"
+          ],
+          "def": {
+            "es": "La cristianización fue sobre todo la conquista progresiva del calendario, día a día, con santos que conservaron rasgos de la antigua religión. Nunca logró destruir el carnaval.",
+            "en": "Christianisation was above all the gradual conquest of the calendar, day by day, with saints who kept features of the old religion. It never managed to destroy carnival.",
+            "de": "Die Christianisierung war vor allem die schrittweise Eroberung des Kalenders, Tag für Tag, mit Heiligen, die Züge der alten Religion bewahrten. Den Karneval konnte sie nie zerstören."
+          },
+          "texto": {
+            "es": [
+              "cristianización como ocupación del tiempo"
+            ],
+            "en": [
+              "Christianisation as the occupation of time"
+            ],
+            "de": [
+              "Christianisierung als Besetzung der Zeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pneuma",
+      "etiqueta": {
+        "es": "Pneuma",
+        "en": "Pneuma",
+        "de": "Pneuma"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#soplos",
+          "secciones": [
+            "soplos"
+          ],
+          "def": {
+            "es": "El soplo que anima el universo. Hombre y mundo son dos máquinas pneumáticas, y el carnaval es el tiempo en que se cuida su circulación; los locos son su clero.",
+            "en": "The breath that animates the universe. Man and world are two pneumatic machines, and carnival is the time when their circulation is tended; the fools are its clergy.",
+            "de": "Der Atem, der das Universum belebt. Mensch und Welt sind zwei pneumatische Maschinen, und der Karneval ist die Zeit, in der ihr Kreislauf gepflegt wird; die Narren sind sein Klerus."
+          },
+          "texto": {
+            "es": [
+              "la circulación del soplo"
+            ],
+            "en": [
+              "the circulation of breath"
+            ],
+            "de": [
+              "Kreislauf des Atems"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "puertas-del-mas-alla",
+      "etiqueta": {
+        "es": "Puertas del más allá",
+        "en": "Doors of the beyond",
+        "de": "Pforten des Jenseits"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#soplos",
+          "secciones": [
+            "soplos"
+          ],
+          "def": {
+            "es": "En carnaval las puertas del otro mundo están abiertas: las almas salen y yerran por la tierra, y los hombres tienen que gestionar su paso.",
+            "en": "At carnival the doors of the other world stand open: souls come out and wander the earth, and people must manage their passage.",
+            "de": "Im Karneval stehen die Pforten der anderen Welt offen: Die Seelen kommen heraus und irren über die Erde, und die Menschen müssen ihren Durchgang regeln."
+          },
+          "texto": {
+            "es": [
+              "puertas del más allá"
+            ],
+            "en": [
+              "gates of the beyond"
+            ],
+            "de": [
+              "Tore des Jenseits"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "oso",
+      "etiqueta": {
+        "es": "El oso",
+        "en": "The bear",
+        "de": "Der Bär"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#soplos",
+          "secciones": [
+            "soplos"
+          ],
+          "def": {
+            "es": "El gran mediador: hiberna con las almas de los muertos en el vientre y las libera al despertar, el 2 de febrero. Su pedo asegura la liberación primaveral de las almas.",
+            "en": "The great mediator: it hibernates with the souls of the dead in its belly and frees them on waking, on 2 February. Its fart ensures the springtime release of souls.",
+            "de": "Der große Mittler: Er hält Winterschlaf mit den Seelen der Toten im Bauch und befreit sie beim Erwachen am 2. Februar. Sein Furz sichert die Befreiung der Seelen im Frühling."
+          },
+          "texto": {
+            "es": [
+              "oso"
+            ],
+            "en": [
+              "bear"
+            ],
+            "de": [
+              "Bär"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bomba-de-almas",
+      "etiqueta": {
+        "es": "Bomba de almas",
+        "en": "Soul pump",
+        "de": "Seelenpumpe"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#soplos",
+          "secciones": [
+            "soplos"
+          ],
+          "def": {
+            "es": "El cuerpo en carnaval alterna llenarse, para protegerse de los soplos de fuera, y soltar el soplo que lo llena. Esa alternancia lo convierte en una bomba de almas.",
+            "en": "The body at carnival alternates between filling up, to protect itself from outside breaths, and releasing the breath that fills it. This alternation makes it a soul pump.",
+            "de": "Der Körper wechselt im Karneval zwischen Sich-Füllen, um sich vor dem Atem von außen zu schützen, und dem Ablassen des Atems, der ihn füllt. Dieser Wechsel macht ihn zur Seelenpumpe."
+          },
+          "texto": {
+            "es": [
+              "bomba de almas"
+            ],
+            "en": [
+              "soul pump"
+            ],
+            "de": [
+              "Seelenpumpe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "animales-psicopompos",
+      "etiqueta": {
+        "es": "Animales psicopompos",
+        "en": "Psychopomp animals",
+        "de": "Seelengeleitende Tiere"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#bestiario",
+          "secciones": [
+            "bestiario"
+          ],
+          "def": {
+            "es": "Los animales que anuncian la primavera, como el oso, el gallo, el ciervo o el asno, guían las almas. Antes eran los verdaderos hacedores de la primavera: sin ellos no había renovación.",
+            "en": "The animals that herald spring, such as the bear, the cock, the stag or the donkey, guide souls. They were once the true makers of spring: without them there was no renewal.",
+            "de": "Die Tiere, die den Frühling ankündigen, wie Bär, Hahn, Hirsch oder Esel, geleiten die Seelen. Einst waren sie die wahren Macher des Frühlings: Ohne sie gab es keine Erneuerung."
+          },
+          "texto": {
+            "es": [
+              "psicopompos"
+            ],
+            "en": [
+              "psychopomp"
+            ],
+            "de": [
+              "Seelengeleitern"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "plantas-textiles",
+      "etiqueta": {
+        "es": "Plantas textiles",
+        "en": "Textile plants",
+        "de": "Faserpflanzen"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#hilo",
+          "secciones": [
+            "hilo"
+          ],
+          "def": {
+            "es": "El Martes de Carnaval es la fecha central del ciclo del cáñamo y el lino. Fuegos, saltos y prohibiciones dibujan una religión de la cuerda y del hilo, guardada por cordeleros y tejedores.",
+            "en": "Shrove Tuesday is the central date in the cycle of hemp and flax. Fires, leaps and prohibitions outline a religion of rope and thread, kept by ropemakers and weavers.",
+            "de": "Der Fastnachtsdienstag ist das zentrale Datum im Zyklus von Hanf und Flachs. Feuer, Sprünge und Verbote zeichnen eine Religion des Stricks und des Fadens, gehütet von Seilern und Webern."
+          },
+          "texto": {
+            "es": [
+              "plantas textiles"
+            ],
+            "en": [
+              "textile plants"
+            ],
+            "de": [
+              "Faserpflanzen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "novia-sobrenatural",
+      "etiqueta": {
+        "es": "Novia sobrenatural",
+        "en": "Supernatural bride",
+        "de": "Übernatürliche Braut"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#hilo",
+          "secciones": [
+            "hilo"
+          ],
+          "def": {
+            "es": "El mito-tipo de las leyendas de febrero: el encuentro, a menudo el matrimonio, de un humano con una novia del otro mundo, como Melusina, Berthe o la reina de Saba.",
+            "en": "The myth-type of the February legends: the encounter, often the marriage, of a human with a bride from the other world, such as Melusine, Bertha or the Queen of Sheba.",
+            "de": "Der Mythentyp der Februarlegenden: die Begegnung, oft die Heirat, eines Menschen mit einer Braut aus der anderen Welt, wie Melusine, Bertha oder die Königin von Saba."
+          },
+          "texto": {
+            "es": [
+              "novia sobrenatural"
+            ],
+            "en": [
+              "supernatural bride"
+            ],
+            "de": [
+              "übernatürlichen Braut"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "paso-asimetrico",
+      "etiqueta": {
+        "es": "Paso asimétrico",
+        "en": "Asymmetrical step",
+        "de": "Ungleicher Schritt"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#hilo",
+          "secciones": [
+            "hilo"
+          ],
+          "def": {
+            "es": "Un pie deformado, un solo zapato, una cojera: un pensamiento mítico asociaba el paso asimétrico con el acceso al otro mundo.",
+            "en": "A deformed foot, a single shoe, a limp: mythical thought associated the asymmetrical step with access to the other world.",
+            "de": "Ein verformter Fuß, ein einziger Schuh, ein Hinken: Ein mythisches Denken verband den ungleichen Schritt mit dem Zugang zur anderen Welt."
+          },
+          "texto": {
+            "es": [
+              "paso asimétrico"
+            ],
+            "en": [
+              "asymmetrical step"
+            ],
+            "de": [
+              "ungleichen Schritt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comer-como-rito",
+      "etiqueta": {
+        "es": "Comer es un rito",
+        "en": "Eating is a rite",
+        "de": "Essen ist ein Ritus"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#comida",
+          "secciones": [
+            "comida",
+            "postura"
+          ],
+          "def": {
+            "es": "Comer mucho en carnaval no es hedonismo ni desahogo, sino un rito con sentido en el calendario: llenarse para protegerse de los soplos de fuera.",
+            "en": "Eating a lot at carnival is neither hedonism nor letting off steam, but a rite with meaning in the calendar: filling up to protect oneself from outside breaths.",
+            "de": "Im Karneval viel zu essen ist weder Hedonismus noch Dampfablassen, sondern ein Ritus mit Sinn im Kalender: sich füllen, um sich vor dem Atem von außen zu schützen."
+          },
+          "texto": {
+            "es": [
+              "comer es un rito",
+              "No vestir la fiesta con nuestras ideas."
+            ],
+            "en": [
+              "eating is a rite",
+              "Do not dress the feast in our own ideas."
+            ],
+            "de": [
+              "Essen ein Ritus ist",
+              "Das Fest nicht in unsere Ideen kleiden."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "combate-carnaval-cuaresma",
+      "etiqueta": {
+        "es": "Combate entre Carnaval y Cuaresma",
+        "en": "Fight between Carnival and Lent",
+        "de": "Kampf zwischen Karneval und Fastenzeit"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#comida",
+          "secciones": [
+            "comida"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la oposición entre lo graso y lo magro es una dualidad evidente, pero de origen eclesiástico, que deja de lado otros registros de la comida carnavalesca.",
+            "en": "For Gaignebet, the opposition between fat and lean is an obvious duality, but of ecclesiastical origin, which leaves aside other registers of carnival food.",
+            "de": "Für Gaignebet ist der Gegensatz von Fett und Mager eine offensichtliche Zweiheit, aber kirchlichen Ursprungs, die andere Register der Karnevalsspeisen beiseitelässt."
+          },
+          "texto": {
+            "es": [
+              "combate entre Carnaval y Cuaresma"
+            ],
+            "en": [
+              "combat of Carnival and Lent"
+            ],
+            "de": [
+              "Kampf zwischen Karneval und Fastenzeit"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#combate",
+          "secciones": [
+            "combate"
+          ],
+          "def": {
+            "es": "La tradición, desde el siglo XIII, que representa el paso de una estación a otra como guerra entre un personaje gordo de carne y vino y otro flaco de pescado. Hacia 1500 salta a la calle.",
+            "en": "The tradition, from the thirteenth century on, that stages the turn of the seasons as a war between a fat figure of meat and wine and a lean one of fish. Around 1500 it takes to the streets.",
+            "de": "Die Tradition seit dem 13. Jahrhundert, die den Wechsel der Zeiten als Krieg zwischen einer fetten Figur aus Fleisch und Wein und einer mageren aus Fisch darstellt. Um 1500 kommt sie auf die Straße."
+          },
+          "texto": {
+            "es": [
+              "combate entre Carnaval y Cuaresma"
+            ],
+            "en": [
+              "combat between Carnival and Lent"
+            ],
+            "de": [
+              "Kampf zwischen Karneval und Fastenzeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-y-cuaresma",
+      "etiqueta": {
+        "es": "Carnaval y Cuaresma",
+        "en": "Carnival and Lent",
+        "de": "Karneval und Fastenzeit"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#comida",
+          "secciones": [
+            "comida"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la Cuaresma es la esposa y después la viuda de Carnaval: no un duelo de valores, sino un relevo en el calendario de cuarenta días.",
+            "en": "For Gaignebet, Lent is Carnival’s wife and later his widow: not a duel of values but a relay in the forty-day calendar.",
+            "de": "Für Gaignebet ist die Fastenzeit die Frau und später die Witwe des Karnevals: kein Duell von Werten, sondern eine Ablösung im Vierzigtagekalender."
+          },
+          "texto": {
+            "es": [
+              "Carnaval y Cuaresma"
+            ],
+            "en": [
+              "Carnival and Lent"
+            ],
+            "de": [
+              "Karneval und Fastenzeit"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#tapinos",
+          "secciones": [
+            "tapinos"
+          ],
+          "def": {
+            "es": "Para Kinser, las dos estaciones no son opuestos separados sino una pareja: el carnaval está preñado de Cuaresma y solo se entiende junto a ella.",
+            "en": "For Kinser the two seasons are not separate opposites but a pair: carnival is pregnant with Lent and only makes sense alongside it.",
+            "de": "Für Kinser sind die beiden Zeiten keine getrennten Gegensätze, sondern ein Paar: Der Karneval ist mit der Fastenzeit schwanger und nur mit ihr zu verstehen."
+          },
+          "texto": {
+            "es": [
+              "Carnaval"
+            ],
+            "en": [
+              "Carnival"
+            ],
+            "de": [
+              "Karneval"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gargantua",
+      "etiqueta": {
+        "es": "Gargantúa",
+        "en": "Gargantua",
+        "de": "Gargantua"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#liturgia",
+          "secciones": [
+            "liturgia"
+          ],
+          "def": {
+            "es": "El ser y el pelele del Carnaval, según Gaignebet: el gigante tragón de la tradición popular, cuyo nombre es la garganta, que Rabelais convirtió en unas «mitologías gálicas».",
+            "en": "The being and effigy of Carnival, according to Gaignebet: the gluttonous giant of popular tradition, whose name is the throat, whom Rabelais turned into “Gallic mythologies”.",
+            "de": "Das Wesen und die Puppe des Karnevals nach Gaignebet: der gefräßige Riese der Volksüberlieferung, dessen Name die Kehle ist und den Rabelais zu „gallischen Mythologien“ machte."
+          },
+          "texto": {
+            "es": [
+              "Gargantúa"
+            ],
+            "en": [
+              "Gargantua"
+            ],
+            "de": [
+              "Gargantua"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "liturgia-popular",
+      "etiqueta": {
+        "es": "Liturgia popular",
+        "en": "Popular liturgy",
+        "de": "Volksliturgie"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#liturgia",
+          "secciones": [
+            "liturgia"
+          ],
+          "def": {
+            "es": "Una religión pone en escena sus acontecimientos fundadores; la dramatización no resta sacralidad. Las farsas y las sotties prolongan los ritos del carnaval y solo se entienden en su calendario.",
+            "en": "A religion stages its founding events; dramatisation does not reduce sacredness. Farces and sotties prolong carnival’s rites and can only be understood within their calendar.",
+            "de": "Eine Religion bringt ihre Gründungsereignisse auf die Bühne; die Dramatisierung mindert das Heilige nicht. Possen und sotties setzen die Riten des Karnevals fort und verstehen sich nur in ihrem Kalender."
+          },
+          "texto": {
+            "es": [
+              "liturgia popular"
+            ],
+            "en": [
+              "popular liturgy"
+            ],
+            "de": [
+              "Volksliturgie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "etimologia-popular",
+      "etiqueta": {
+        "es": "Etimología popular",
+        "en": "Folk etymology",
+        "de": "Volksetymologie"
+      },
+      "teorias": [
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#liturgia",
+          "secciones": [
+            "liturgia",
+            "postura"
+          ],
+          "def": {
+            "es": "La red de juegos de palabras y aproximaciones de sonido, inexacta para el filólogo, que modela la evolución de las creencias. Gaignebet la llama su «cábala fonética».",
+            "en": "The web of puns and sound approximations, inaccurate for the philologist, that shapes the evolution of beliefs. Gaignebet calls it his “phonetic cabbala”.",
+            "de": "Das Netz aus Wortspielen und Klangannäherungen, für den Philologen ungenau, das die Entwicklung der Glaubensvorstellungen formt. Gaignebet nennt es seine „phonetische Kabbala“."
+          },
+          "texto": {
+            "es": [
+              "etimología popular",
+              "Leer con el oído."
+            ],
+            "en": [
+              "folk etymology",
+              "Read with the ear."
+            ],
+            "de": [
+              "Volksetymologie",
+              "Mit dem Ohr lesen."
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "quaresmeprenant",
       "etiqueta": {
         "es": "Quaresmeprenant",
@@ -2837,39 +3838,6 @@ window.CONCEPTOS_TEORIA = {
       ]
     },
     {
-      "id": "carnaval-y-cuaresma",
-      "etiqueta": {
-        "es": "Carnaval y Cuaresma",
-        "en": "Carnival and Lent",
-        "de": "Karneval und Fastenzeit"
-      },
-      "teorias": [
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#tapinos",
-          "secciones": [
-            "tapinos"
-          ],
-          "def": {
-            "es": "Para Kinser, las dos estaciones no son opuestos separados sino una pareja: el carnaval está preñado de Cuaresma y solo se entiende junto a ella.",
-            "en": "For Kinser the two seasons are not separate opposites but a pair: carnival is pregnant with Lent and only makes sense alongside it.",
-            "de": "Für Kinser sind die beiden Zeiten keine getrennten Gegensätze, sondern ein Paar: Der Karneval ist mit der Fastenzeit schwanger und nur mit ihr zu verstehen."
-          },
-          "texto": {
-            "es": [
-              "Carnaval"
-            ],
-            "en": [
-              "Carnival"
-            ],
-            "de": [
-              "Karneval"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "andouilles",
       "etiqueta": {
         "es": "Andouilles",
@@ -2897,39 +3865,6 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Andouilles"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "combate-carnaval-cuaresma",
-      "etiqueta": {
-        "es": "Combate de Carnaval y Cuaresma",
-        "en": "Combat of Carnival and Lent",
-        "de": "Kampf zwischen Karneval und Fastenzeit"
-      },
-      "teorias": [
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#combate",
-          "secciones": [
-            "combate"
-          ],
-          "def": {
-            "es": "La tradición, desde el siglo XIII, que representa el paso de una estación a otra como guerra entre un personaje gordo de carne y vino y otro flaco de pescado. Hacia 1500 salta a la calle.",
-            "en": "The tradition, from the thirteenth century on, that stages the turn of the seasons as a war between a fat figure of meat and wine and a lean one of fish. Around 1500 it takes to the streets.",
-            "de": "Die Tradition seit dem 13. Jahrhundert, die den Wechsel der Zeiten als Krieg zwischen einer fetten Figur aus Fleisch und Wein und einer mageren aus Fisch darstellt. Um 1500 kommt sie auf die Straße."
-          },
-          "texto": {
-            "es": [
-              "combate entre Carnaval y Cuaresma"
-            ],
-            "en": [
-              "combat between Carnival and Lent"
-            ],
-            "de": [
-              "Kampf zwischen Karneval und Fastenzeit"
             ]
           }
         }
@@ -4516,6 +5451,168 @@ window.CONCEPTOS_TEORIA = {
       "a": "violencia-carnavalesca",
       "tipo": "produce",
       "teoria": "bernstein"
+    },
+    {
+      "de": "religion-del-carnaval",
+      "a": "licencia",
+      "tipo": "cuestiona",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "calendario-popular",
+      "a": "religion-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "primavera-popular",
+      "a": "calendario-popular",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "ciclo-cuarentenal",
+      "a": "calendario-popular",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "luna-nueva",
+      "a": "calendario-popular",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "clave-anterior",
+      "a": "calendario-popular",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "fiesta-de-locos",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "reino-de-la-infancia",
+      "a": "mundo-al-reves",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "locura",
+      "a": "pneuma",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "cristianizacion-del-tiempo",
+      "a": "religion-del-carnaval",
+      "tipo": "limita",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "pneuma",
+      "a": "religion-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "puertas-del-mas-alla",
+      "a": "religion-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "oso",
+      "a": "animales-psicopompos",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "bomba-de-almas",
+      "a": "pneuma",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "risa-carnavalesca",
+      "a": "bomba-de-almas",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "animales-psicopompos",
+      "a": "puertas-del-mas-alla",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "mascara",
+      "a": "animales-psicopompos",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "plantas-textiles",
+      "a": "religion-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "novia-sobrenatural",
+      "a": "plantas-textiles",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "paso-asimetrico",
+      "a": "novia-sobrenatural",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "comer-como-rito",
+      "a": "bomba-de-almas",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "comer-como-rito",
+      "a": "principio-material-corporal",
+      "tipo": "cuestiona",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "combate-carnaval-cuaresma",
+      "a": "comer-como-rito",
+      "tipo": "limita",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "carnaval-y-cuaresma",
+      "a": "ciclo-cuarentenal",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "gargantua",
+      "a": "religion-del-carnaval",
+      "tipo": "encarna",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "liturgia-popular",
+      "a": "religion-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
+    },
+    {
+      "de": "etimologia-popular",
+      "a": "folklore-por-el-folklore",
+      "tipo": "parte-de",
+      "teoria": "gaignebet"
     },
     {
       "de": "quaresmeprenant",
