@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    eco: {
+      href: "theory-eco.html",
+      img: "images/thumbs/eco-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval autorizado según Eco", "Authorised carnival according to Eco", "Der erlaubte Karneval nach Eco"),
+      deck: T("¿Libera el carnaval? Para Umberto Eco solo existe como transgresión autorizada; la crítica está en el humor, un carnaval frío.", "Does carnival liberate? For Umberto Eco it only exists as authorised transgression; criticism lies in humour, a cold carnival.", "Befreit der Karneval? Für Umberto Eco gibt es ihn nur als erlaubte Überschreitung; die Kritik liegt im Humor, einem kalten Karneval.")
+    },
     gaignebet: {
       href: "theory-gaignebet.html",
       img: "images/thumbs/gaignebet-card.webp",
@@ -3063,7 +3071,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3097,7 +3105,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",
