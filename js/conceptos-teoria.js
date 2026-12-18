@@ -57,6 +57,24 @@ window.CONCEPTOS_TEORIA = {
       "color": "#e2604c"
     },
     {
+      "id": "eco",
+      "href": "theory-eco.html",
+      "titulo": {
+        "es": "El carnaval autorizado según Eco",
+        "en": "Authorised carnival according to Eco",
+        "de": "Der erlaubte Karneval nach Eco"
+      },
+      "autor": {
+        "es": "Eco",
+        "en": "Eco",
+        "de": "Eco"
+      },
+      "nombre": "Umberto Eco",
+      "obra": "The frames of comic ‘freedom’",
+      "anio": 1984,
+      "color": "#b5487a"
+    },
+    {
       "id": "gaignebet",
       "href": "theory-gaignebet.html",
       "titulo": {
@@ -236,6 +254,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "die Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#al-reves",
+          "secciones": [
+            "al-reves"
+          ],
+          "def": {
+            "es": "Con la máscara, cualquiera puede comportarse como los personajes animalescos de la comedia: cometer cualquier pecado y seguir siendo inocente, porque se ríe.",
+            "en": "With a mask, anyone can behave like the animal-like characters of comedy: commit any sin and remain innocent, because they laugh.",
+            "de": "Mit der Maske kann jeder sich wie die tierhaften Figuren der Komödie benehmen: jede Sünde begehen und unschuldig bleiben, weil er lacht."
+          },
+          "texto": {
+            "es": [
+              "máscara"
+            ],
+            "en": [
+              "mask"
+            ],
+            "de": [
+              "Maske"
             ]
           }
         },
@@ -459,6 +500,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "frei aussprechen"
+            ]
+          }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada"
+          ],
+          "def": {
+            "es": "El permiso para transgredir, con límites precisos de tiempo y lugar: semel in anno licet insanire, una vez al año es lícito enloquecer.",
+            "en": "Permission to transgress, with precise limits of time and place: semel in anno licet insanire, once a year it is permitted to go mad.",
+            "de": "Die Erlaubnis zur Überschreitung, mit genauen Grenzen von Zeit und Ort: semel in anno licet insanire, einmal im Jahr ist es erlaubt, verrückt zu sein."
+          },
+          "texto": {
+            "es": [
+              "licencia"
+            ],
+            "en": [
+              "Licence"
+            ],
+            "de": [
+              "Lizenz"
             ]
           }
         },
@@ -877,6 +941,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#al-reves",
+          "secciones": [
+            "al-reves"
+          ],
+          "def": {
+            "es": "El mundo cómico en el que los peces vuelan y los pájaros nadan, los animales son personas y las personas animales. Para Eco, no libera: el placer consiste en ver cómo otros, menos humanos, rompen la regla por nosotros.",
+            "en": "The comic world in which fish fly and birds swim, animals are people and people animals. For Eco it does not liberate: the pleasure lies in watching others, less human than us, break the rule for us.",
+            "de": "Die komische Welt, in der Fische fliegen und Vögel schwimmen, Tiere Menschen sind und Menschen Tiere. Für Eco befreit sie nicht: Das Vergnügen liegt darin zuzusehen, wie andere, weniger menschliche, die Regel für uns brechen."
+          },
+          "texto": {
+            "es": [
+              "mundo al revés"
+            ],
+            "en": [
+              "world upside down"
+            ],
+            "de": [
+              "verkehrte Welt"
             ]
           }
         },
@@ -1909,6 +1996,29 @@ window.CONCEPTOS_TEORIA = {
               "parodia sacra"
             ]
           }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada"
+          ],
+          "def": {
+            "es": "Contrarrituales como la Misa del Asno o la Coena Cypriani: hacían reír porque el resto del año la misa y las Escrituras eran sagradas. Sin esa ley respetada, la parodia es solo una serie aburrida de disparates.",
+            "en": "Counter-rituals such as the Mass of the Ass or the Coena Cypriani: they were funny because the rest of the year the mass and Scripture were sacred. Without that respected law, the parody is just a boring series of nonsense.",
+            "de": "Gegenrituale wie die Eselsmesse oder die Coena Cypriani: Sie waren komisch, weil Messe und Schrift den Rest des Jahres heilig waren. Ohne dieses geachtete Gesetz ist die Parodie nur eine langweilige Folge von Unsinn."
+          },
+          "texto": {
+            "es": [
+              "parodia"
+            ],
+            "en": [
+              "parody"
+            ],
+            "de": [
+              "Parodie"
+            ]
+          }
         }
       ]
     },
@@ -2085,6 +2195,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "närrische Krönungen und Entthronungen"
+            ]
+          }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#al-reves",
+          "secciones": [
+            "al-reves"
+          ],
+          "def": {
+            "es": "El rito de coronar a un rey de burlas y luego destronarlo. Eco lo cuenta entre los rasgos del carnaval que la lectura «hiperbajtiniana» toma como liberación real.",
+            "en": "The rite of crowning a mock king and then dethroning him. Eco counts it among the features of carnival that the “hyper-Bakhtinian” reading takes as real liberation.",
+            "de": "Der Ritus, einen Spottkönig zu krönen und dann zu entthronen. Eco zählt ihn zu den Zügen des Karnevals, die die „hyperbachtinsche“ Lesart als echte Befreiung versteht."
+          },
+          "texto": {
+            "es": [
+              "decapita a los reyes y se corona a la multitud"
+            ],
+            "en": [
+              "kings are decapitated and the crowd is crowned"
+            ],
+            "de": [
+              "Könige werden geköpft und die Menge wird gekrönt"
             ]
           }
         }
@@ -2481,6 +2614,29 @@ window.CONCEPTOS_TEORIA = {
               "allumfassenden Saturnalie"
             ]
           }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada"
+          ],
+          "def": {
+            "es": "Un carnaval que no se acaba no funciona: hace falta un año entero de observancia ritual para que la transgresión resulte placentera.",
+            "en": "A carnival that never ends does not work: a whole year of ritual observance is needed to make the transgression enjoyable.",
+            "de": "Ein Karneval, der nie endet, funktioniert nicht: Es braucht ein ganzes Jahr ritueller Befolgung, damit die Überschreitung Vergnügen bereitet."
+          },
+          "texto": {
+            "es": [
+              "carnaval eterno"
+            ],
+            "en": [
+              "everlasting carnival"
+            ],
+            "de": [
+              "ewiger Karneval"
+            ]
+          }
         }
       ]
     },
@@ -2545,6 +2701,33 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "„Karnevalisierung“"
+            ]
+          }
+        },
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#sospecha",
+          "secciones": [
+            "sospecha",
+            "postura"
+          ],
+          "def": {
+            "es": "La extensión del carnaval a la vida entera, que muchos celebran como liberadora. Eco sospecha: la diversión permanente también sirve al control social, como el pan y circo o los medios de masas.",
+            "en": "The spread of carnival to the whole of life, which many celebrate as liberating. Eco is suspicious: permanent fun also serves social control, like bread and circuses or the mass media.",
+            "de": "Die Ausdehnung des Karnevals auf das ganze Leben, die viele als befreiend feiern. Eco ist misstrauisch: Dauernde Unterhaltung dient auch der sozialen Kontrolle, wie Brot und Spiele oder die Massenmedien."
+          },
+          "texto": {
+            "es": [
+              "carnavalización de la vida",
+              "Desconfiar del carnaval que no se acaba."
+            ],
+            "en": [
+              "carnivalisation of life",
+              "Distrust the carnival that never ends."
+            ],
+            "de": [
+              "Karnevalisierung des Lebens",
+              "Dem Karneval misstrauen, der nie endet."
             ]
           }
         }
@@ -2908,6 +3091,715 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Kraft des Prosaischen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lo-comico",
+      "etiqueta": {
+        "es": "Lo cómico",
+        "en": "The comic",
+        "de": "Das Komische"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#comico",
+          "secciones": [
+            "comico"
+          ],
+          "def": {
+            "es": "Un término paraguas, sin definición clara, que reúne fenómenos heterogéneos: humor, comedia, grotesco, parodia, sátira, agudeza. Eco empieza por él porque el carnaval tiene algo que ver con lo cómico.",
+            "en": "An umbrella term, with no clear-cut definition, gathering heterogeneous phenomena: humour, comedy, the grotesque, parody, satire, wit. Eco starts with it because carnival has something to do with the comic.",
+            "de": "Ein Sammelbegriff ohne klare Definition, der verschiedenartige Erscheinungen umfasst: Humor, Komödie, Groteske, Parodie, Satire, Witz. Eco beginnt damit, weil der Karneval etwas mit dem Komischen zu tun hat."
+          },
+          "texto": {
+            "es": [
+              "lo cómico"
+            ],
+            "en": [
+              "the comic"
+            ],
+            "de": [
+              "das Komische"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "efecto-tragico",
+      "etiqueta": {
+        "es": "Efecto trágico",
+        "en": "Tragic effect",
+        "de": "Tragische Wirkung"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#tragico",
+          "secciones": [
+            "tragico"
+          ],
+          "def": {
+            "es": "Lo que sentimos ante un personaje noble que rompe una regla: compasión y miedo, porque nos identificamos con él y sabemos que la regla vale también para nosotros.",
+            "en": "What we feel before a noble character who breaks a rule: pity and fear, because we identify with them and know the rule also applies to us.",
+            "de": "Was wir vor einer edlen Figur empfinden, die eine Regel bricht: Mitleid und Furcht, weil wir uns mit ihr gleichsetzen und wissen, dass die Regel auch für uns gilt."
+          },
+          "texto": {
+            "es": [
+              "efecto trágico"
+            ],
+            "en": [
+              "tragic effect"
+            ],
+            "de": [
+              "tragische Wirkung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "efecto-comico",
+      "etiqueta": {
+        "es": "Efecto cómico",
+        "en": "Comic effect",
+        "de": "Komische Wirkung"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#tragico",
+          "secciones": [
+            "tragico"
+          ],
+          "def": {
+            "es": "La risa ante un personaje inferior, animalizado, que rompe una regla que nosotros no rompemos: nos sentimos superiores, sin compasión ni miedo. Por eso, para Eco, lo cómico es siempre racista: solo pagan los otros.",
+            "en": "Laughter before an inferior, animal-like character who breaks a rule we do not break: we feel superior, without pity or fear. That is why, for Eco, the comic is always racist: only the others pay.",
+            "de": "Das Lachen über eine niedere, tierhafte Figur, die eine Regel bricht, die wir nicht brechen: Wir fühlen uns überlegen, ohne Mitleid oder Furcht. Deshalb ist für Eco das Komische immer rassistisch: Nur die anderen bezahlen."
+          },
+          "texto": {
+            "es": [
+              "efecto cómico"
+            ],
+            "en": [
+              "comic effect"
+            ],
+            "de": [
+              "komische Wirkung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "animalizacion",
+      "etiqueta": {
+        "es": "Animalización",
+        "en": "Animalisation",
+        "de": "Animalisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#tragico",
+          "secciones": [
+            "tragico"
+          ],
+          "def": {
+            "es": "El personaje cómico es «como un animal», menos humano que nosotros: por eso podemos reír de su castigo sin identificarnos con él.",
+            "en": "The comic character is “animal-like”, less human than ourselves: that is why we can laugh at their punishment without identifying with them.",
+            "de": "Die komische Figur ist „tierhaft“, weniger menschlich als wir: Deshalb können wir über ihre Strafe lachen, ohne uns mit ihr gleichzusetzen."
+          },
+          "texto": {
+            "es": [
+              "animalización"
+            ],
+            "en": [
+              "animalisation"
+            ],
+            "de": [
+              "Animalisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hiperbajtinismo",
+      "etiqueta": {
+        "es": "Hiperbajtinismo",
+        "en": "Hyper-Bakhtinism",
+        "de": "Hyperbachtinismus"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#sospecha",
+          "secciones": [
+            "sospecha"
+          ],
+          "def": {
+            "es": "La ideología que convierte la intuición de Bajtín en una tesis: el carnaval como liberación real. Eco da la razón a Bajtín sobre el impulso medieval, pero cree falsa esta versión exagerada.",
+            "en": "The ideology that turns Bakhtin’s insight into a thesis: carnival as actual liberation. Eco agrees with Bakhtin about the medieval drive, but thinks this exaggerated version false.",
+            "de": "Die Ideologie, die Bachtins Einsicht zur These macht: Karneval als tatsächliche Befreiung. Eco gibt Bachtin über den mittelalterlichen Drang recht, hält diese übertriebene Fassung aber für falsch."
+          },
+          "texto": {
+            "es": [
+              "ideología hiperbajtiniana"
+            ],
+            "en": [
+              "hyper-Bakhtinian ideology"
+            ],
+            "de": [
+              "hyperbachtinsche Ideologie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "leccion-de-antropologia",
+      "etiqueta": {
+        "es": "Lección de antropología cultural",
+        "en": "Lesson in cultural anthropology",
+        "de": "Lektion in Kulturanthropologie"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "Lo que hace todo texto trágico: además de contar la violación de una regla, la vuelve a enunciar y la enseña, incluso a quien no la conocía. Por eso la tragedia parece universal.",
+            "en": "What every tragic text does: besides telling of the violation of a rule, it restates the rule and teaches it, even to those who did not know it. That is why tragedy seems universal.",
+            "de": "Was jeder tragische Text tut: Er erzählt nicht nur vom Bruch einer Regel, er formuliert und lehrt sie, sogar denen, die sie nicht kannten. Deshalb wirkt die Tragödie universal."
+          },
+          "texto": {
+            "es": [
+              "lección de antropología cultural"
+            ],
+            "en": [
+              "lesson in cultural anthropology"
+            ],
+            "de": [
+              "Lektion in Kulturanthropologie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marco",
+      "etiqueta": {
+        "es": "Marco",
+        "en": "Frame",
+        "de": "Rahmen"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "En la semiótica textual de Eco, el esquema común o intertextual de reglas y expectativas desde el que se lee una situación. Su ruptura produce lo trágico o lo cómico.",
+            "en": "In Eco’s textual semiotics, the common or intertextual scheme of rules and expectations through which a situation is read. Breaking it produces the tragic or the comic.",
+            "de": "In Ecos Textsemiotik das gemeinsame oder intertextuelle Schema von Regeln und Erwartungen, aus dem man eine Situation liest. Sein Bruch erzeugt das Tragische oder das Komische."
+          },
+          "texto": {
+            "es": [
+              "marcos"
+            ],
+            "en": [
+              "frames"
+            ],
+            "de": [
+              "Rahmen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marco-presupuesto",
+      "etiqueta": {
+        "es": "Marco presupuesto",
+        "en": "Presupposed frame",
+        "de": "Vorausgesetzter Rahmen"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#marcos",
+          "secciones": [
+            "marcos",
+            "postura"
+          ],
+          "def": {
+            "es": "En la comedia, la regla rota debe presuponerse pero nunca explicarse. Si quien habla la explica, es un tonto o un pesado; si el público no la conoce, no hay efecto cómico.",
+            "en": "In comedy, the broken rule must be presupposed but never spelled out. If the speaker spells it out, he is a fool or a jerk; if the audience does not know it, there is no comic effect.",
+            "de": "In der Komödie muss die gebrochene Regel vorausgesetzt, aber nie ausgesprochen werden. Spricht der Sprecher sie aus, ist er ein Narr oder Trottel; kennt das Publikum sie nicht, gibt es keine komische Wirkung."
+          },
+          "texto": {
+            "es": [
+              "marco roto debe presuponerse, pero nunca explicarse",
+              "Conocer la regla antes de reírse de ella."
+            ],
+            "en": [
+              "broken frame must be presupposed but never spelled out",
+              "Know the rule before laughing at it."
+            ],
+            "de": [
+              "gebrochene Rahmen muss vorausgesetzt, aber nie ausgesprochen werden",
+              "Die Regel kennen, bevor man über sie lacht."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ironia",
+      "etiqueta": {
+        "es": "Ironía",
+        "en": "Irony",
+        "de": "Ironie"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "Decir lo contrario de lo que es el caso. Funciona solo si el caso no se dice: como en la comedia, la regla tiene que quedar presupuesta.",
+            "en": "Saying the contrary of what is the case. It only works if the case is not stated: as in comedy, the rule must remain presupposed.",
+            "de": "Das Gegenteil dessen sagen, was der Fall ist. Sie wirkt nur, wenn der Fall nicht gesagt wird: Wie in der Komödie muss die Regel vorausgesetzt bleiben."
+          },
+          "texto": {
+            "es": [
+              "ironía"
+            ],
+            "en": [
+              "irony"
+            ],
+            "de": [
+              "Ironie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "maximas-de-grice",
+      "etiqueta": {
+        "es": "Máximas de Grice",
+        "en": "Grice’s maxims",
+        "de": "Maximen von Grice"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "Las reglas implícitas de la conversación (cantidad, calidad…). Muchas situaciones cómicas nacen de romperlas: «¿Sabe qué hora es?», «Sí, lo sé».",
+            "en": "The implicit rules of conversation (quantity, quality…). Many comic situations arise from breaking them: “Do you know what time it is?” “Yes, I do.”",
+            "de": "Die stillschweigenden Regeln des Gesprächs (Quantität, Qualität …). Viele komische Situationen entstehen aus ihrem Bruch: „Wissen Sie, wie spät es ist?“ – „Ja, das weiß ich.“"
+          },
+          "texto": {
+            "es": [
+              "máximas conversacionales de Grice"
+            ],
+            "en": [
+              "Grice’s conversational maxims"
+            ],
+            "de": [
+              "Konversationsmaximen von Grice"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "transgresion-autorizada",
+      "etiqueta": {
+        "es": "Transgresión autorizada",
+        "en": "Authorised transgression",
+        "de": "Erlaubte Überschreitung"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada",
+            "postura"
+          ],
+          "def": {
+            "es": "La tesis central de Eco: el carnaval solo puede existir como transgresión autorizada, una contradicción en los términos o un feliz doble vínculo que cura en vez de producir neurosis.",
+            "en": "Eco’s central thesis: carnival can only exist as an authorised transgression, a contradiction in terms or a happy double bind that cures instead of producing neurosis.",
+            "de": "Ecos zentrale These: Der Karneval kann nur als erlaubte Überschreitung bestehen, ein Widerspruch in sich oder ein glücklicher Double Bind, der Neurosen heilt, statt sie zu erzeugen."
+          },
+          "texto": {
+            "es": [
+              "transgresión autorizada",
+              "Preguntar quién da permiso."
+            ],
+            "en": [
+              "authorised transgression",
+              "Ask who gives permission."
+            ],
+            "de": [
+              "erlaubte Überschreitung",
+              "Fragen, wer es erlaubt."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-de-masas",
+      "etiqueta": {
+        "es": "Carnaval de masas",
+        "en": "Mass carnival",
+        "de": "Massenkarneval"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada",
+            "postura"
+          ],
+          "def": {
+            "es": "El carnaval moderno: si el antiguo estaba limitado en el tiempo, este está limitado en el espacio, reservado a ciertas calles o enmarcado por la pantalla del televisor.",
+            "en": "Modern carnival: if the ancient one was limited in time, this one is limited in space, reserved for certain streets or framed by the television screen.",
+            "de": "Der moderne Karneval: War der alte zeitlich begrenzt, so ist dieser räumlich begrenzt, bestimmten Straßen vorbehalten oder vom Fernsehbildschirm eingerahmt."
+          },
+          "texto": {
+            "es": [
+              "carnaval de masas",
+              "Mirar dónde ocurre."
+            ],
+            "en": [
+              "mass carnival",
+              "Look at where it happens."
+            ],
+            "de": [
+              "Massenkarneval",
+              "Darauf achten, wo es geschieht."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "refuerzo-de-la-ley",
+      "etiqueta": {
+        "es": "Refuerzo de la ley",
+        "en": "Law reinforcement",
+        "de": "Bekräftigung des Gesetzes"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#autorizada",
+          "secciones": [
+            "autorizada"
+          ],
+          "def": {
+            "es": "Lo que hacen, en realidad, la comedia y el carnaval: no son transgresiones reales, sino ejemplos sobresalientes de refuerzo de la ley, porque nos recuerdan que la regla existe.",
+            "en": "What comedy and carnival actually do: they are not real transgressions but outstanding examples of law reinforcement, because they remind us that the rule exists.",
+            "de": "Was Komödie und Karneval tatsächlich tun: Sie sind keine wirklichen Überschreitungen, sondern herausragende Beispiele der Bekräftigung des Gesetzes, weil sie an die Regel erinnern."
+          },
+          "texto": {
+            "es": [
+              "refuerzo de la ley"
+            ],
+            "en": [
+              "law reinforcement"
+            ],
+            "de": [
+              "Bekräftigung des Gesetzes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnavalizacion-imprevista",
+      "etiqueta": {
+        "es": "Carnavalización imprevista",
+        "en": "Unexpected carnivalisation",
+        "de": "Unerwartete Karnevalisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#revolucion",
+          "secciones": [
+            "revolucion"
+          ],
+          "def": {
+            "es": "La ruptura carnavalesca que llega sin autorización, como en Rabelais o Joyce, o que irrumpe en la vida real: entonces se interpreta como revolución.",
+            "en": "The carnivalesque breach that comes without authorisation, as in Rabelais or Joyce, or that breaks into real life: it is then interpreted as revolution.",
+            "de": "Der karnevaleske Bruch, der ohne Erlaubnis kommt, wie bei Rabelais oder Joyce, oder in das wirkliche Leben einbricht: Dann wird er als Revolution gedeutet."
+          },
+          "texto": {
+            "es": [
+              "carnavalización imprevista y no autorizada"
+            ],
+            "en": [
+              "unexpected and unauthorised carnivalisation"
+            ],
+            "de": [
+              "unerwartete und nicht erlaubte Karnevalisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "revolucion-y-restauracion",
+      "etiqueta": {
+        "es": "Revolución y restauración",
+        "en": "Revolution and restoration",
+        "de": "Revolution und Restauration"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#revolucion",
+          "secciones": [
+            "revolucion"
+          ],
+          "def": {
+            "es": "Toda revolución eficaz acaba restaurando sus propias reglas para instalar su modelo social; si no lo hace, se queda en revuelta o desorden pasajero.",
+            "en": "Every effective revolution ends up restoring its own rules to install its social model; if it does not, it remains a revolt or passing disturbance.",
+            "de": "Jede wirksame Revolution stellt am Ende ihre eigenen Regeln wieder her, um ihr Gesellschaftsmodell einzurichten; sonst bleibt sie Revolte oder vorübergehende Unruhe."
+          },
+          "texto": {
+            "es": [
+              "restauración"
+            ],
+            "en": [
+              "restoration"
+            ],
+            "de": [
+              "Restauration"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marginalia",
+      "etiqueta": {
+        "es": "Marginalia",
+        "en": "Marginalia",
+        "de": "Marginalien"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#revolucion",
+          "secciones": [
+            "revolucion"
+          ],
+          "def": {
+            "es": "En las miniaturas medievales, el mundo al revés solo aparecía en los márgenes de los manuscritos: un lugar asignado, no un centro.",
+            "en": "In medieval miniatures, the world upside down appeared only in the margins of manuscripts: an assigned place, not a centre.",
+            "de": "In mittelalterlichen Miniaturen erschien die verkehrte Welt nur an den Rändern der Handschriften: ein zugewiesener Ort, keine Mitte."
+          },
+          "texto": {
+            "es": [
+              "marginalia"
+            ],
+            "en": [
+              "marginalia"
+            ],
+            "de": [
+              "Marginalien"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cultura-popular-determinada",
+      "etiqueta": {
+        "es": "Cultura popular determinada",
+        "en": "Determined popular culture",
+        "de": "Bestimmte Volkskultur"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#revolucion",
+          "secciones": [
+            "revolucion"
+          ],
+          "def": {
+            "es": "Para Eco, las culturas populares están siempre determinadas por las cultas: las clases altas pintaron a los campesinos como animales en la comedia y luego les dejaron expresarse «libremente» así en el carnaval.",
+            "en": "For Eco, popular cultures are always determined by cultivated cultures: the upper classes depicted peasants as animals in comedy and then let them express themselves “freely” that way in carnival.",
+            "de": "Für Eco sind Volkskulturen immer von gelehrten Kulturen bestimmt: Die Oberschichten zeichneten die Bauern in der Komödie als Tiere und ließen sie sich dann im Karneval so „frei“ ausdrücken."
+          },
+          "texto": {
+            "es": [
+              "culturas populares"
+            ],
+            "en": [
+              "Popular cultures"
+            ],
+            "de": [
+              "Volkskulturen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentimiento-de-lo-contrario",
+      "etiqueta": {
+        "es": "Sentimiento de lo contrario",
+        "en": "Sentiment of the opposite",
+        "de": "Gefühl des Gegenteils"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#humor",
+          "secciones": [
+            "humor"
+          ],
+          "def": {
+            "es": "La fórmula de Pirandello que Eco adopta: si lo cómico es la percepción de lo contrario, el humor es su sentimiento. Entendemos por qué el personaje rompe la regla.",
+            "en": "Pirandello’s formula, adopted by Eco: if the comic is the perception of the opposite, humour is its sentiment. We understand why the character breaks the rule.",
+            "de": "Pirandellos Formel, die Eco übernimmt: Ist das Komische die Wahrnehmung des Gegenteils, so ist der Humor sein Gefühl. Wir verstehen, warum die Figur die Regel bricht."
+          },
+          "texto": {
+            "es": [
+              "«sentimiento» de lo contrario"
+            ],
+            "en": [
+              "“sentiment” of the opposite"
+            ],
+            "de": [
+              "„Gefühl“ des Gegenteils"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "humor",
+      "etiqueta": {
+        "es": "Humor",
+        "en": "Humour",
+        "de": "Humor"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#humor",
+          "secciones": [
+            "humor",
+            "postura"
+          ],
+          "def": {
+            "es": "La forma de lo cómico que, en vez de presuponer la regla, la hace explícita y la pone en duda. Produce sonrisa y no carcajada, y es donde Eco sitúa la transgresión posible.",
+            "en": "The form of the comic that, instead of presupposing the rule, makes it explicit and casts doubt on it. It produces a smile rather than a laugh, and it is where Eco places possible transgression.",
+            "de": "Die Form des Komischen, die die Regel nicht voraussetzt, sondern ausspricht und in Zweifel zieht. Sie erzeugt ein Lächeln statt Gelächter, und hier verortet Eco die mögliche Überschreitung."
+          },
+          "texto": {
+            "es": [
+              "humor",
+              "Buscar la sonrisa, además de la carcajada."
+            ],
+            "en": [
+              "Humour",
+              "Look for the smile as well as the belly laugh."
+            ],
+            "de": [
+              "Humor",
+              "Das Lächeln suchen, nicht nur das Gelächter."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "metasemiotico",
+      "etiqueta": {
+        "es": "Metasemiótico",
+        "en": "Metasemiotic",
+        "de": "Metasemiotisch"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#humor",
+          "secciones": [
+            "humor"
+          ],
+          "def": {
+            "es": "El humor es siempre, si no metalingüístico, metasemiótico: a través del lenguaje u otro sistema de signos pone en duda otros códigos culturales. Por eso funciona como crítica social.",
+            "en": "Humour is always, if not metalinguistic, metasemiotic: through language or another sign system it casts doubt on other cultural codes. That is why it acts as social criticism.",
+            "de": "Der Humor ist immer, wenn nicht metasprachlich, metasemiotisch: Durch die Sprache oder ein anderes Zeichensystem zieht er andere kulturelle Codes in Zweifel. Deshalb wirkt er als Gesellschaftskritik."
+          },
+          "texto": {
+            "es": [
+              "metasemiótico"
+            ],
+            "en": [
+              "metasemiotic"
+            ],
+            "de": [
+              "metasemiotisch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-frio",
+      "etiqueta": {
+        "es": "Carnaval frío",
+        "en": "Cold carnival",
+        "de": "Kalter Karneval"
+      },
+      "teorias": [
+        {
+          "teoria": "eco",
+          "href": "theory-eco.html#humor",
+          "secciones": [
+            "humor"
+          ],
+          "def": {
+            "es": "La fórmula final de Eco para el humor: no promete liberación, nos advierte de que la liberación global es imposible y mina la ley desde dentro.",
+            "en": "Eco’s closing formula for humour: it does not promise liberation, it warns us that global liberation is impossible and undermines the law from inside.",
+            "de": "Ecos Schlussformel für den Humor: Er verspricht keine Befreiung, warnt, dass umfassende Befreiung unmöglich ist, und untergräbt das Gesetz von innen."
+          },
+          "texto": {
+            "es": [
+              "carnaval frío"
+            ],
+            "en": [
+              "cold carnival"
+            ],
+            "de": [
+              "kalter Karneval"
             ]
           }
         }
@@ -5451,6 +6343,162 @@ window.CONCEPTOS_TEORIA = {
       "a": "violencia-carnavalesca",
       "tipo": "produce",
       "teoria": "bernstein"
+    },
+    {
+      "de": "efecto-tragico",
+      "a": "efecto-comico",
+      "tipo": "opuesto",
+      "teoria": "eco"
+    },
+    {
+      "de": "efecto-comico",
+      "a": "lo-comico",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "efecto-comico",
+      "a": "mundo-al-reves",
+      "tipo": "produce",
+      "teoria": "eco"
+    },
+    {
+      "de": "animalizacion",
+      "a": "efecto-comico",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "mascara",
+      "a": "animalizacion",
+      "tipo": "produce",
+      "teoria": "eco"
+    },
+    {
+      "de": "coronar-y-derrocar",
+      "a": "hiperbajtinismo",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "carnavalizacion",
+      "a": "hiperbajtinismo",
+      "tipo": "cuestiona",
+      "teoria": "eco"
+    },
+    {
+      "de": "leccion-de-antropologia",
+      "a": "efecto-tragico",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "marco-presupuesto",
+      "a": "efecto-comico",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "marco-presupuesto",
+      "a": "marco",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "ironia",
+      "a": "marco-presupuesto",
+      "tipo": "encarna",
+      "teoria": "eco"
+    },
+    {
+      "de": "maximas-de-grice",
+      "a": "efecto-comico",
+      "tipo": "produce",
+      "teoria": "eco"
+    },
+    {
+      "de": "parodia-sacra",
+      "a": "transgresion-autorizada",
+      "tipo": "encarna",
+      "teoria": "eco"
+    },
+    {
+      "de": "transgresion-autorizada",
+      "a": "refuerzo-de-la-ley",
+      "tipo": "produce",
+      "teoria": "eco"
+    },
+    {
+      "de": "transgresion-autorizada",
+      "a": "hiperbajtinismo",
+      "tipo": "cuestiona",
+      "teoria": "eco"
+    },
+    {
+      "de": "licencia",
+      "a": "transgresion-autorizada",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "saturnal-permanente",
+      "a": "transgresion-autorizada",
+      "tipo": "opuesto",
+      "teoria": "eco"
+    },
+    {
+      "de": "carnaval-de-masas",
+      "a": "transgresion-autorizada",
+      "tipo": "encarna",
+      "teoria": "eco"
+    },
+    {
+      "de": "carnavalizacion-imprevista",
+      "a": "revolucion-y-restauracion",
+      "tipo": "produce",
+      "teoria": "eco"
+    },
+    {
+      "de": "marginalia",
+      "a": "cultura-popular-determinada",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "cultura-popular-determinada",
+      "a": "cultura-comica-popular",
+      "tipo": "cuestiona",
+      "teoria": "eco"
+    },
+    {
+      "de": "sentimiento-de-lo-contrario",
+      "a": "humor",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "humor",
+      "a": "lo-comico",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "humor",
+      "a": "marco",
+      "tipo": "cuestiona",
+      "teoria": "eco"
+    },
+    {
+      "de": "metasemiotico",
+      "a": "humor",
+      "tipo": "parte-de",
+      "teoria": "eco"
+    },
+    {
+      "de": "carnaval-frio",
+      "a": "hiperbajtinismo",
+      "tipo": "cuestiona",
+      "teoria": "eco"
     },
     {
       "de": "religion-del-carnaval",
