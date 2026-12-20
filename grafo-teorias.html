@@ -212,7 +212,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </footer>
 
 
-<script src="js/conceptos-teoria.js?v=10"></script>
+<script src="js/conceptos-teoria.js?v=11"></script>
 <script src="vendor/d3.min.js"></script>
 <script>(function(){
 var LS=["es","en","de"],D=window.CONCEPTOS_TEORIA||{teorias:[],conceptos:[],relaciones:[],tipos:{}};
@@ -374,6 +374,6 @@ drawFilters();build();set(L(),false);panel();
 var start=params.get("c");if(start&&nById[start])setTimeout(function(){goTo(start)},1400);
 var rt,lastW=document.getElementById("gr-svg").clientWidth;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){var w=document.getElementById("gr-svg").clientWidth;if(w!==lastW){lastW=w;build()}},200)});
 })()</script>
-<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=14" defer></script>
+<script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=15" defer></script>
 </body>
 </html>

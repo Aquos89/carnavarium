@@ -941,6 +941,8 @@ function Research() {
     macta: { href: FEATURES.macta.href, img: FEATURES.macta.img, year: "2022", k: T("Ensayo", "Essay", "Essay"), title: FEATURES.macta.title, deck: FEATURES.macta.deck },
     garabato: { href: FEATURES.garabato.href, img: FEATURES.garabato.img, year: "2022", k: T("Ensayo", "Essay", "Essay"), title: FEATURES.garabato.title, deck: FEATURES.garabato.deck },
     barranquilla: { href: FEATURES.barranquilla.href, img: FEATURES.barranquilla.img, year: "2020", k: T("Artículo", "Article", "Artikel"), title: FEATURES.barranquilla.title, deck: FEATURES.barranquilla.deck },
+    friedemann: { href: "theory-friedemann.html", img: "images/thumbs/friedemann-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval entre folclore y elitelore según Friedemann", "Carnival between folklore and elitelore according to Friedemann", "Der Karneval zwischen Folklore und Elitelore nach Friedemann"),
+      deck: T("Los de arriba bailan el folclore de las masas; las masas no comparten el elitelore: Nina S. de Friedemann lee el carnaval de Barranquilla como un espejo de sus clases sociales.", "Those at the top dance the folklore of the masses; the masses do not share elitelore: Nina S. de Friedemann reads the Barranquilla carnival as a mirror of its social classes.", "Die oben tanzen die Folklore der Massen; die Massen teilen die Elitelore nicht: Nina S. de Friedemann liest den Karneval von Barranquilla als Spiegel seiner sozialen Klassen.") },
     reyes: { href: "theory-reyes.html", img: "images/thumbs/reyes-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval como tiempo anómico según Reyes", "Carnival as anomic time according to Reyes", "Der Karneval als anomische Zeit nach Reyes"),
       deck: T("Cuatro días en que ciertas normas dejan de obligar: Víctor Reyes Morris lee el carnaval de Barranquilla con la anomia de Durkheim.", "Four days in which certain norms stop being binding: Víctor Reyes Morris reads the Barranquilla carnival through Durkheim’s anomie.", "Vier Tage, in denen bestimmte Normen nicht mehr binden: Víctor Reyes Morris liest den Karneval von Barranquilla mit Durkheims Anomie.") },
     rector: { href: "theory-rector.html", img: "images/thumbs/rector-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval como código según Rector", "Carnival as code according to Rector", "Der Karneval als Code nach Rector"),
@@ -963,7 +965,7 @@ function Research() {
       deck: T("La segunda vida del pueblo, el mundo al revés y el realismo grotesco.", "The people’s second life, the world upside down and grotesque realism.", "Das zweite Leben des Volkes, die verkehrte Welt und der groteske Realismus.") },
     calypso: { href: FEATURES.calypso.href, img: FEATURES.calypso.img, year: "2021", k: T("Especial", "Special", "Spezial"), title: T("La ruta del calipso", "The calypso route", "Die Route des Calypso"), deck: FEATURES.calypso.deck },
   };
-  const THEO = ["reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  const THEO = ["friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   const LINES = [
     { key: "music", title: T("Música y sonido", "Music and sound", "Musik und Klang"),
       desc: T("Qué suena en el carnaval, quién lo decide y qué dice esa música de quienes la celebran.", "What sounds at carnival, who decides it and what that music says about those who celebrate it.", "Was im Karneval erklingt, wer darüber entscheidet und was diese Musik über die Feiernden sagt."),
@@ -978,7 +980,7 @@ function Research() {
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
   const FIG = {
-    tgraph: () => { const CT = window.CONCEPTOS_TEORIA, THC = ["#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+    tgraph: () => { const CT = window.CONCEPTOS_TEORIA, THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return { href: "grafo-teorias.html", st: "on", t: T("Grafo de conceptos", "Concept graph", "Begriffsgraph"),
       cap: CT ? T(CT.conceptos.length + " conceptos · " + CT.relaciones.length + " relaciones · " + CT.teorias.length + " teorías", CT.conceptos.length + " concepts · " + CT.relaciones.length + " relations · " + CT.teorias.length + " theories", CT.conceptos.length + " Begriffe · " + CT.relaciones.length + " Relationen · " + CT.teorias.length + " Theorien")
         : T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
