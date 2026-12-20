@@ -93,6 +93,24 @@ window.CONCEPTOS_TEORIA = {
       "color": "#6a994e"
     },
     {
+      "id": "ivanov",
+      "href": "theory-ivanov.html",
+      "titulo": {
+        "es": "El carnaval de los opuestos según Ivanov",
+        "en": "Carnival of opposites according to Ivanov",
+        "de": "Der Karneval der Gegensätze nach Iwanow"
+      },
+      "autor": {
+        "es": "Ivanov",
+        "en": "Ivanov",
+        "de": "Iwanow"
+      },
+      "nombre": "Viacheslav Ivanov",
+      "obra": "The semiotic theory of carnival as the inversion of bipolar opposites",
+      "anio": 1977,
+      "color": "#c06a2b"
+    },
+    {
       "id": "kinser",
       "href": "theory-kinser.html",
       "titulo": {
@@ -290,6 +308,29 @@ window.CONCEPTOS_TEORIA = {
             "es": "Para Gaignebet, la máscara animal no es un doble del ser que representa: quien la lleva imita al animal y se apropia de algunas de sus cualidades. Nadie se disfraza impunemente.",
             "en": "For Gaignebet, the animal mask is not a double of the being it represents: its wearer imitates the animal and appropriates some of its qualities. No one dresses up with impunity.",
             "de": "Für Gaignebet ist die Tiermaske kein Doppelgänger des dargestellten Wesens: Wer sie trägt, ahmt das Tier nach und eignet sich einige seiner Eigenschaften an. Niemand verkleidet sich ungestraft."
+          },
+          "texto": {
+            "es": [
+              "máscara"
+            ],
+            "en": [
+              "mask"
+            ],
+            "de": [
+              "Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#travestismo",
+          "secciones": [
+            "travestismo"
+          ],
+          "def": {
+            "es": "En los carnavales de Europa occidental, la máscara del otro sexo oculta quién es hombre y quién mujer y permite intercambiar los papeles; las máscaras de niños median entre vivos y muertos.",
+            "en": "In Western European carnivals, the mask of the other sex hides who is man and who woman and allows roles to be swapped; children’s masks mediate between the living and the dead.",
+            "de": "In westeuropäischen Karnevalen verbirgt die Maske des anderen Geschlechts, wer Mann und wer Frau ist, und erlaubt den Rollentausch; Kindermasken vermitteln zwischen Lebenden und Toten."
           },
           "texto": {
             "es": [
@@ -708,6 +749,29 @@ window.CONCEPTOS_TEORIA = {
           }
         },
         {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#travestismo",
+          "secciones": [
+            "travestismo"
+          ],
+          "def": {
+            "es": "Ivanov ve en el doble sentido de «por debajo» de Turner (lo inferior en la estructura y la base común de la vida, la tierra y sus frutos) una coincidencia con el papel de lo inferior en Bajtín.",
+            "en": "Ivanov sees in Turner’s double sense of “beneath” (what is structurally inferior and the common basis of life, the earth and its fruits) a coincidence with the role of the inferior in Bakhtin.",
+            "de": "Iwanow sieht in Turners doppeltem Sinn von „unten“ (das strukturell Niedere und die gemeinsame Grundlage des Lebens, die Erde und ihre Früchte) eine Übereinstimmung mit der Rolle des Niederen bei Bachtin."
+          },
+          "texto": {
+            "es": [
+              "alto y lo bajo"
+            ],
+            "en": [
+              "high and low"
+            ],
+            "de": [
+              "oben und unten"
+            ]
+          }
+        },
+        {
           "teoria": "kinser",
           "href": "theory-kinser.html#andouilles",
           "secciones": [
@@ -987,6 +1051,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "verkehrten Welt"
+            ]
+          }
+        },
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#inversion",
+          "secciones": [
+            "inversion"
+          ],
+          "def": {
+            "es": "Para Ivanov, la inversión de las oposiciones binarias que describió Bajtín, confirmada por la etnología: en ciertos momentos del año, cada par cambia de lugar.",
+            "en": "For Ivanov, the inversion of binary oppositions described by Bakhtin, confirmed by ethnology: at certain moments of the year, each pair changes places.",
+            "de": "Für Iwanow die von Bachtin beschriebene Umkehrung binärer Oppositionen, von der Ethnologie bestätigt: Zu bestimmten Zeiten des Jahres tauscht jedes Paar die Plätze."
+          },
+          "texto": {
+            "es": [
+              "inversión"
+            ],
+            "en": [
+              "inversion"
+            ],
+            "de": [
+              "Umkehrung"
             ]
           }
         },
@@ -2728,6 +2815,29 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "Karnevalisierung des Lebens",
               "Dem Karneval misstrauen, der nie endet."
+            ]
+          }
+        },
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#literatura",
+          "secciones": [
+            "literatura"
+          ],
+          "def": {
+            "es": "Para Ivanov, el ambiente carnavalesco que el teatro, el cabaré y las artes visuales de la década de 1910 transmitieron a la literatura, como en el Poema sin héroe de Ajmátova.",
+            "en": "For Ivanov, the carnival atmosphere that the theatre, cabaret and visual arts of the 1910s passed on to literature, as in Akhmatova’s Poem without a Hero.",
+            "de": "Für Iwanow die karnevaleske Atmosphäre, die Theater, Kabarett und bildende Kunst der 1910er Jahre an die Literatur weitergaben, wie in Achmatowas Poem ohne Held."
+          },
+          "texto": {
+            "es": [
+              "carnavalización"
+            ],
+            "en": [
+              "carnivalisation"
+            ],
+            "de": [
+              "Karnevalisierung"
             ]
           }
         }
@@ -4691,6 +4801,587 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "Volksetymologie",
               "Mit dem Ohr lesen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "oposiciones-binarias",
+      "etiqueta": {
+        "es": "Oposiciones binarias",
+        "en": "Binary oppositions",
+        "de": "Binäre Oppositionen"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#inversion",
+          "secciones": [
+            "inversion",
+            "postura"
+          ],
+          "def": {
+            "es": "Las parejas de contrarios con que una cultura clasifica el mundo: hombre y mujer, rey y esclavo, vida y muerte, montaña y mar. Para Ivanov, el carnaval es ante todo un trabajo sobre ellas.",
+            "en": "The pairs of opposites with which a culture classifies the world: man and woman, king and slave, life and death, mountain and sea. For Ivanov, carnival is above all work on them.",
+            "de": "Die Gegensatzpaare, mit denen eine Kultur die Welt ordnet: Mann und Frau, König und Sklave, Leben und Tod, Berg und Meer. Für Iwanow ist der Karneval vor allem Arbeit an ihnen."
+          },
+          "texto": {
+            "es": [
+              "oposiciones binarias",
+              "Buscar el par."
+            ],
+            "en": [
+              "binary oppositions",
+              "Look for the pair."
+            ],
+            "de": [
+              "binärer Oppositionen",
+              "Das Paar suchen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "inversion-de-estatus",
+      "etiqueta": {
+        "es": "Inversión de estatus",
+        "en": "Status reversal",
+        "de": "Statusumkehr"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#inversion",
+          "secciones": [
+            "inversion"
+          ],
+          "def": {
+            "es": "Ritos cíclicos en los que los inferiores ejercen una autoridad ritual sobre sus superiores, que aceptan de buen grado su degradación, como los oficiales británicos que sirven a los soldados en Navidad.",
+            "en": "Cyclical rites in which inferiors exercise ritual authority over their superiors, who accept their degradation with good will, like British officers who wait on the soldiers at Christmas.",
+            "de": "Zyklische Riten, in denen die Unteren rituelle Autorität über ihre Oberen ausüben, die ihre Erniedrigung bereitwillig hinnehmen, wie britische Offiziere, die zu Weihnachten die Soldaten bedienen."
+          },
+          "texto": {
+            "es": [
+              "inversión de estatus"
+            ],
+            "en": [
+              "status reversal"
+            ],
+            "de": [
+              "Statusumkehr"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "culto-cargo",
+      "etiqueta": {
+        "es": "Culto cargo",
+        "en": "Cargo cult",
+        "de": "Cargo-Kult"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#cargo",
+          "secciones": [
+            "cargo"
+          ],
+          "def": {
+            "es": "Movimientos de Melanesia que imitan la administración europea y esperan una inversión del orden: los europeos expulsados, los antepasados en el poder, el hombre blanco convertido en trabajador.",
+            "en": "Melanesian movements that imitate European administration and expect an inversion of order: Europeans expelled, ancestors in power, the white man turned into a labourer.",
+            "de": "Bewegungen in Melanesien, die die europäische Verwaltung nachahmen und eine Umkehrung der Ordnung erwarten: die Europäer vertrieben, die Ahnen an der Macht, der weiße Mann als Arbeiter."
+          },
+          "texto": {
+            "es": [
+              "cultos cargo"
+            ],
+            "en": [
+              "cargo cults"
+            ],
+            "de": [
+              "Cargo-Kulten"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "inversion-cosmica",
+      "etiqueta": {
+        "es": "Inversión cósmica",
+        "en": "Cosmic inversion",
+        "de": "Kosmische Umkehrung"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#cargo",
+          "secciones": [
+            "cargo"
+          ],
+          "def": {
+            "es": "Mitos según los cuales el mundo estuvo al revés al principio y volverá a estarlo al final, como el de los ainu, en el que los hombres menstruaban y el mar y las montañas estaban intercambiados.",
+            "en": "Myths according to which the world was upside down at the beginning and will be so again at the end, like the Ainu one in which men menstruated and sea and mountains were swapped.",
+            "de": "Mythen, nach denen die Welt am Anfang verkehrt war und es am Ende wieder sein wird, wie der der Ainu, in dem die Männer menstruierten und Meer und Berge vertauscht waren."
+          },
+          "texto": {
+            "es": [
+              "inversión cósmica"
+            ],
+            "en": [
+              "cosmic inversion"
+            ],
+            "de": [
+              "kosmische Umkehrung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "travestismo-ritual",
+      "etiqueta": {
+        "es": "Travestismo ritual",
+        "en": "Ritual transvestism",
+        "de": "Ritueller Kleidertausch"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#travestismo",
+          "secciones": [
+            "travestismo",
+            "postura"
+          ],
+          "def": {
+            "es": "Vestirse como el otro sexo en ritos de carnaval, de boda o de crisis. Para Ivanov, el gesto más visible de la inversión carnavalesca en Europa y una forma de neutralizar la oposición masculino y femenino.",
+            "en": "Dressing as the other sex in carnival, wedding or crisis rites. For Ivanov, the most visible gesture of carnival inversion in Europe and a way of neutralising the masculine and feminine opposition.",
+            "de": "Sich in Karnevals-, Hochzeits- oder Krisenriten als das andere Geschlecht kleiden. Für Iwanow die sichtbarste Geste der karnevalesken Umkehrung in Europa und eine Weise, den Gegensatz männlich und weiblich zu neutralisieren."
+          },
+          "texto": {
+            "es": [
+              "travestismo ritual",
+              "Tomarse en serio el disfraz del otro sexo."
+            ],
+            "en": [
+              "Ritual transvestism",
+              "Take the costume of the other sex seriously."
+            ],
+            "de": [
+              "rituelle Kleidertausch",
+              "Die Verkleidung als anderes Geschlecht ernst nehmen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "neutralizacion",
+      "etiqueta": {
+        "es": "Neutralización",
+        "en": "Neutralisation",
+        "de": "Neutralisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#neutralizacion",
+          "secciones": [
+            "neutralizacion"
+          ],
+          "def": {
+            "es": "Término de la lingüística que Ivanov aplica al rito: en ciertos contextos, una oposición con significado deja de distinguirse. El travestismo neutraliza la oposición masculino y femenino.",
+            "en": "A term from linguistics that Ivanov applies to ritual: in certain contexts, a meaningful opposition stops being distinguished. Transvestism neutralises the masculine and feminine opposition.",
+            "de": "Ein Begriff aus der Linguistik, den Iwanow auf den Ritus anwendet: In bestimmten Zusammenhängen wird eine bedeutungstragende Opposition nicht mehr unterschieden. Der Kleidertausch neutralisiert den Gegensatz männlich und weiblich."
+          },
+          "texto": {
+            "es": [
+              "neutralización ritual"
+            ],
+            "en": [
+              "ritual neutralisation"
+            ],
+            "de": [
+              "rituellen Neutralisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mediacion",
+      "etiqueta": {
+        "es": "Mediación",
+        "en": "Mediation",
+        "de": "Vermittlung"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#neutralizacion",
+          "secciones": [
+            "neutralizacion",
+            "postura"
+          ],
+          "def": {
+            "es": "Una de las dos vías hacia el equilibrio entre los polos, según la antropología estructural: un término intermedio, como los niños con máscara entre los vivos y los muertos.",
+            "en": "One of the two ways to balance the poles, according to structural anthropology: an intermediate term, like masked children between the living and the dead.",
+            "de": "Einer der beiden Wege zum Gleichgewicht zwischen den Polen nach der strukturalen Anthropologie: ein Zwischenglied, wie die maskierten Kinder zwischen Lebenden und Toten."
+          },
+          "texto": {
+            "es": [
+              "mediación",
+              "Mirar quién está en medio."
+            ],
+            "en": [
+              "mediation",
+              "Look at who stands in between."
+            ],
+            "de": [
+              "Vermittlung",
+              "Darauf achten, wer dazwischensteht."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "unificacion-de-polos",
+      "etiqueta": {
+        "es": "Unificación de los polos",
+        "en": "Unification of the poles",
+        "de": "Vereinigung der Pole"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#neutralizacion",
+          "secciones": [
+            "neutralizacion"
+          ],
+          "def": {
+            "es": "La otra vía hacia el equilibrio: fundir los dos polos en un solo todo, como el nombre chino del chamán, yin-yang, o la palabra da-syo, «grande-pequeño», para «tamaño».",
+            "en": "The other way to balance: merging both poles into a single whole, like the Chinese name of the shaman, yin-yang, or the word da-syo, “large-small”, for “magnitude”.",
+            "de": "Der andere Weg zum Gleichgewicht: beide Pole zu einem Ganzen verschmelzen, wie der chinesische Name des Schamanen, yin-yang, oder das Wort da-syo, „groß-klein“, für „Größe“."
+          },
+          "texto": {
+            "es": [
+              "unificación de los polos"
+            ],
+            "en": [
+              "unification of the poles"
+            ],
+            "de": [
+              "Vereinigung der Pole"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "androgino",
+      "etiqueta": {
+        "es": "Andrógino",
+        "en": "Androgyne",
+        "de": "Androgyn"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#neutralizacion",
+          "secciones": [
+            "neutralizacion"
+          ],
+          "def": {
+            "es": "La imagen de un ser que reúne lo masculino y lo femenino. Su uso ritual es, para Ivanov, una de las formas de unir símbolos opuestos, y la clave del travestismo según Eisenstein.",
+            "en": "The image of a being that unites masculine and feminine. Its ritual use is, for Ivanov, one of the ways of uniting opposite symbols, and the key to transvestism according to Eisenstein.",
+            "de": "Das Bild eines Wesens, das Männliches und Weibliches vereint. Sein ritueller Gebrauch ist für Iwanow eine der Weisen, gegensätzliche Symbole zu vereinen, und nach Eisenstein der Schlüssel zum Kleidertausch."
+          },
+          "texto": {
+            "es": [
+              "andrógino"
+            ],
+            "en": [
+              "androgyne"
+            ],
+            "de": [
+              "Androgyns"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arquetipo",
+      "etiqueta": {
+        "es": "Arquetipo",
+        "en": "Archetype",
+        "de": "Archetyp"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#eisenstein",
+          "secciones": [
+            "eisenstein"
+          ],
+          "def": {
+            "es": "Para Eisenstein, el modelo, al parecer universal, que explica los ritos de travestismo y su persistencia en la conducta ritual y cotidiana. Ivanov lo traduce a términos de clasificación de símbolos.",
+            "en": "For Eisenstein, the apparently universal pattern that explains transvestite rites and their persistence in ritual and everyday behaviour. Ivanov translates it into terms of symbol classification.",
+            "de": "Für Eisenstein das offenbar universale Muster, das die Riten des Kleidertauschs und ihr Fortbestehen in rituellem und alltäglichem Verhalten erklärt. Iwanow übersetzt es in Begriffe der Symbolklassifikation."
+          },
+          "texto": {
+            "es": [
+              "arquetipo"
+            ],
+            "en": [
+              "archetype"
+            ],
+            "de": [
+              "Archetyp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "intercambio",
+      "etiqueta": {
+        "es": "Intercambio",
+        "en": "Exchange",
+        "de": "Tausch"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#eisenstein",
+          "secciones": [
+            "eisenstein"
+          ],
+          "def": {
+            "es": "La lectura de Eisenstein, cercana a Mauss: en el travestismo, los dos términos siguen existiendo, pero cambian de lugar, una doble transformación emparentada con la metáfora.",
+            "en": "Eisenstein’s reading, close to Mauss: in transvestism, both terms continue to exist but change places, a double transformation related to metaphor.",
+            "de": "Eisensteins Lesart, nahe an Mauss: Beim Kleidertausch bestehen beide Glieder weiter, tauschen aber die Plätze, eine doppelte Verwandlung, verwandt mit der Metapher."
+          },
+          "texto": {
+            "es": [
+              "intercambio"
+            ],
+            "en": [
+              "exchange"
+            ],
+            "de": [
+              "Tausch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "liminalidad",
+      "etiqueta": {
+        "es": "Liminalidad",
+        "en": "Liminality",
+        "de": "Liminalität"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#eisenstein",
+          "secciones": [
+            "eisenstein"
+          ],
+          "def": {
+            "es": "Los fenómenos de umbral que estudia Turner, ligados a la inversión carnavalesca de las posiciones sociales; incluyen sociedades secretas. En su posfacio, Ivanov distingue lo liminal de lo «liminoide».",
+            "en": "The threshold phenomena studied by Turner, connected with the carnival reversal of social positions; they include secret societies. In his postscript, Ivanov distinguishes the liminal from the “liminoid”.",
+            "de": "Die Schwellenphänomene, die Turner untersucht, verbunden mit der karnevalesken Umkehrung sozialer Stellungen; dazu gehören Geheimgesellschaften. Im Nachwort unterscheidet Iwanow das Liminale vom „Liminoiden“."
+          },
+          "texto": {
+            "es": [
+              "liminalidad"
+            ],
+            "en": [
+              "liminality"
+            ],
+            "de": [
+              "Liminalität"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mitologia-gemelar",
+      "etiqueta": {
+        "es": "Mitología gemelar",
+        "en": "Twin mythology",
+        "de": "Zwillingsmythologie"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#gemelos",
+          "secciones": [
+            "gemelos"
+          ],
+          "def": {
+            "es": "Mitos en los que los gemelos, a menudo andróginos, reúnen los dos polos de las oposiciones. Para Ivanov hacen en el mito lo que el travestismo y el carnaval hacen en el rito.",
+            "en": "Myths in which twins, often androgynous, unite both poles of the oppositions. For Ivanov they do in myth what transvestism and carnival do in ritual.",
+            "de": "Mythen, in denen Zwillinge, oft androgyn, beide Pole der Oppositionen vereinen. Für Iwanow leisten sie im Mythos, was Kleidertausch und Karneval im Ritus leisten."
+          },
+          "texto": {
+            "es": [
+              "mitologías de gemelos"
+            ],
+            "en": [
+              "twin mythologies"
+            ],
+            "de": [
+              "Zwillingsmythologien"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rey-de-carnaval",
+      "etiqueta": {
+        "es": "Rey de carnaval",
+        "en": "Carnival king",
+        "de": "Karnevalskönig"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#gemelos",
+          "secciones": [
+            "gemelos",
+            "postura"
+          ],
+          "def": {
+            "es": "El rey estacional y sustituto de la fiesta. Ivanov lo reconoce en Yima, el «rey gemelo» iranio que instituye el Año Nuevo, y lo enlaza con el motivo de la muerte del rey sagrado o de su sustituto.",
+            "en": "The seasonal, substitute king of the feast. Ivanov recognises him in Yima, the Iranian “twin-king” who establishes the New Year, and links him to the motif of the slaying of the sacred king or his substitute.",
+            "de": "Der jahreszeitliche Ersatzkönig des Festes. Iwanow erkennt ihn in Yima, dem iranischen „Zwillingskönig“, der das Neujahr stiftet, und verbindet ihn mit dem Motiv der Tötung des heiligen Königs oder seines Stellvertreters."
+          },
+          "texto": {
+            "es": [
+              "rey de carnaval",
+              "Seguir al rey hasta el final."
+            ],
+            "en": [
+              "carnival king",
+              "Follow the king to the end."
+            ],
+            "de": [
+              "Karnevalskönig",
+              "Dem König bis zum Ende folgen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "critica-arquetipica",
+      "etiqueta": {
+        "es": "Crítica arquetípica",
+        "en": "Archetypal criticism",
+        "de": "Archetypische Kritik"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#literatura",
+          "secciones": [
+            "literatura"
+          ],
+          "def": {
+            "es": "La búsqueda de equivalentes literarios de motivos carnavalescos, como la muerte del rey sagrado, a la manera de Northrop Frye; Ivanov cree que Eisenstein la anticipó.",
+            "en": "The search for literary equivalents of carnival motifs, such as the slaying of the sacred king, in the manner of Northrop Frye; Ivanov believes Eisenstein anticipated it.",
+            "de": "Die Suche nach literarischen Entsprechungen karnevalesker Motive, etwa der Tötung des heiligen Königs, nach Art von Northrop Frye; Iwanow meint, Eisenstein habe sie vorweggenommen."
+          },
+          "texto": {
+            "es": [
+              "crítica arquetípica"
+            ],
+            "en": [
+              "archetypal criticism"
+            ],
+            "de": [
+              "archetypische Kritik"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnavalizacion-significante",
+      "etiqueta": {
+        "es": "Carnavalización significante",
+        "en": "Signifying carnivalisation",
+        "de": "Signifikante Karnevalisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#literatura",
+          "secciones": [
+            "literatura"
+          ],
+          "def": {
+            "es": "El carnaval en la superficie de las imágenes de un texto, basado en un prototipo real: el carnaval tradicional en Böll, el cabaré El Perro Vagabundo en Ajmátova.",
+            "en": "Carnival on the surface of a text’s images, based on a real prototype: the traditional carnival in Böll, the Stray Dog cabaret in Akhmatova.",
+            "de": "Der Karneval an der Oberfläche der Bilder eines Textes, auf einem wirklichen Vorbild beruhend: dem traditionellen Karneval bei Böll, dem Kabarett Der streunende Hund bei Achmatowa."
+          },
+          "texto": {
+            "es": [
+              "carnavalización «significante»"
+            ],
+            "en": [
+              "“signifying” carnivalisation"
+            ],
+            "de": [
+              "Karnevalisierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "caracter-arquetipico",
+      "etiqueta": {
+        "es": "Carácter carnavalesco arquetípico",
+        "en": "Archetypal carnival character",
+        "de": "Archetypischer karnevalesker Charakter"
+      },
+      "teorias": [
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#literatura",
+          "secciones": [
+            "literatura",
+            "postura"
+          ],
+          "def": {
+            "es": "El carnaval en la estructura profunda de un texto, el «significado»: en Böll, la inversión social de los Blorna y la víctima escarnecida. Según Ivanov, se combina con el nivel significante en todo escritor del carnaval.",
+            "en": "Carnival in the deep structure of a text, the “signified”: in Böll, the Blornas’ social inversion and the mocked victim. According to Ivanov, it combines with the signifying level in every writer of carnival.",
+            "de": "Der Karneval in der Tiefenstruktur eines Textes, das „Signifikat“: bei Böll die soziale Umkehrung der Blornas und das verspottete Opfer. Nach Iwanow verbindet er sich bei jedem Schriftsteller des Karnevals mit der signifikanten Ebene."
+          },
+          "texto": {
+            "es": [
+              "carácter carnavalesco arquetípico",
+              "Leer debajo del decorado."
+            ],
+            "en": [
+              "archetypal carnival character",
+              "Read beneath the backdrop."
+            ],
+            "de": [
+              "archetypischen karnevalesken Charakter",
+              "Unter die Kulisse lesen."
             ]
           }
         }
@@ -6661,6 +7352,114 @@ window.CONCEPTOS_TEORIA = {
       "a": "folklore-por-el-folklore",
       "tipo": "parte-de",
       "teoria": "gaignebet"
+    },
+    {
+      "de": "mundo-al-reves",
+      "a": "oposiciones-binarias",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "inversion-de-estatus",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "inversion-de-estatus",
+      "a": "liminalidad",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "culto-cargo",
+      "a": "inversion-de-estatus",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "inversion-cosmica",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "alto-y-bajo",
+      "a": "oposiciones-binarias",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "travestismo-ritual",
+      "a": "neutralizacion",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "mascara",
+      "a": "travestismo-ritual",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "neutralizacion",
+      "a": "oposiciones-binarias",
+      "tipo": "limita",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "mediacion",
+      "a": "neutralizacion",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "unificacion-de-polos",
+      "a": "neutralizacion",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "androgino",
+      "a": "unificacion-de-polos",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "arquetipo",
+      "a": "critica-arquetipica",
+      "tipo": "precede",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "intercambio",
+      "a": "travestismo-ritual",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "mitologia-gemelar",
+      "a": "neutralizacion",
+      "tipo": "encarna",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "rey-de-carnaval",
+      "a": "mitologia-gemelar",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "carnavalizacion-significante",
+      "a": "carnavalizacion",
+      "tipo": "parte-de",
+      "teoria": "ivanov"
+    },
+    {
+      "de": "caracter-arquetipico",
+      "a": "arquetipo",
+      "tipo": "encarna",
+      "teoria": "ivanov"
     },
     {
       "de": "quaresmeprenant",
