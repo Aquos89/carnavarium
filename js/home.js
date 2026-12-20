@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    reyes: {
+      href: "theory-reyes.html",
+      img: "images/thumbs/reyes-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval como tiempo anómico según Reyes", "Carnival as anomic time according to Reyes", "Der Karneval als anomische Zeit nach Reyes"),
+      deck: T("Cuatro días en que ciertas normas dejan de obligar: Víctor Reyes Morris lee el carnaval de Barranquilla con la anomia de Durkheim.", "Four days in which certain norms stop being binding: Víctor Reyes Morris reads the Barranquilla carnival through Durkheim’s anomie.", "Vier Tage, in denen bestimmte Normen nicht mehr binden: Víctor Reyes Morris liest den Karneval von Barranquilla mit Durkheims Anomie.")
+    },
     rector: {
       href: "theory-rector.html",
       img: "images/thumbs/rector-card.webp",
@@ -3087,7 +3095,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3121,7 +3129,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",
