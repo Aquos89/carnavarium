@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    ivanov: {
+      href: "theory-ivanov.html",
+      img: "images/thumbs/ivanov-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval de los opuestos según Ivanov", "Carnival of opposites according to Ivanov", "Der Karneval der Gegensätze nach Iwanow"),
+      deck: T("Para Viacheslav Ivanov el carnaval invierte o une los pares opuestos: arriba y abajo, hombre y mujer, gemelos, el rey de un día.", "For Viacheslav Ivanov carnival inverts or unites paired opposites: high and low, man and woman, twins, the king for a day.", "Für Viacheslav Iwanow kehrt der Karneval Gegensatzpaare um oder vereint sie: oben und unten, Mann und Frau, Zwillinge, der König für einen Tag.")
+    },
     eco: {
       href: "theory-eco.html",
       img: "images/thumbs/eco-card.webp",
@@ -3071,7 +3079,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3105,7 +3113,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",
