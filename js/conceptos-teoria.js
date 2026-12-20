@@ -129,6 +129,24 @@ window.CONCEPTOS_TEORIA = {
       "color": "#2a9d8f"
     },
     {
+      "id": "rector",
+      "href": "theory-rector.html",
+      "titulo": {
+        "es": "El carnaval como código según Rector",
+        "en": "Carnival as code according to Rector",
+        "de": "Der Karneval als Code nach Rector"
+      },
+      "autor": {
+        "es": "Rector",
+        "en": "Rector",
+        "de": "Rector"
+      },
+      "nombre": "Monica Rector",
+      "obra": "The code and message of Carnival: ‘Escolas-de-Samba’",
+      "anio": 1975,
+      "color": "#a3243b"
+    },
+    {
       "id": "schechner",
       "href": "theory-schechner.html",
       "titulo": {
@@ -331,6 +349,29 @@ window.CONCEPTOS_TEORIA = {
             "es": "En los carnavales de Europa occidental, la máscara del otro sexo oculta quién es hombre y quién mujer y permite intercambiar los papeles; las máscaras de niños median entre vivos y muertos.",
             "en": "In Western European carnivals, the mask of the other sex hides who is man and who woman and allows roles to be swapped; children’s masks mediate between the living and the dead.",
             "de": "In westeuropäischen Karnevalen verbirgt die Maske des anderen Geschlechts, wer Mann und wer Frau ist, und erlaubt den Rollentausch; Kindermasken vermitteln zwischen Lebenden und Toten."
+          },
+          "texto": {
+            "es": [
+              "máscara"
+            ],
+            "en": [
+              "mask"
+            ],
+            "de": [
+              "Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo"
+          ],
+          "def": {
+            "es": "En las escuelas de samba, la máscara, que en otros tiempos tuvo un sentido mágico, ya casi no se usa: la reemplazan los trajes suntuosos de la fantasia.",
+            "en": "In the samba schools, the mask, which once had a magical meaning, is hardly used any more: sumptuous fantasia costumes replace it.",
+            "de": "In den Sambaschulen wird die Maske, die einst einen magischen Sinn hatte, kaum noch getragen: Prächtige Fantasia-Kostüme ersetzen sie."
           },
           "texto": {
             "es": [
@@ -1097,6 +1138,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "sozialen Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#sueno",
+          "secciones": [
+            "sueno"
+          ],
+          "def": {
+            "es": "Para Rector, el sueño de carnaval invierte la realidad: oír el carnaval es vivir un sueño durante tres días, la realidad es la vida diaria, y la alegría y el amor pertenecen a lo irreal.",
+            "en": "For Rector, the carnival dream inverts reality: to hear carnival is to live a dream for three days, reality is daily life, and joy and love belong to the unreal.",
+            "de": "Für Rector kehrt der Karnevalstraum die Wirklichkeit um: Den Karneval hören heißt, drei Tage lang einen Traum leben, die Wirklichkeit ist der Alltag, und Freude und Liebe gehören zum Unwirklichen."
+          },
+          "texto": {
+            "es": [
+              "invierte la realidad"
+            ],
+            "en": [
+              "inverts reality"
+            ],
+            "de": [
+              "kehrt der Traum die Wirklichkeit um"
             ]
           }
         },
@@ -3611,6 +3675,29 @@ window.CONCEPTOS_TEORIA = {
               "Darauf achten, wo es geschieht."
             ]
           }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#espectaculo",
+          "secciones": [
+            "espectaculo"
+          ],
+          "def": {
+            "es": "Para Rector, la última etapa de las escuelas, desde 1960: entran las clases medias y altas y los profesionales, y la ley de la oferta y la demanda convierte la escuela en mercancía. Pasa del folclore a un arte de masas.",
+            "en": "For Rector, the last stage of the schools, from 1960: the middle and upper classes and the professionals come in, and the law of supply and demand turns the school into merchandise. It passes from folklore to an art of the masses.",
+            "de": "Für Rector die letzte Phase der Schulen, ab 1960: Mittel- und Oberschicht und die Profis kommen hinzu, und das Gesetz von Angebot und Nachfrage macht die Schule zur Ware. Sie wird von Folklore zu Massenkunst."
+          },
+          "texto": {
+            "es": [
+              "arte de masas"
+            ],
+            "en": [
+              "art of the masses"
+            ],
+            "de": [
+              "Massenkunst"
+            ]
+          }
         }
       ]
     },
@@ -4873,6 +4960,29 @@ window.CONCEPTOS_TEORIA = {
               "Statusumkehr"
             ]
           }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo"
+          ],
+          "def": {
+            "es": "La inversión que más llama la atención en el desfile, según Rector: entre el participante, que suele ser de los morros, y el personaje noble o regio al que da vida durante unas horas.",
+            "en": "The most striking inversion in the parade, according to Rector: between the participant, who is usually from the hillside slums, and the noble or royal character he brings to life for a few hours.",
+            "de": "Die auffälligste Umkehrung im Umzug nach Rector: zwischen dem Teilnehmer, der meist aus den Morros stammt, und der adligen oder königlichen Figur, die er für ein paar Stunden verkörpert."
+          },
+          "texto": {
+            "es": [
+              "inversión"
+            ],
+            "en": [
+              "inversion"
+            ],
+            "de": [
+              "Umkehrung"
+            ]
+          }
         }
       ]
     },
@@ -5044,6 +5154,29 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "Vermittlung",
               "Darauf achten, wer dazwischensteht."
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#sueno",
+          "secciones": [
+            "sueno"
+          ],
+          "def": {
+            "es": "En el samba del Círio de Nazaré, el peregrino media entre lo espiritual y lo profano. Pero entre la santa y el peregrino está el clero, y Rector lee la procesión como un disfraz bajo el que se reprime al pueblo.",
+            "en": "In the Círio de Nazaré samba, the pilgrim mediates between the spiritual and the profane. But between the saint and the pilgrim stands the clergy, and Rector reads the procession as a disguise under which the people are repressed.",
+            "de": "Im Samba über den Círio de Nazaré vermittelt der Pilger zwischen Geistlichem und Profanem. Doch zwischen der Heiligen und dem Pilger steht der Klerus, und Rector liest die Prozession als Verkleidung, unter der das Volk unterdrückt wird."
+          },
+          "texto": {
+            "es": [
+              "mediador"
+            ],
+            "en": [
+              "mediator"
+            ],
+            "de": [
+              "Vermittler"
             ]
           }
         }
@@ -5279,6 +5412,29 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "Karnevalskönig",
               "Dem König bis zum Ende folgen."
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#momo",
+          "secciones": [
+            "momo"
+          ],
+          "def": {
+            "es": "El Rei Momo, que no destaca por su agilidad sino por su peso: un rey bufón, amo y esclavo, viejo y niño. Rector lo opone al Cidadão Samba, el título del mejor sambista, y recuerda el decreto que en 1936 depuso al rey.",
+            "en": "Rei Momo, who stands out not for agility but for weight: a buffoon king, master and slave, old man and child. Rector contrasts him with the Cidadão Samba, the title of the best sambista, and recalls the decree that deposed the king in 1936.",
+            "de": "Rei Momo, der nicht durch Gewandtheit, sondern durch Gewicht auffällt: ein Narrenkönig, Herr und Sklave, Greis und Kind. Rector stellt ihn dem Cidadão Samba gegenüber, dem Titel des besten Sambistas, und erinnert an das Dekret, das 1936 den König absetzte."
+          },
+          "texto": {
+            "es": [
+              "rey del carnaval"
+            ],
+            "en": [
+              "king of carnival"
+            ],
+            "de": [
+              "König des Karnevals"
             ]
           }
         }
@@ -6027,6 +6183,666 @@ window.CONCEPTOS_TEORIA = {
       ]
     },
     {
+      "id": "codigo-del-carnaval",
+      "etiqueta": {
+        "es": "Código del carnaval",
+        "en": "Code of carnival",
+        "de": "Code des Karnevals"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#codigos",
+          "secciones": [
+            "codigos",
+            "postura"
+          ],
+          "def": {
+            "es": "Para Rector, el carnaval es un fenómeno de comunicación hecho de cuatro códigos que se combinan en el desfile: el musical, el verbal, el gestual y el de los objetos. Explicar su sentido es interpretarlos.",
+            "en": "For Rector, carnival is a phenomenon of communication made of four codes combined in the parade: the musical, the verbal, the gestural and that of the objects. Explaining its meaning means interpreting them.",
+            "de": "Für Rector ist der Karneval ein Kommunikationsphänomen aus vier Codes, die sich im Umzug verbinden: dem musikalischen, dem verbalen, dem gestischen und dem der Objekte. Seinen Sinn erklären heißt, sie zu deuten."
+          },
+          "texto": {
+            "es": [
+              "códigos",
+              "Leer los cuatro códigos a la vez."
+            ],
+            "en": [
+              "codes",
+              "Read the four codes at once."
+            ],
+            "de": [
+              "Codes",
+              "Die vier Codes zugleich lesen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dionisiaco-y-apolineo",
+      "etiqueta": {
+        "es": "Dionisíaco y apolíneo",
+        "en": "Dionysian and Apollonian",
+        "de": "Dionysisch und apollinisch"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#momo",
+          "secciones": [
+            "momo"
+          ],
+          "def": {
+            "es": "Las dos versiones del carnaval que Rector toma de Mário Pontes: la dionisíaca, de libertad total en el disfraz, el baile y el habla, y la apolínea, la del espectáculo preparado por asociaciones. Sobreviven entrelazadas.",
+            "en": "The two versions of carnival Rector takes from Mário Pontes: the Dionysian one, of total freedom in costume, dance and speech, and the Apollonian one, the show prepared by associations. They survive intertwined.",
+            "de": "Die beiden Fassungen des Karnevals, die Rector von Mário Pontes übernimmt: die dionysische, der völligen Freiheit in Verkleidung, Tanz und Rede, und die apollinische, die von Vereinen vorbereitete Schau. Sie bestehen verflochten fort."
+          },
+          "texto": {
+            "es": [
+              "dionisíaca"
+            ],
+            "en": [
+              "Dionysian"
+            ],
+            "de": [
+              "dionysische"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "catarsis",
+      "etiqueta": {
+        "es": "Catarsis",
+        "en": "Catharsis",
+        "de": "Katharsis"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#momo",
+          "secciones": [
+            "momo"
+          ],
+          "def": {
+            "es": "La necesidad, común a ricos y pobres, de soltar los instintos y aliviar las frustraciones de la vida diaria. Lleva al folião a un equilibrio social simbólico: el paso de lo prohibido a lo permitido.",
+            "en": "The need, shared by rich and poor, to release one’s instincts and relieve the frustrations of daily life. It brings the folião to a symbolic social balance: the passage from what is forbidden to what is permitted.",
+            "de": "Das Bedürfnis von Reichen und Armen, die Triebe freizulassen und die Frustrationen des Alltags zu lindern. Es führt den Folião zu einem symbolischen sozialen Gleichgewicht: dem Übergang vom Verbotenen zum Erlaubten."
+          },
+          "texto": {
+            "es": [
+              "catarsis"
+            ],
+            "en": [
+              "catharsis"
+            ],
+            "de": [
+              "Katharsis"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "escola-de-samba",
+      "etiqueta": {
+        "es": "Escola de samba",
+        "en": "Samba school",
+        "de": "Sambaschule"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#escola",
+          "secciones": [
+            "escola"
+          ],
+          "def": {
+            "es": "Un grupo de personas que usan la música y el baile para contar una historia. Rector ve en la palabra escola el síntoma de un cambio ideológico: el abandono de las raíces negras de los cordões por significados más integrados en la sociedad blanca.",
+            "en": "A group of people who use music and dance to tell a story. Rector sees the word escola as the symptom of an ideological shift: leaving behind the black roots of the cordões for meanings more integrated into white society.",
+            "de": "Eine Gruppe von Menschen, die mit Musik und Tanz eine Geschichte erzählen. Rector sieht im Wort escola das Symptom eines ideologischen Wandels: die Abkehr von den schwarzen Wurzeln der Cordões zugunsten von Bedeutungen, die stärker in die weiße Gesellschaft eingebunden sind."
+          },
+          "texto": {
+            "es": [
+              "escuela de samba"
+            ],
+            "en": [
+              "samba school"
+            ],
+            "de": [
+              "Sambaschule"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "folclore-urbano",
+      "etiqueta": {
+        "es": "Folclore urbano",
+        "en": "Urban folklore",
+        "de": "Urbane Folklore"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#escola",
+          "secciones": [
+            "escola"
+          ],
+          "def": {
+            "es": "La condición original de la escuela de samba: una creación de la gente humilde de los morros, preparada y sostenida por la comunidad, con raíces en procesiones religiosas como la de las taieiras.",
+            "en": "The original condition of the samba school: a creation of the humble people of the hillside slums, prepared and sustained by the community, with roots in religious processions such as that of the taieiras.",
+            "de": "Der ursprüngliche Zustand der Sambaschule: eine Schöpfung der einfachen Leute aus den Morros, von der Gemeinschaft vorbereitet und getragen, mit Wurzeln in religiösen Prozessionen wie der der Taieiras."
+          },
+          "texto": {
+            "es": [
+              "folclore urbano"
+            ],
+            "en": [
+              "urban folklore"
+            ],
+            "de": [
+              "städtischen Folklore"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producto-cultural",
+      "etiqueta": {
+        "es": "Producto cultural",
+        "en": "Cultural product",
+        "de": "Kulturprodukt"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#espectaculo",
+          "secciones": [
+            "espectaculo",
+            "postura"
+          ],
+          "def": {
+            "es": "La escuela de samba de hoy como producto de la industria cultural: un entretenimiento que la clase media urbana y la burguesía disfrutan como bien de consumo, mientras el antiguo participante se vuelve un extraño en su propio entorno.",
+            "en": "Today’s samba school as a product of the cultural industry: entertainment that the urban middle class and the bourgeoisie enjoy as a consumer good, while the former participant becomes a stranger in his own surroundings.",
+            "de": "Die heutige Sambaschule als Produkt der Kulturindustrie: eine Unterhaltung, die städtische Mittelschicht und Bürgertum als Konsumgut genießen, während der frühere Teilnehmer in seiner eigenen Umgebung fremd wird."
+          },
+          "texto": {
+            "es": [
+              "producto de la industria cultural",
+              "Seguir el dinero."
+            ],
+            "en": [
+              "product of the cultural industry",
+              "Follow the money."
+            ],
+            "de": [
+              "Produkt der Kulturindustrie",
+              "Dem Geld folgen."
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos"
+          ],
+          "def": {
+            "es": "Tras el petróleo, el carnaval es la segunda fuente de valor de Trinidad: un recurso cultural que gobierno, empresas y estudiosos quieren entender, difundir, explotar y vender.",
+            "en": "After oil, carnival is Trinidad’s second source of value: a cultural resource that government, businesses and scholars want to understand, broadcast, exploit and sell.",
+            "de": "Nach dem Erdöl ist der Karneval Trinidads zweite Wertquelle: eine kulturelle Ressource, die Regierung, Unternehmen und Wissenschaft verstehen, verbreiten, ausbeuten und verkaufen wollen."
+          },
+          "texto": {
+            "es": [
+              "«producto cultural»"
+            ],
+            "en": [
+              "“cultural product”"
+            ],
+            "de": [
+              "„Kulturprodukt“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "competencia-y-jerarquia",
+      "etiqueta": {
+        "es": "Competencia y jerarquía",
+        "en": "Competition and hierarchy",
+        "de": "Wettbewerb und Hierarchie"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#espectaculo",
+          "secciones": [
+            "espectaculo"
+          ],
+          "def": {
+            "es": "El motor del desfile: un jurado puntúa a cada escuela y las reparte en grupos por los que suben y bajan. Para Rector, la victoria es de la comunidad, pero el jurado impone el lujo y aparta a los pobres y a los artesanos.",
+            "en": "The driving force of the parade: a jury scores each school and sorts them into groups they move up and down. For Rector, victory belongs to the community, but the jury imposes luxury and pushes aside the poor and the craftsmen.",
+            "de": "Der Motor des Umzugs: Eine Jury bewertet jede Schule und teilt sie in Gruppen ein, zwischen denen sie auf- und absteigen. Für Rector gehört der Sieg der Gemeinschaft, doch die Jury erzwingt Luxus und verdrängt die Armen und die Handwerker."
+          },
+          "texto": {
+            "es": [
+              "competencia"
+            ],
+            "en": [
+              "competition"
+            ],
+            "de": [
+              "Wettbewerb"
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#jerarquia",
+          "secciones": [
+            "jerarquia"
+          ],
+          "def": {
+            "es": "A diferencia de la democracia popular de Bajtín, el carnaval de Trinidad es ferozmente competitivo y jerárquico: concursos, jueces, tribunas y rankings obsesivos.",
+            "en": "Unlike Bakhtin’s popular democracy, Trinidad Carnival is fiercely competitive and hierarchical: competitions, judges, stands and obsessive rankings.",
+            "de": "Anders als Bachtins Volksdemokratie ist der Karneval von Trinidad erbittert wettbewerbsorientiert und hierarchisch: Wettbewerbe, Juroren, Tribünen und obsessive Ranglisten."
+          },
+          "texto": {
+            "es": [
+              "competitivo y jerárquico"
+            ],
+            "en": [
+              "competitive and hierarchical"
+            ],
+            "de": [
+              "wettbewerbsorientiert und hierarchisch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "samba-enredo",
+      "etiqueta": {
+        "es": "Samba-enredo",
+        "en": "Samba-enredo",
+        "de": "Samba-enredo"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#enredo",
+          "secciones": [
+            "enredo"
+          ],
+          "def": {
+            "es": "La canción que narra el tema de cada escuela. Con Muniz Sodré, Rector ve en el samba un instrumento de afirmación étnica negra que solo en las escuelas alcanzó su mayor eficacia como herramienta de comunicación.",
+            "en": "The song that tells each school’s theme. With Muniz Sodré, Rector sees samba as an instrument of black ethnic affirmation that reached its greatest effectiveness as a tool of communication only in the schools.",
+            "de": "Das Lied, das das Thema jeder Schule erzählt. Mit Muniz Sodré sieht Rector im Samba ein Mittel schwarzer ethnischer Selbstbehauptung, das erst in den Schulen seine größte Wirkung als Kommunikationsmittel erreichte."
+          },
+          "texto": {
+            "es": [
+              "samba-enredo"
+            ],
+            "en": [
+              "samba-enredo"
+            ],
+            "de": [
+              "Samba-enredo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tema-nacional",
+      "etiqueta": {
+        "es": "Tema nacional",
+        "en": "National theme",
+        "de": "Nationales Thema"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#enredo",
+          "secciones": [
+            "enredo",
+            "postura"
+          ],
+          "def": {
+            "es": "El reglamento obliga a las escuelas a un tema nacional, al que dan un tratamiento épico. Rector cuenta cómo Salgueiro entendió que «nacional» no significa «brasileño» y llevó a la avenida a Debret, Zumbi y Aleijadinho.",
+            "en": "The regulations require a national theme, which the schools treat in epic fashion. Rector tells how Salgueiro understood that “national” does not mean “Brazilian” and brought Debret, Zumbi and Aleijadinho to the avenue.",
+            "de": "Das Reglement schreibt den Schulen ein nationales Thema vor, das sie episch behandeln. Rector erzählt, wie Salgueiro verstand, dass „national“ nicht „brasilianisch“ heißt, und Debret, Zumbi und Aleijadinho auf die Avenida brachte."
+          },
+          "texto": {
+            "es": [
+              "tema nacional",
+              "Preguntar quién elige el tema."
+            ],
+            "en": [
+              "national theme",
+              "Ask who chooses the theme."
+            ],
+            "de": [
+              "nationales Thema",
+              "Fragen, wer das Thema wählt."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "campo-semantico",
+      "etiqueta": {
+        "es": "Campo semántico",
+        "en": "Semantic field",
+        "de": "Semantisches Feld"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#palabras",
+          "secciones": [
+            "palabras"
+          ],
+          "def": {
+            "es": "El método de Pottier que Rector aplica a 28 canciones de carnaval compuestas entre 1931 y 1962: cada campo se agrupa en torno a una palabra clave, y sus rasgos mínimos se reúnen en conjuntos cada vez más amplios.",
+            "en": "Pottier’s method, which Rector applies to 28 carnival songs composed between 1931 and 1962: each field groups around a key word, and its minimal features gather into ever wider sets.",
+            "de": "Die Methode Pottiers, die Rector auf 28 zwischen 1931 und 1962 komponierte Karnevalslieder anwendet: Jedes Feld gruppiert sich um ein Schlüsselwort, und seine minimalen Merkmale fügen sich zu immer weiteren Mengen."
+          },
+          "texto": {
+            "es": [
+              "campo semántico"
+            ],
+            "en": [
+              "semantic field"
+            ],
+            "de": [
+              "semantische Feld"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "archisemema",
+      "etiqueta": {
+        "es": "Archisemema",
+        "en": "Archisememe",
+        "de": "Archisemem"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#palabras",
+          "secciones": [
+            "palabras"
+          ],
+          "def": {
+            "es": "El elemento común a varios significados, al que llega el análisis de un campo semántico cuando reúne sus rasgos mínimos en el conjunto más amplio.",
+            "en": "The element common to several meanings, which the analysis of a semantic field reaches when it gathers its minimal features into the widest set.",
+            "de": "Das mehreren Bedeutungen gemeinsame Element, zu dem die Analyse eines semantischen Feldes gelangt, wenn sie seine minimalen Merkmale in der weitesten Menge zusammenfasst."
+          },
+          "texto": {
+            "es": [
+              "archisemema"
+            ],
+            "en": [
+              "archisememe"
+            ],
+            "de": [
+              "Archisemem"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "compensacion-simbolica",
+      "etiqueta": {
+        "es": "Compensación simbólica",
+        "en": "Symbolic compensation",
+        "de": "Symbolischer Ausgleich"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#palabras",
+          "secciones": [
+            "palabras"
+          ],
+          "def": {
+            "es": "Con José Sávio Leopoldi, Rector llama carnavalesca a toda situación que rompe el orden social: la frustración de una posición inferior en el mundo social se compensa con la posición privilegiada en el mundo del samba.",
+            "en": "With José Sávio Leopoldi, Rector calls carnivalesque every situation that breaks the social order: the frustration of an inferior position in the social world is compensated for by the privileged position in the samba world.",
+            "de": "Mit José Sávio Leopoldi nennt Rector jede Situation karnevalesk, die die soziale Ordnung durchbricht: Die Frustration einer niederen Stellung in der sozialen Welt wird durch die privilegierte Stellung in der Welt des Samba ausgeglichen."
+          },
+          "texto": {
+            "es": [
+              "compensa simbólicamente"
+            ],
+            "en": [
+              "compensated for symbolically"
+            ],
+            "de": [
+              "symbolisch ausgeglichen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "enunciado-y-enunciacion",
+      "etiqueta": {
+        "es": "Enunciado y enunciación",
+        "en": "Enunciated and enunciation",
+        "de": "Aussage und Äußerung"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#sueno",
+          "secciones": [
+            "sueno"
+          ],
+          "def": {
+            "es": "Dos planos que Rector distingue en las letras: el enunciado es el disfraz, lo que se dice; detrás de él se reprime un contenido prohibido, la enunciación.",
+            "en": "Two levels Rector distinguishes in the lyrics: the enunciated is the disguise, what is said; behind it a forbidden content, the enunciation, is repressed.",
+            "de": "Zwei Ebenen, die Rector in den Liedtexten unterscheidet: Die Aussage ist die Verkleidung, das Gesagte; dahinter wird ein verbotener Inhalt unterdrückt, die Äußerung."
+          },
+          "texto": {
+            "es": [
+              "enunciado"
+            ],
+            "en": [
+              "enunciated"
+            ],
+            "de": [
+              "Ausgesagte"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lo-simbolico",
+      "etiqueta": {
+        "es": "Lo simbólico",
+        "en": "The symbolic",
+        "de": "Das Symbolische"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#sueno",
+          "secciones": [
+            "sueno"
+          ],
+          "def": {
+            "es": "El punto hacia el que convergen los sambas-enredo que Rector analiza: detrás de reyes, tesoros y pájaros de la suerte asoma el deseo de ascenso social. En 1980 la tendencia se confirma: sol, luz, sueño, fantasía, infancia.",
+            "en": "The point towards which the sambas-enredo Rector analyses converge: behind kings, treasures and lucky birds lies the wish for social advancement. In 1980 the trend is confirmed: sun, light, dream, fantasy, childhood.",
+            "de": "Der Punkt, auf den die von Rector analysierten Sambas-enredo zulaufen: Hinter Königen, Schätzen und Glücksvögeln zeigt sich der Wunsch nach sozialem Aufstieg. 1980 bestätigt sich der Trend: Sonne, Licht, Traum, Fantasie, Kindheit."
+          },
+          "texto": {
+            "es": [
+              "lo simbólico"
+            ],
+            "en": [
+              "the symbolic"
+            ],
+            "de": [
+              "das Symbolische"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lenguaje-gestual",
+      "etiqueta": {
+        "es": "Lenguaje gestual",
+        "en": "Gestural language",
+        "de": "Gestensprache"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo",
+            "postura"
+          ],
+          "def": {
+            "es": "Un sistema adquirido, convencionalizado por la cultura. Rector transcribe los movimientos del desfile en símbolos y los lee como frases de una gramática con tres leyes: repetición, contraste y reacción en cadena.",
+            "en": "An acquired system, conventionalised by culture. Rector transcribes the parade’s movements into symbols and reads them as sentences of a grammar with three laws: repetition, contrast and chain reaction.",
+            "de": "Ein erworbenes, von der Kultur konventionalisiertes System. Rector überträgt die Bewegungen des Umzugs in Symbole und liest sie als Sätze einer Grammatik mit drei Gesetzen: Wiederholung, Kontrast und Kettenreaktion."
+          },
+          "texto": {
+            "es": [
+              "lenguaje gestual",
+              "Mirar los pies."
+            ],
+            "en": [
+              "gestural language",
+              "Look at the feet."
+            ],
+            "de": [
+              "Gestensprache",
+              "Auf die Füße schauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tres-equilibrios",
+      "etiqueta": {
+        "es": "Tres equilibrios",
+        "en": "Three equilibria",
+        "de": "Drei Gleichgewichte"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo"
+          ],
+          "def": {
+            "es": "La comparación de tres participantes con figuras geométricas: el passista, un cubo en equilibrio estable; el ritmista, un cono en equilibrio inestable; la porta-bandeira, un círculo en equilibrio neutro. Juntos transmiten armonía.",
+            "en": "The comparison of three participants with geometric figures: the passista, a cube in stable equilibrium; the ritmista, a cone in unstable equilibrium; the porta-bandeira, a circle in neutral equilibrium. Together they convey harmony.",
+            "de": "Der Vergleich dreier Teilnehmer mit geometrischen Figuren: der Passista ein Würfel im stabilen Gleichgewicht, der Ritmista ein Kegel im labilen, die Porta-bandeira ein Kreis im indifferenten. Zusammen vermitteln sie Harmonie."
+          },
+          "texto": {
+            "es": [
+              "equilibrio"
+            ],
+            "en": [
+              "equilibrium"
+            ],
+            "de": [
+              "Gleichgewicht"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "objeto-carnavalesco",
+      "etiqueta": {
+        "es": "Objeto carnavalesco",
+        "en": "Carnival object",
+        "de": "Karnevalsobjekt"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo"
+          ],
+          "def": {
+            "es": "Carros, adornos y trajes, el cuarto código. Hechos para durar lo que dura el desfile, pierden su uso ordinario y se vuelven transparentes: su sentido es la inversión de los valores de la cultura brasileña. El espejo es el más rico.",
+            "en": "Floats, hand props and costumes, the fourth code. Made to last as long as the parade, they lose their ordinary use and become transparent: their meaning is the reversal of the values of Brazilian culture. The mirror is the richest.",
+            "de": "Wagen, Handrequisiten und Kostüme, der vierte Code. Für die Dauer des Umzugs gemacht, verlieren sie ihren gewöhnlichen Gebrauch und werden durchsichtig: Ihr Sinn ist die Umkehrung der Werte der brasilianischen Kultur. Der Spiegel ist das reichste."
+          },
+          "texto": {
+            "es": [
+              "objetos"
+            ],
+            "en": [
+              "Objects"
+            ],
+            "de": [
+              "Objekte"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasia",
+      "etiqueta": {
+        "es": "Fantasia",
+        "en": "Fantasia",
+        "de": "Fantasia"
+      },
+      "teorias": [
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#cuerpo",
+          "secciones": [
+            "cuerpo",
+            "postura"
+          ],
+          "def": {
+            "es": "En portugués, a la vez disfraz y ensueño. Para Rector, el traje intercambia lo que uno es y lo que quisiera ser: el participante, en general pobre, negro o mulato, representa a un noble, un rey o una figura mitológica.",
+            "en": "In Portuguese, both costume and daydream. For Rector, the costume exchanges what one is and what one would like to be: the participant, usually poor, black or mulatto, plays a noble, a king or a mythological figure.",
+            "de": "Im Portugiesischen zugleich Kostüm und Tagtraum. Für Rector tauscht das Kostüm, was man ist, und was man sein möchte: Der meist arme, schwarze oder mulattische Teilnehmer stellt einen Adligen, einen König oder eine mythologische Gestalt dar."
+          },
+          "texto": {
+            "es": [
+              "fantasia",
+              "Mirar quién se disfraza de qué."
+            ],
+            "en": [
+              "fantasia",
+              "Look at who dresses up as what."
+            ],
+            "de": [
+              "Fantasia",
+              "Darauf achten, wer sich als was verkleidet."
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "democracia-ilusoria",
       "etiqueta": {
         "es": "Ilusión de democracia",
@@ -6161,39 +6977,6 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "dem Erlaubten, dem Verübten und dem Wiederhergestellten",
               "Dem „frei und Ungebundenen“ misstrauen."
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "producto-cultural",
-      "etiqueta": {
-        "es": "Producto cultural",
-        "en": "Cultural product",
-        "de": "Kulturprodukt"
-      },
-      "teorias": [
-        {
-          "teoria": "schechner",
-          "href": "theory-schechner.html#polos",
-          "secciones": [
-            "polos"
-          ],
-          "def": {
-            "es": "Tras el petróleo, el carnaval es la segunda fuente de valor de Trinidad: un recurso cultural que gobierno, empresas y estudiosos quieren entender, difundir, explotar y vender.",
-            "en": "After oil, carnival is Trinidad’s second source of value: a cultural resource that government, businesses and scholars want to understand, broadcast, exploit and sell.",
-            "de": "Nach dem Erdöl ist der Karneval Trinidads zweite Wertquelle: eine kulturelle Ressource, die Regierung, Unternehmen und Wissenschaft verstehen, verbreiten, ausbeuten und verkaufen wollen."
-          },
-          "texto": {
-            "es": [
-              "«producto cultural»"
-            ],
-            "en": [
-              "“cultural product”"
-            ],
-            "de": [
-              "„Kulturprodukt“"
             ]
           }
         }
@@ -6363,39 +7146,6 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "interkulturell",
               "Die Unterschiede als Herz des Festes begreifen."
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "competencia-y-jerarquia",
-      "etiqueta": {
-        "es": "Competencia y jerarquía",
-        "en": "Competition and hierarchy",
-        "de": "Wettbewerb und Hierarchie"
-      },
-      "teorias": [
-        {
-          "teoria": "schechner",
-          "href": "theory-schechner.html#jerarquia",
-          "secciones": [
-            "jerarquia"
-          ],
-          "def": {
-            "es": "A diferencia de la democracia popular de Bajtín, el carnaval de Trinidad es ferozmente competitivo y jerárquico: concursos, jueces, tribunas y rankings obsesivos.",
-            "en": "Unlike Bakhtin’s popular democracy, Trinidad Carnival is fiercely competitive and hierarchical: competitions, judges, stands and obsessive rankings.",
-            "de": "Anders als Bachtins Volksdemokratie ist der Karneval von Trinidad erbittert wettbewerbsorientiert und hierarchisch: Wettbewerbe, Juroren, Tribünen und obsessive Ranglisten."
-          },
-          "texto": {
-            "es": [
-              "competitivo y jerárquico"
-            ],
-            "en": [
-              "competitive and hierarchical"
-            ],
-            "de": [
-              "wettbewerbsorientiert und hierarchisch"
             ]
           }
         }
@@ -7562,6 +8312,120 @@ window.CONCEPTOS_TEORIA = {
       "a": "cultura-comica-popular",
       "tipo": "cuestiona",
       "teoria": "kinser"
+    },
+    {
+      "de": "dionisiaco-y-apolineo",
+      "a": "catarsis",
+      "tipo": "produce",
+      "teoria": "rector"
+    },
+    {
+      "de": "catarsis",
+      "a": "compensacion-simbolica",
+      "tipo": "produce",
+      "teoria": "rector"
+    },
+    {
+      "de": "escola-de-samba",
+      "a": "folclore-urbano",
+      "tipo": "encarna",
+      "teoria": "rector"
+    },
+    {
+      "de": "folclore-urbano",
+      "a": "carnaval-de-masas",
+      "tipo": "precede",
+      "teoria": "rector"
+    },
+    {
+      "de": "producto-cultural",
+      "a": "carnaval-de-masas",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "competencia-y-jerarquia",
+      "a": "folclore-urbano",
+      "tipo": "limita",
+      "teoria": "rector"
+    },
+    {
+      "de": "samba-enredo",
+      "a": "escola-de-samba",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "tema-nacional",
+      "a": "samba-enredo",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "campo-semantico",
+      "a": "codigo-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "archisemema",
+      "a": "campo-semantico",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "enunciado-y-enunciacion",
+      "a": "lo-simbolico",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "lo-simbolico",
+      "a": "samba-enredo",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "lenguaje-gestual",
+      "a": "codigo-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "tres-equilibrios",
+      "a": "lenguaje-gestual",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "objeto-carnavalesco",
+      "a": "codigo-del-carnaval",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "mascara",
+      "a": "fantasia",
+      "tipo": "precede",
+      "teoria": "rector"
+    },
+    {
+      "de": "fantasia",
+      "a": "objeto-carnavalesco",
+      "tipo": "parte-de",
+      "teoria": "rector"
+    },
+    {
+      "de": "fantasia",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "rector"
+    },
+    {
+      "de": "fantasia",
+      "a": "inversion-de-estatus",
+      "tipo": "produce",
+      "teoria": "rector"
     },
     {
       "de": "democracia-ilusoria",

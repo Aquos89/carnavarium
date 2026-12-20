@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    rector: {
+      href: "theory-rector.html",
+      img: "images/thumbs/rector-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval como código según Rector", "Carnival as code according to Rector", "Der Karneval als Code nach Rector"),
+      deck: T("Música, palabras, gestos y objetos: Monica Rector lee el desfile de las escuelas de samba de Río como un mensaje hecho de cuatro códigos.", "Music, words, gestures and objects: Monica Rector reads the parade of Rio’s samba schools as a message made of four codes.", "Musik, Wörter, Gesten und Objekte: Monica Rector liest den Umzug der Sambaschulen von Rio als Botschaft aus vier Codes.")
+    },
     ivanov: {
       href: "theory-ivanov.html",
       img: "images/thumbs/ivanov-card.webp",
@@ -3079,7 +3087,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3113,7 +3121,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",

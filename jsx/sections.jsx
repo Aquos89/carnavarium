@@ -941,6 +941,8 @@ function Research() {
     macta: { href: FEATURES.macta.href, img: FEATURES.macta.img, year: "2022", k: T("Ensayo", "Essay", "Essay"), title: FEATURES.macta.title, deck: FEATURES.macta.deck },
     garabato: { href: FEATURES.garabato.href, img: FEATURES.garabato.img, year: "2022", k: T("Ensayo", "Essay", "Essay"), title: FEATURES.garabato.title, deck: FEATURES.garabato.deck },
     barranquilla: { href: FEATURES.barranquilla.href, img: FEATURES.barranquilla.img, year: "2020", k: T("Artículo", "Article", "Artikel"), title: FEATURES.barranquilla.title, deck: FEATURES.barranquilla.deck },
+    rector: { href: "theory-rector.html", img: "images/thumbs/rector-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval como código según Rector", "Carnival as code according to Rector", "Der Karneval als Code nach Rector"),
+      deck: T("Música, palabras, gestos y objetos: Monica Rector lee el desfile de las escuelas de samba de Río como un mensaje hecho de cuatro códigos.", "Music, words, gestures and objects: Monica Rector reads the parade of Rio’s samba schools as a message made of four codes.", "Musik, Wörter, Gesten und Objekte: Monica Rector liest den Umzug der Sambaschulen von Rio als Botschaft aus vier Codes.") },
     ivanov: { href: "theory-ivanov.html", img: "images/thumbs/ivanov-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval de los opuestos según Ivanov", "Carnival of opposites according to Ivanov", "Der Karneval der Gegensätze nach Iwanow"),
       deck: T("Para Viacheslav Ivanov el carnaval invierte o une los pares opuestos: arriba y abajo, hombre y mujer, gemelos, el rey de un día.", "For Viacheslav Ivanov carnival inverts or unites paired opposites: high and low, man and woman, twins, the king for a day.", "Für Viacheslav Iwanow kehrt der Karneval Gegensatzpaare um oder vereint sie: oben und unten, Mann und Frau, Zwillinge, der König für einen Tag.") },
     eco: { href: "theory-eco.html", img: "images/thumbs/eco-card.webp", year: "2026", k: T("Teoría", "Theory", "Theorie"), title: T("El carnaval autorizado según Eco", "Authorised carnival according to Eco", "Der erlaubte Karneval nach Eco"),
@@ -959,7 +961,7 @@ function Research() {
       deck: T("La segunda vida del pueblo, el mundo al revés y el realismo grotesco.", "The people’s second life, the world upside down and grotesque realism.", "Das zweite Leben des Volkes, die verkehrte Welt und der groteske Realismus.") },
     calypso: { href: FEATURES.calypso.href, img: FEATURES.calypso.img, year: "2021", k: T("Especial", "Special", "Spezial"), title: T("La ruta del calipso", "The calypso route", "Die Route des Calypso"), deck: FEATURES.calypso.deck },
   };
-  const THEO = ["ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  const THEO = ["rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   const LINES = [
     { key: "music", title: T("Música y sonido", "Music and sound", "Musik und Klang"),
       desc: T("Qué suena en el carnaval, quién lo decide y qué dice esa música de quienes la celebran.", "What sounds at carnival, who decides it and what that music says about those who celebrate it.", "Was im Karneval erklingt, wer darüber entscheidet und was diese Musik über die Feiernden sagt."),
@@ -974,7 +976,7 @@ function Research() {
   const [openL, setOpenL] = useState({ music: true });
   const toggleL = k => setOpenL(o => (o[k] ? {} : { [k]: true }));
   const FIG = {
-    tgraph: () => { const CT = window.CONCEPTOS_TEORIA, THC = ["#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+    tgraph: () => { const CT = window.CONCEPTOS_TEORIA, THC = ["#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return { href: "grafo-teorias.html", st: "on", t: T("Grafo de conceptos", "Concept graph", "Begriffsgraph"),
       cap: CT ? T(CT.conceptos.length + " conceptos · " + CT.relaciones.length + " relaciones · " + CT.teorias.length + " teorías", CT.conceptos.length + " concepts · " + CT.relaciones.length + " relations · " + CT.teorias.length + " theories", CT.conceptos.length + " Begriffe · " + CT.relaciones.length + " Relationen · " + CT.teorias.length + " Theorien")
         : T(THEO.length + " teorías · conceptos compartidos", THEO.length + " theories · shared concepts", THEO.length + " Theorien · gemeinsame Begriffe"),
