@@ -147,6 +147,24 @@ window.CONCEPTOS_TEORIA = {
       "color": "#a3243b"
     },
     {
+      "id": "reyes",
+      "href": "theory-reyes.html",
+      "titulo": {
+        "es": "El carnaval como tiempo anómico según Reyes",
+        "en": "Carnival as anomic time according to Reyes",
+        "de": "Der Karneval als anomische Zeit nach Reyes"
+      },
+      "autor": {
+        "es": "Reyes",
+        "en": "Reyes",
+        "de": "Reyes"
+      },
+      "nombre": "Víctor Reyes Morris",
+      "obra": "Tiempo anómico: el carnaval de Barranquilla",
+      "anio": 2011,
+      "color": "#2d4a9a"
+    },
+    {
       "id": "schechner",
       "href": "theory-schechner.html",
       "titulo": {
@@ -628,6 +646,33 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Lizenz"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula",
+            "postura"
+          ],
+          "def": {
+            "es": "Para Reyes, el permiso de corto tiempo que funciona como válvula de escape, en el sentido de Dahrendorf, para las tensiones de la vida moderna. En Barranquilla viene de la licencia dada a las personas esclavizadas en la Colonia.",
+            "en": "For Reyes, the short-term permission that works as a safety valve, in Dahrendorf’s sense, for the tensions of modern life. In Barranquilla it comes from the licence given to enslaved people in colonial times.",
+            "de": "Für Reyes die kurzfristige Erlaubnis, die im Sinne Dahrendorfs als Ventil für die Spannungen des modernen Lebens wirkt. In Barranquilla geht sie auf die Lizenz zurück, die Versklavten in der Kolonialzeit gewährt wurde."
+          },
+          "texto": {
+            "es": [
+              "válvula de escape",
+              "Recordar de dónde viene la licencia."
+            ],
+            "en": [
+              "safety valve",
+              "Remember where the licence comes from."
+            ],
+            "de": [
+              "Ventil",
+              "Daran denken, woher die Lizenz kommt."
             ]
           }
         },
@@ -1161,6 +1206,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "kehrt der Traum die Wirklichkeit um"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#transgresion",
+          "secciones": [
+            "transgresion"
+          ],
+          "def": {
+            "es": "Con Ignacio Abello, Reyes describe el carnaval como el mundo al revés, pero como una subversión controlada en el espacio y en el tiempo: la inversión forma parte del tiempo anómico y termina con él.",
+            "en": "With Ignacio Abello, Reyes describes carnival as the world upside down, but as a subversion controlled in space and time: the inversion is part of anomic time and ends with it.",
+            "de": "Mit Ignacio Abello beschreibt Reyes den Karneval als verkehrte Welt, aber als eine in Raum und Zeit kontrollierte Umwälzung: Die Umkehrung gehört zur anomischen Zeit und endet mit ihr."
+          },
+          "texto": {
+            "es": [
+              "mundo al revés"
+            ],
+            "en": [
+              "world upside down"
+            ],
+            "de": [
+              "verkehrte Welt"
             ]
           }
         },
@@ -1865,6 +1933,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "Hierarchien und Verbote fielen"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula"
+          ],
+          "def": {
+            "es": "La desjerarquización, uno de los cinco indicadores con los que Reyes justifica llamar al carnaval tiempo anómico: se confunden las reglas de jerarquía y se caricaturiza a los personajes destacados de la ciudad y del país.",
+            "en": "De-hierarchisation, one of the five indicators by which Reyes justifies calling carnival anomic time: the rules of hierarchy are confused and the prominent figures of the city and the country are caricatured.",
+            "de": "Die Enthierarchisierung, einer der fünf Indikatoren, mit denen Reyes begründet, den Karneval anomische Zeit zu nennen: Die Regeln der Hierarchie geraten durcheinander, und bekannte Gestalten aus Stadt und Land werden karikiert."
+          },
+          "texto": {
+            "es": [
+              "desjerarquización"
+            ],
+            "en": [
+              "de-hierarchisation"
+            ],
+            "de": [
+              "Enthierarchisierung"
             ]
           }
         },
@@ -2590,6 +2681,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "moderne Saturnalie"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#origenes",
+          "secciones": [
+            "origenes"
+          ],
+          "def": {
+            "es": "La fiesta romana de diciembre que Reyes señala como antecedente: se suspendía el trabajo, esclavos y dueños cambiaban sus papeles y se elegía un rey de pocos días. El carnaval de Barranquilla también nace de una licencia dada a personas esclavizadas.",
+            "en": "The Roman December feast Reyes points to as an antecedent: work was suspended, slaves and masters swapped roles and a king of a few days was chosen. The Barranquilla carnival is also born of a licence given to enslaved people.",
+            "de": "Das römische Dezemberfest, das Reyes als Vorläufer nennt: Die Arbeit ruhte, Sklaven und Herren tauschten die Rollen, und man wählte einen König für wenige Tage. Auch der Karneval von Barranquilla entsteht aus einer Lizenz für Versklavte."
+          },
+          "texto": {
+            "es": [
+              "Saturnales"
+            ],
+            "en": [
+              "Saturnalia"
+            ],
+            "de": [
+              "Saturnalien"
             ]
           }
         }
@@ -3638,6 +3752,33 @@ window.CONCEPTOS_TEORIA = {
               "Fragen, wer es erlaubt."
             ]
           }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula",
+            "postura"
+          ],
+          "def": {
+            "es": "La idea que Reyes encuentra en Mirtha Buelvas: la libertad carnavalesca de Barranquilla solo existe como transgresión autorizada y no real, permitida por un tiempo limitado. Es el tiempo anómico sin ese nombre.",
+            "en": "The idea Reyes finds in Mirtha Buelvas: carnival freedom in Barranquilla exists only as authorised, not real, transgression, permitted for a limited time. It is anomic time without the name.",
+            "de": "Die Idee, die Reyes bei Mirtha Buelvas findet: Die karnevaleske Freiheit in Barranquilla existiert nur als erlaubte, nicht wirkliche Überschreitung, für begrenzte Zeit gestattet. Es ist die anomische Zeit ohne diesen Namen."
+          },
+          "texto": {
+            "es": [
+              "transgresión autorizada",
+              "Preguntar qué norma se suspende, y cuál no."
+            ],
+            "en": [
+              "authorised transgression",
+              "Ask which norm is suspended, and which is not."
+            ],
+            "de": [
+              "erlaubte Überschreitung",
+              "Fragen, welche Norm aufgehoben wird und welche nicht."
+            ]
+          }
         }
       ]
     },
@@ -4275,6 +4416,29 @@ window.CONCEPTOS_TEORIA = {
               "Narrenfeste"
             ]
           }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#extraordinario",
+          "secciones": [
+            "extraordinario"
+          ],
+          "def": {
+            "es": "Las fiestas que se celebraban al pie de las catedrales medievales, toleradas en fechas fijas. Para Reyes, siguiendo a Martín Serna, son una forma temprana del tiempo anómico, que la Iglesia acabó extendiendo bajo nuevas formas.",
+            "en": "The feasts held at the foot of medieval cathedrals, tolerated on fixed dates. For Reyes, following Martín Serna, they are an early form of anomic time, which the Church ended up spreading in new forms.",
+            "de": "Die Feste am Fuß der mittelalterlichen Kathedralen, an festen Tagen geduldet. Für Reyes, nach Martín Serna, eine frühe Form der anomischen Zeit, die die Kirche am Ende in neuen Formen verbreitete."
+          },
+          "texto": {
+            "es": [
+              "fiestas de locos"
+            ],
+            "en": [
+              "feasts of fools"
+            ],
+            "de": [
+              "Narrenfeste"
+            ]
+          }
         }
       ]
     },
@@ -4787,6 +4951,29 @@ window.CONCEPTOS_TEORIA = {
               "Karneval"
             ]
           }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#origenes",
+          "secciones": [
+            "origenes"
+          ],
+          "def": {
+            "es": "Con Caro Baroja, Reyes ve el carnaval como hijo pródigo del cristianismo: sin la Cuaresma no existiría en su forma concreta. Es una permisión de la transgresión sin consecuencias, siempre que se respete su tiempo.",
+            "en": "With Caro Baroja, Reyes sees carnival as the prodigal son of Christianity: without Lent it would not exist in its concrete form. It is a permission for transgression without consequences, as long as its time is respected.",
+            "de": "Mit Caro Baroja sieht Reyes den Karneval als verlorenen Sohn des Christentums: Ohne die Fastenzeit gäbe es ihn nicht in seiner konkreten Form. Er ist eine Erlaubnis zur Überschreitung ohne Folgen, solange seine Zeit geachtet wird."
+          },
+          "texto": {
+            "es": [
+              "Cuaresma"
+            ],
+            "en": [
+              "Lent"
+            ],
+            "de": [
+              "Fastenzeit"
+            ]
+          }
         }
       ]
     },
@@ -5084,6 +5271,33 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "rituelle Kleidertausch",
               "Die Verkleidung als anderes Geschlecht ernst nehmen."
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula",
+            "postura"
+          ],
+          "def": {
+            "es": "Los papeles femeninos asumidos burlescamente por hombres, uno de los juegos de roles del carnaval. Reyes ve en ellos cierto machismo que ridiculiza el papel femenino, aunque se tome en broma.",
+            "en": "Female roles taken on in burlesque fashion by men, one of carnival’s role games. Reyes sees in them a certain machismo that ridicules the female role, even if it is taken as a joke.",
+            "de": "Weibliche Rollen, von Männern burlesk übernommen, eines der Rollenspiele des Karnevals. Reyes sieht darin einen gewissen Machismo, der die weibliche Rolle lächerlich macht, auch wenn es als Scherz gilt."
+          },
+          "texto": {
+            "es": [
+              "travestismo",
+              "No dar por liberadora toda inversión."
+            ],
+            "en": [
+              "cross-dressing",
+              "Do not take every inversion as liberating."
+            ],
+            "de": [
+              "Travestie",
+              "Nicht jede Umkehrung für befreiend halten."
             ]
           }
         }
@@ -5435,6 +5649,29 @@ window.CONCEPTOS_TEORIA = {
             ],
             "de": [
               "König des Karnevals"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#extraordinario",
+          "secciones": [
+            "extraordinario"
+          ],
+          "def": {
+            "es": "La figura en la que culmina la inversión: un rey de carnaval que reemplaza simbólicamente a la autoridad durante la fiesta. Viene del rey de las Saturnales; en Barranquilla es el rey Momo.",
+            "en": "The figure in which inversion culminates: a carnival king who symbolically replaces authority during the feast. He descends from the king of the Saturnalia; in Barranquilla he is King Momo.",
+            "de": "Die Figur, in der die Umkehrung gipfelt: ein Karnevalskönig, der die Obrigkeit während des Festes symbolisch ersetzt. Er stammt vom König der Saturnalien ab; in Barranquilla ist es König Momo."
+          },
+          "texto": {
+            "es": [
+              "rey del carnaval"
+            ],
+            "en": [
+              "carnival king"
+            ],
+            "de": [
+              "Karnevalskönigs"
             ]
           }
         }
@@ -6387,6 +6624,33 @@ window.CONCEPTOS_TEORIA = {
           }
         },
         {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula",
+            "postura"
+          ],
+          "def": {
+            "es": "El riesgo que Reyes y otros estudiosos ven en el carnaval reglamentado: quedar convertido en espectáculo de gracia y baile, en producto turístico o mediático, y perder su aliento de fiesta participativa y liberadora.",
+            "en": "The risk Reyes and other scholars see in a regulated carnival: being turned into a show of wit and dance, a tourist or media product, and losing its breath as a participatory, liberating feast.",
+            "de": "Die Gefahr, die Reyes und andere Kenner im reglementierten Karneval sehen: zum Schauspiel aus Witz und Tanz, zum Tourismus- oder Medienprodukt zu werden und den Atem eines beteiligenden, befreienden Festes zu verlieren."
+          },
+          "texto": {
+            "es": [
+              "producto turístico o mediático",
+              "Contar quién baila y quién mira."
+            ],
+            "en": [
+              "tourist or media product",
+              "Count who dances and who watches."
+            ],
+            "de": [
+              "Tourismus- oder Medienprodukt",
+              "Zählen, wer tanzt und wer zuschaut."
+            ]
+          }
+        },
+        {
           "teoria": "schechner",
           "href": "theory-schechner.html#polos",
           "secciones": [
@@ -6837,6 +7101,373 @@ window.CONCEPTOS_TEORIA = {
             "de": [
               "Fantasia",
               "Darauf achten, wer sich als was verkleidet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "espacio-anomico",
+      "etiqueta": {
+        "es": "Espacio anómico",
+        "en": "Anomic space",
+        "de": "Anomischer Raum"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#tiempo",
+          "secciones": [
+            "tiempo"
+          ],
+          "def": {
+            "es": "El otro concepto que Reyes deriva de la anomia: un espacio social sobre el que la sociedad pierde la capacidad de imponer sus normas. En el carnaval se une al tiempo anómico en un lugar concreto, la ciudad.",
+            "en": "The other concept Reyes derives from anomie: a social space over which society loses the capacity to enforce its norms. In carnival it joins anomic time in a concrete place, the city.",
+            "de": "Der andere Begriff, den Reyes aus der Anomie ableitet: ein sozialer Raum, in dem die Gesellschaft die Fähigkeit verliert, ihre Normen durchzusetzen. Im Karneval verbindet er sich mit der anomischen Zeit an einem konkreten Ort, der Stadt."
+          },
+          "texto": {
+            "es": [
+              "espacio anómico"
+            ],
+            "en": [
+              "anomic space"
+            ],
+            "de": [
+              "anomischen Raum"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tiempo-anomico",
+      "etiqueta": {
+        "es": "Tiempo anómico",
+        "en": "Anomic time",
+        "de": "Anomische Zeit"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#tiempo",
+          "secciones": [
+            "tiempo",
+            "postura"
+          ],
+          "def": {
+            "es": "El concepto central de Reyes: un transcurso en el que se admite el incumplimiento de ciertas normas, un período sin normas, usualmente transitorio. Es un tiempo social invertido, y el carnaval es su figuración típica.",
+            "en": "Reyes’s central concept: a stretch of time in which the breaking of certain norms is admitted, a period without norms, usually transitory. It is an inverted social time, and carnival is its typical figuration.",
+            "de": "Reyes’ zentraler Begriff: ein Zeitraum, in dem die Verletzung bestimmter Normen zugelassen wird, eine Zeit ohne Normen, meist vorübergehend. Sie ist eine umgekehrte soziale Zeit, und der Karneval ist ihre typische Gestalt."
+          },
+          "texto": {
+            "es": [
+              "tiempo anómico",
+              "Mirar el reloj de la fiesta."
+            ],
+            "en": [
+              "anomic time",
+              "Look at the feast’s clock."
+            ],
+            "de": [
+              "anomische Zeit",
+              "Auf die Uhr des Festes schauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tiempo-social",
+      "etiqueta": {
+        "es": "Tiempo social",
+        "en": "Social time",
+        "de": "Soziale Zeit"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#tiempo",
+          "secciones": [
+            "tiempo"
+          ],
+          "def": {
+            "es": "El tiempo como categoría social, en la línea de Durkheim: el ritmo de la vida colectiva con el que una sociedad periodiza y da sentido a su existencia. Reyes lo divide en un tiempo nómico, o normal, y un tiempo anómico.",
+            "en": "Time as a social category, following Durkheim: the rhythm of collective life with which a society divides up and gives meaning to its existence. Reyes splits it into a nomic, or normal, time and an anomic time.",
+            "de": "Zeit als soziale Kategorie im Sinne Durkheims: der Rhythmus des kollektiven Lebens, mit dem eine Gesellschaft ihr Dasein gliedert und deutet. Reyes teilt sie in eine nomische, normale Zeit und eine anomische Zeit."
+          },
+          "texto": {
+            "es": [
+              "tiempo social"
+            ],
+            "en": [
+              "social time"
+            ],
+            "de": [
+              "sozialen Zeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anomia",
+      "etiqueta": {
+        "es": "Anomia",
+        "en": "Anomie",
+        "de": "Anomie"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#anomia",
+          "secciones": [
+            "anomia"
+          ],
+          "def": {
+            "es": "Para Reyes, un concepto sintomático: describe una situación de incumplimiento duradero de las normas más de lo que la explica. Durkheim la ve como crisis, Merton como tensión entre fines y medios, Duvignaud y Maffesoli como señal de resistencia y cambio.",
+            "en": "For Reyes, a symptomatic concept: it describes a situation of lasting non-compliance with norms more than it explains it. Durkheim sees it as crisis, Merton as tension between ends and means, Duvignaud and Maffesoli as a sign of resistance and change.",
+            "de": "Für Reyes ein symptomatischer Begriff: Er beschreibt eine Lage dauerhafter Normverletzung eher, als dass er sie erklärt. Durkheim sieht darin eine Krise, Merton eine Spannung zwischen Zielen und Mitteln, Duvignaud und Maffesoli ein Zeichen von Widerstand und Wandel."
+          },
+          "texto": {
+            "es": [
+              "anomia"
+            ],
+            "en": [
+              "Anomie"
+            ],
+            "de": [
+              "Anomie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desregulacion",
+      "etiqueta": {
+        "es": "Desregulación",
+        "en": "Deregulation",
+        "de": "Deregulierung"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#anomia",
+          "secciones": [
+            "anomia"
+          ],
+          "def": {
+            "es": "La pérdida, en el sentido de Durkheim, de la capacidad de la sociedad para imponer sus normas sobre algunos espacios sociales, o sobre todos cuando colapsa, como en la caída de la Unión Soviética.",
+            "en": "The loss, in Durkheim’s sense, of society’s capacity to enforce its norms over some social spaces, or over all of them when it collapses, as in the fall of the Soviet Union.",
+            "de": "Der Verlust, im Sinne Durkheims, der gesellschaftlichen Fähigkeit, ihre Normen in manchen sozialen Räumen durchzusetzen, oder in allen, wenn sie zusammenbricht, wie beim Fall der Sowjetunion."
+          },
+          "texto": {
+            "es": [
+              "desregulación"
+            ],
+            "en": [
+              "deregulation"
+            ],
+            "de": [
+              "Deregulierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "uniforme-de-la-transgresion",
+      "etiqueta": {
+        "es": "Uniforme de la transgresión",
+        "en": "Uniform of transgression",
+        "de": "Uniform der Überschreitung"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#transgresion",
+          "secciones": [
+            "transgresion"
+          ],
+          "def": {
+            "es": "El disfraz y la pintura con los que la gente se transforma en carnaval. Para Reyes funcionan como un uniforme licenciatario: quien lo lleva entra en el tiempo anómico. En Barranquilla llegó a ser obligatorio.",
+            "en": "The costume and paint with which people transform themselves at carnival. For Reyes they work as a licensing uniform: whoever wears it enters anomic time. In Barranquilla it was once compulsory.",
+            "de": "Kostüm und Schminke, mit denen sich die Leute im Karneval verwandeln. Für Reyes wirken sie als Lizenzuniform: Wer sie trägt, tritt in die anomische Zeit ein. In Barranquilla war sie einst Pflicht."
+          },
+          "texto": {
+            "es": [
+              "uniforme de la transgresión"
+            ],
+            "en": [
+              "uniform of transgression"
+            ],
+            "de": [
+              "Uniform der Überschreitung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "calle-y-casa",
+      "etiqueta": {
+        "es": "La calle y la casa",
+        "en": "Street and house",
+        "de": "Straße und Haus"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#transgresion",
+          "secciones": [
+            "transgresion"
+          ],
+          "def": {
+            "es": "En carnaval la calle «invierte» a la casa: la vida cotidiana se vuelca en ella, el cuerpo se exhibe fuera de los espacios privados y la calle se vuelve un espacio lúdico total, el escenario sustituto.",
+            "en": "At carnival the street “inverts” the house: everyday life spills into it, the body is displayed outside private spaces and the street becomes a total space of play, the substitute stage.",
+            "de": "Im Karneval „kehrt“ die Straße das Haus „um“: Der Alltag ergießt sich auf sie, der Körper zeigt sich außerhalb der privaten Räume, und die Straße wird zum totalen Spielraum, zur Ersatzbühne."
+          },
+          "texto": {
+            "es": [
+              "La calle «invierte» a la casa"
+            ],
+            "en": [
+              "The street “inverts” the house"
+            ],
+            "de": [
+              "Die Straße „kehrt“ das Haus „um“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "segunda-naturaleza",
+      "etiqueta": {
+        "es": "Segunda naturaleza",
+        "en": "Second nature",
+        "de": "Zweite Natur"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#extraordinario",
+          "secciones": [
+            "extraordinario"
+          ],
+          "def": {
+            "es": "La teoría con la que la Iglesia medieval justificaba el desenfreno festivo: una segunda naturaleza humana que necesitaba esas pausas. Así limitó el período de excesos y toleró las fiestas de locos.",
+            "en": "The theory with which the medieval Church justified festive excess: a second human nature that needed such pauses. In this way it limited the period of excess and tolerated the feasts of fools.",
+            "de": "Die Theorie, mit der die mittelalterliche Kirche die festliche Zügellosigkeit rechtfertigte: eine zweite menschliche Natur, die solche Pausen brauchte. So begrenzte sie die Zeit der Ausschweifung und duldete die Narrenfeste."
+          },
+          "texto": {
+            "es": [
+              "segunda naturaleza humana"
+            ],
+            "en": [
+              "second human nature"
+            ],
+            "de": [
+              "zweiten menschlichen Natur"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tiempo-extraordinario",
+      "etiqueta": {
+        "es": "Tiempo extraordinario",
+        "en": "Extraordinary time",
+        "de": "Außerordentliche Zeit"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#extraordinario",
+          "secciones": [
+            "extraordinario"
+          ],
+          "def": {
+            "es": "El nombre que Martín Serna, citado por Reyes, da al carnaval: las normas del tiempo ordinario se cambian por las leyes que rigen esos días, y vecinos y autoridades se pliegan ante faltas que otros días castigarían.",
+            "en": "The name Martín Serna, quoted by Reyes, gives to carnival: the norms of ordinary time are exchanged for the laws that govern those days, and neighbours and authorities give way before offences they would punish on other days.",
+            "de": "Der Name, den Martín Serna, von Reyes zitiert, dem Karneval gibt: Die Normen der gewöhnlichen Zeit werden gegen die Gesetze dieser Tage getauscht, und Nachbarn wie Obrigkeit beugen sich Verstößen, die sie sonst bestrafen würden."
+          },
+          "texto": {
+            "es": [
+              "tiempo extraordinario"
+            ],
+            "en": [
+              "extraordinary time"
+            ],
+            "de": [
+              "außerordentliche Zeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cabildos-de-nacion",
+      "etiqueta": {
+        "es": "Cabildos de nación",
+        "en": "Cabildos de nación",
+        "de": "Cabildos de nación"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#barranquilla",
+          "secciones": [
+            "barranquilla"
+          ],
+          "def": {
+            "es": "Las organizaciones étnicas de las personas esclavizadas de Cartagena y sus alrededores, donde se mantuvieron danzas y celebraciones de origen africano. Según Buelvas y Reyes, de ellas vienen los congos, el torito y las cumbiambas del carnaval de Barranquilla.",
+            "en": "The ethnic organisations of the enslaved people of Cartagena and its surroundings, where dances and celebrations of African origin were kept alive. According to Buelvas and Reyes, the congos, the torito and the cumbiambas of the Barranquilla carnival come from them.",
+            "de": "Die ethnischen Organisationen der Versklavten von Cartagena und Umgebung, in denen Tänze und Feiern afrikanischen Ursprungs bewahrt wurden. Nach Buelvas und Reyes stammen von ihnen die Congos, der Torito und die Cumbiambas des Karnevals von Barranquilla."
+          },
+          "texto": {
+            "es": [
+              "cabildos de nación"
+            ],
+            "en": [
+              "cabildos de nación"
+            ],
+            "de": [
+              "Cabildos de nación"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cronotopo",
+      "etiqueta": {
+        "es": "Cronotopo",
+        "en": "Chronotope",
+        "de": "Chronotopos"
+      },
+      "teorias": [
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#calendario",
+          "secciones": [
+            "calendario"
+          ],
+          "def": {
+            "es": "El concepto de Bajtín que Reyes toma para el carnaval: la unión de un tiempo muy definido, el previo a la Cuaresma, con un espacio de circunstancias favorables, la ciudad, en una «alegórica transitoriedad transgresiva».",
+            "en": "The concept from Bakhtin that Reyes borrows for carnival: the union of a very definite time, the one before Lent, with a space of favourable circumstances, the city, in an “allegorical transgressive transience”.",
+            "de": "Der Begriff von Bachtin, den Reyes für den Karneval übernimmt: die Verbindung einer genau bestimmten Zeit, der vor der Fastenzeit, mit einem Raum günstiger Umstände, der Stadt, in einer „allegorischen überschreitenden Vergänglichkeit“."
+          },
+          "texto": {
+            "es": [
+              "cronotopo"
+            ],
+            "en": [
+              "chronotope"
+            ],
+            "de": [
+              "Chronotopos"
             ]
           }
         }
@@ -8426,6 +9057,114 @@ window.CONCEPTOS_TEORIA = {
       "a": "inversion-de-estatus",
       "tipo": "produce",
       "teoria": "rector"
+    },
+    {
+      "de": "tiempo-anomico",
+      "a": "tiempo-social",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "tiempo-anomico",
+      "a": "anomia",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "espacio-anomico",
+      "a": "anomia",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "desregulacion",
+      "a": "anomia",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "uniforme-de-la-transgresion",
+      "a": "tiempo-anomico",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "calle-y-casa",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "mundo-al-reves",
+      "a": "tiempo-anomico",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "saturnales",
+      "a": "rey-de-carnaval",
+      "tipo": "precede",
+      "teoria": "reyes"
+    },
+    {
+      "de": "segunda-naturaleza",
+      "a": "fiesta-de-locos",
+      "tipo": "produce",
+      "teoria": "reyes"
+    },
+    {
+      "de": "fiesta-de-locos",
+      "a": "tiempo-anomico",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "rey-de-carnaval",
+      "a": "mundo-al-reves",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "tiempo-extraordinario",
+      "a": "tiempo-anomico",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "cabildos-de-nacion",
+      "a": "licencia",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "cronotopo",
+      "a": "tiempo-anomico",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "transgresion-autorizada",
+      "a": "tiempo-anomico",
+      "tipo": "encarna",
+      "teoria": "reyes"
+    },
+    {
+      "de": "suspension-de-jerarquias",
+      "a": "tiempo-anomico",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "travestismo-ritual",
+      "a": "tiempo-anomico",
+      "tipo": "parte-de",
+      "teoria": "reyes"
+    },
+    {
+      "de": "producto-cultural",
+      "a": "tiempo-anomico",
+      "tipo": "limita",
+      "teoria": "reyes"
     },
     {
       "de": "democracia-ilusoria",
