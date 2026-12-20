@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    friedemann: {
+      href: "theory-friedemann.html",
+      img: "images/thumbs/friedemann-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval entre folclore y elitelore según Friedemann", "Carnival between folklore and elitelore according to Friedemann", "Der Karneval zwischen Folklore und Elitelore nach Friedemann"),
+      deck: T("Los de arriba bailan el folclore de las masas; las masas no comparten el elitelore: Nina S. de Friedemann lee el carnaval de Barranquilla como un espejo de sus clases sociales.", "Those at the top dance the folklore of the masses; the masses do not share elitelore: Nina S. de Friedemann reads the Barranquilla carnival as a mirror of its social classes.", "Die oben tanzen die Folklore der Massen; die Massen teilen die Elitelore nicht: Nina S. de Friedemann liest den Karneval von Barranquilla als Spiegel seiner sozialen Klassen.")
+    },
     reyes: {
       href: "theory-reyes.html",
       img: "images/thumbs/reyes-card.webp",
@@ -3095,7 +3103,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3129,7 +3137,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
       return {
         href: "grafo-teorias.html",
         st: "on",

@@ -74,6 +74,24 @@
       "color": "#b5487a"
     },
     {
+      "id": "friedemann",
+      "href": "theory-friedemann.html",
+      "titulo": {
+        "es": "El carnaval entre folclore y elitelore según Friedemann",
+        "en": "Carnival between folklore and elitelore according to Friedemann",
+        "de": "Der Karneval zwischen Folklore und Elitelore nach Friedemann"
+      },
+      "autor": {
+        "es": "Friedemann",
+        "en": "Friedemann",
+        "de": "Friedemann"
+      },
+      "nombre": "Nina S. de Friedemann",
+      "obra": "Carnaval en Barranquilla",
+      "anio": 1985,
+      "color": "#1e6b52"
+    },
+    {
       "id": "gaignebet",
       "href": "theory-gaignebet.html",
       "titulo": {
@@ -330,6 +348,29 @@
             ],
             "de": [
               "Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#mascaras",
+          "secciones": [
+            "mascaras"
+          ],
+          "def": {
+            "es": "Para Friedemann, la máscara de madera de toro, tigre o perro es la prueba de la permanencia de África en Barranquilla: una tradición escultórica que reaparece en una máscara bijagó de Dakar y que se va apagando a medida que los premios favorecen al congo.",
+            "en": "For Friedemann, the wooden bull, tiger or dog mask is proof of Africa’s persistence in Barranquilla: a sculptural tradition that reappears in a Bijagó mask in Dakar and that fades as prizes favour the congo.",
+            "de": "Für Friedemann ist die Holzmaske von Stier, Tiger oder Hund der Beweis für Afrikas Fortdauer in Barranquilla: eine Schnitztradition, die in einer Bijagó-Maske in Dakar wiederkehrt und verblasst, je mehr die Preise den Congo begünstigen."
+          },
+          "texto": {
+            "es": [
+              "máscaras"
+            ],
+            "en": [
+              "masks"
+            ],
+            "de": [
+              "Masken"
             ]
           }
         },
@@ -619,6 +660,29 @@
             ],
             "en": [
               "Licence"
+            ],
+            "de": [
+              "Lizenz"
+            ]
+          }
+        },
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "El permiso paternalista para el jolgorio que los dueños concedían a los esclavos y que, según Friedemann, aún recuerda la lectura del bando el 20 de enero. Pero aquello que los negros hicieron con esa licencia no es un rito europeo: fue una estrategia de adaptación.",
+            "en": "The paternalistic permission for revelry that masters granted slaves and that, according to Friedemann, the reading of the proclamation on 20 January still recalls. But what black people did with that licence is not a European rite: it was a strategy of adaptation.",
+            "de": "Die paternalistische Erlaubnis zum Feiern, die die Herren den Sklaven gewährten und an die laut Friedemann noch die Verlesung des Bando am 20. Januar erinnert. Doch was die Schwarzen aus dieser Lizenz machten, ist kein europäischer Ritus: Es war eine Anpassungsstrategie."
+          },
+          "texto": {
+            "es": [
+              "licencia"
+            ],
+            "en": [
+              "licence"
             ],
             "de": [
               "Lizenz"
@@ -2684,6 +2748,29 @@
           }
         },
         {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#saturnales",
+          "secciones": [
+            "saturnales"
+          ],
+          "def": {
+            "es": "Para Friedemann, el antecedente romano del carnaval: siete días desde el 19 de diciembre en los que se suspendían los negocios y los juicios, se manumitía temporalmente a los esclavos y hasta la estatua de Saturno era desatada para que saliera a divertirse.",
+            "en": "For Friedemann, the Roman forerunner of carnival: seven days from 19 December when business and trials were suspended, slaves were temporarily freed and even Saturn’s statue was untied so he could go out and enjoy himself.",
+            "de": "Für Friedemann der römische Vorläufer des Karnevals: sieben Tage ab dem 19. Dezember, an denen Geschäfte und Prozesse ruhten, Sklaven vorübergehend freigelassen wurden und sogar die Saturnstatue losgebunden wurde, damit er sich vergnügen konnte."
+          },
+          "texto": {
+            "es": [
+              "saturnales"
+            ],
+            "en": [
+              "Saturnalia"
+            ],
+            "de": [
+              "Saturnalien"
+            ]
+          }
+        },
+        {
           "teoria": "reyes",
           "href": "theory-reyes.html#origenes",
           "secciones": [
@@ -4143,6 +4230,994 @@
       ]
     },
     {
+      "id": "folclore",
+      "etiqueta": {
+        "es": "Folclore",
+        "en": "Folklore",
+        "de": "Folklore"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#joselito",
+          "secciones": [
+            "joselito"
+          ],
+          "def": {
+            "es": "Para Friedemann, la sabiduría y la tradición de las culturas precolombinas y negroafricanas, combinadas y transformadas en nuevas formas de traje, danza y música por su contacto entre sí y con Europa: los congos, el paloteo, las danzas de indios, las cumbias.",
+            "en": "For Friedemann, the wisdom and tradition of pre-Columbian and African cultures, combined and transformed into new forms of dress, dance and music through their contact with each other and with Europe: the congos, the paloteo, the Indian dances, the cumbias.",
+            "de": "Für Friedemann Wissen und Überlieferung der vorkolumbischen und afrikanischen Kulturen, durch ihren Kontakt untereinander und mit Europa zu neuen Formen von Tracht, Tanz und Musik verbunden und verwandelt: die Congos, der Paloteo, die Indianertänze, die Cumbias."
+          },
+          "texto": {
+            "es": [
+              "folclore"
+            ],
+            "en": [
+              "Folklore"
+            ],
+            "de": [
+              "Folklore"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "elitelore",
+      "etiqueta": {
+        "es": "Elitelore",
+        "en": "Elitelore",
+        "de": "Elitelore"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#joselito",
+          "secciones": [
+            "joselito",
+            "postura"
+          ],
+          "def": {
+            "es": "El término, tomado de James W. Wilkie, con el que Friedemann nombra el conocimiento, la mitología social y las particularidades, del traje al automóvil, del grupo que está en el tope de la pirámide social. La élite comparte el folclore de las masas; las masas no comparten el elitelore.",
+            "en": "The term, taken from James W. Wilkie, with which Friedemann names the knowledge, social mythology and particularities, from dress to car, of the group at the top of the social pyramid. The elite shares the folklore of the masses; the masses do not share elitelore.",
+            "de": "Der von James W. Wilkie übernommene Begriff, mit dem Friedemann Wissen, soziale Mythologie und Eigenheiten, von der Kleidung bis zum Auto, der Gruppe an der Spitze der sozialen Pyramide bezeichnet. Die Elite teilt die Folklore der Massen; die Massen teilen die Elitelore nicht."
+          },
+          "texto": {
+            "es": [
+              "elitelore",
+              "Preguntar quién puede bailar el carnaval de quién."
+            ],
+            "en": [
+              "Elitelore",
+              "Ask who may dance whose carnival."
+            ],
+            "de": [
+              "Elitelore",
+              "Fragen, wer wessen Karneval tanzen darf."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arte-popular",
+      "etiqueta": {
+        "es": "Arte popular",
+        "en": "Popular art",
+        "de": "Volkskunst"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#joselito",
+          "secciones": [
+            "joselito"
+          ],
+          "def": {
+            "es": "La tercera clase de expresión que distingue Friedemann: la creación de los barrios, como las Ánimas de Rebolo, que recitan en décimas la sátira política del momento, o los disfraces individuales de ingenio que desfilan junto a las danzas folclóricas.",
+            "en": "The third kind of expression Friedemann distinguishes: the creation of the neighbourhoods, like the Ánimas de Rebolo, who recite the political satire of the moment in décimas, or the witty individual costumes that parade alongside the folk dances.",
+            "de": "Die dritte Art des Ausdrucks, die Friedemann unterscheidet: die Schöpfung der Viertel, wie die Ánimas de Rebolo, die in Décimas die politische Satire des Augenblicks vortragen, oder die witzigen Einzelkostüme neben den Folkloretänzen."
+          },
+          "texto": {
+            "es": [
+              "arte popular"
+            ],
+            "en": [
+              "popular art"
+            ],
+            "de": [
+              "Volkskunst"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "capuchon",
+      "etiqueta": {
+        "es": "Capuchón",
+        "en": "Hood",
+        "de": "Kapuze"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#joselito",
+          "secciones": [
+            "joselito"
+          ],
+          "def": {
+            "es": "El disfraz anónimo con el que, según Friedemann, la élite rompe su propia norma de celebrar en recintos cerrados y se lanza al desenfreno de la calle sin perder su lugar. En el Salón Carioca, «el templo del capuchón», todas las clases bailaban juntas.",
+            "en": "The anonymous disguise with which, according to Friedemann, the elite breaks its own rule of celebrating indoors and throws itself into the abandon of the street without losing its place. In the Salón Carioca, “the temple of the hood”, all classes danced together.",
+            "de": "Die anonyme Verkleidung, mit der die Elite laut Friedemann ihre eigene Regel bricht, in geschlossenen Räumen zu feiern, und sich in die Ausgelassenheit der Straße stürzt, ohne ihren Platz zu verlieren. Im Salón Carioca, dem „Tempel der Kapuze“, tanzten alle Klassen zusammen."
+          },
+          "texto": {
+            "es": [
+              "capuchón"
+            ],
+            "en": [
+              "hood"
+            ],
+            "de": [
+              "Kapuze"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "personaje-simbolo",
+      "etiqueta": {
+        "es": "Personaje-símbolo",
+        "en": "Symbolic figure",
+        "de": "Symbolfigur"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#joselito",
+          "secciones": [
+            "joselito"
+          ],
+          "def": {
+            "es": "La figura que encarna la fiesta: en Barranquilla, el rey de 1881, el presidente de 1892, la reina desde 1918 y, sobre todo, Joselito, el muñeco que todas las clases entierran el martes y lo único que comparten.",
+            "en": "The figure that embodies the feast: in Barranquilla, the king of 1881, the president of 1892, the queen since 1918 and, above all, Joselito, the doll all classes bury on Tuesday and the one thing they share.",
+            "de": "Die Figur, die das Fest verkörpert: in Barranquilla der König von 1881, der Präsident von 1892, die Königin seit 1918 und vor allem Joselito, die Puppe, die alle Klassen am Dienstag begraben und das Einzige, was sie teilen."
+          },
+          "texto": {
+            "es": [
+              "personaje-símbolo"
+            ],
+            "en": [
+              "symbolic figure"
+            ],
+            "de": [
+              "Symbolfigur"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-y-cuaresma",
+      "etiqueta": {
+        "es": "Carnaval y Cuaresma",
+        "en": "Carnival and Lent",
+        "de": "Karneval und Fastenzeit"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#saturnales",
+          "secciones": [
+            "saturnales"
+          ],
+          "def": {
+            "es": "El momento en que, pasado el siglo XI, el Concilio de Benevento fijó el miércoles de ceniza como límite de las fiestas, según Friedemann. El carnaval que llega a América ya está atado al calendario católico.",
+            "en": "The moment when, after the eleventh century, the Council of Benevento fixed Ash Wednesday as the limit of the festivities, according to Friedemann. The carnival that reaches the Americas is already bound to the Catholic calendar.",
+            "de": "Der Moment, in dem das Konzil von Benevent nach dem 11. Jahrhundert laut Friedemann den Aschermittwoch als Grenze der Feste festlegte. Der Karneval, der nach Amerika kommt, ist bereits an den katholischen Kalender gebunden."
+          },
+          "texto": {
+            "es": [
+              "Cuaresma"
+            ],
+            "en": [
+              "Lent"
+            ],
+            "de": [
+              "Fastenzeit"
+            ]
+          }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#comida",
+          "secciones": [
+            "comida"
+          ],
+          "def": {
+            "es": "Para Gaignebet, la Cuaresma es la esposa y después la viuda de Carnaval: no un duelo de valores, sino un relevo en el calendario de cuarenta días.",
+            "en": "For Gaignebet, Lent is Carnival’s wife and later his widow: not a duel of values but a relay in the forty-day calendar.",
+            "de": "Für Gaignebet ist die Fastenzeit die Frau und später die Witwe des Karnevals: kein Duell von Werten, sondern eine Ablösung im Vierzigtagekalender."
+          },
+          "texto": {
+            "es": [
+              "Carnaval y Cuaresma"
+            ],
+            "en": [
+              "Carnival and Lent"
+            ],
+            "de": [
+              "Karneval und Fastenzeit"
+            ]
+          }
+        },
+        {
+          "teoria": "kinser",
+          "href": "theory-kinser.html#tapinos",
+          "secciones": [
+            "tapinos"
+          ],
+          "def": {
+            "es": "Para Kinser, las dos estaciones no son opuestos separados sino una pareja: el carnaval está preñado de Cuaresma y solo se entiende junto a ella.",
+            "en": "For Kinser the two seasons are not separate opposites but a pair: carnival is pregnant with Lent and only makes sense alongside it.",
+            "de": "Für Kinser sind die beiden Zeiten keine getrennten Gegensätze, sondern ein Paar: Der Karneval ist mit der Fastenzeit schwanger und nur mit ihr zu verstehen."
+          },
+          "texto": {
+            "es": [
+              "Carnaval"
+            ],
+            "en": [
+              "Carnival"
+            ],
+            "de": [
+              "Karneval"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#origenes",
+          "secciones": [
+            "origenes"
+          ],
+          "def": {
+            "es": "Con Caro Baroja, Reyes ve el carnaval como hijo pródigo del cristianismo: sin la Cuaresma no existiría en su forma concreta. Es una permisión de la transgresión sin consecuencias, siempre que se respete su tiempo.",
+            "en": "With Caro Baroja, Reyes sees carnival as the prodigal son of Christianity: without Lent it would not exist in its concrete form. It is a permission for transgression without consequences, as long as its time is respected.",
+            "de": "Mit Caro Baroja sieht Reyes den Karneval als verlorenen Sohn des Christentums: Ohne die Fastenzeit gäbe es ihn nicht in seiner konkreten Form. Er ist eine Erlaubnis zur Überschreitung ohne Folgen, solange seine Zeit geachtet wird."
+          },
+          "texto": {
+            "es": [
+              "Cuaresma"
+            ],
+            "en": [
+              "Lent"
+            ],
+            "de": [
+              "Fastenzeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vernaculo-y-veneciano",
+      "etiqueta": {
+        "es": "Carnaval vernáculo y veneciano",
+        "en": "Vernacular and Venetian carnival",
+        "de": "Volkstümlicher und venezianischer Karneval"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#saturnales",
+          "secciones": [
+            "saturnales"
+          ],
+          "def": {
+            "es": "Los dos modelos que, según Pereira de Queiroz y Caro Baroja, habrían llegado a América: uno rural, de enmascarados, agua, harina y entierro de un muñeco, y otro urbano y suntuoso, con el que los ricos se distanciaron de los pobres. Friedemann duda de que en el Caribe fueran simples trasplantes.",
+            "en": "The two models that, according to Pereira de Queiroz and Caro Baroja, reached the Americas: one rural, with masked figures, water, flour and the burial of a doll, and one urban and sumptuous, through which the rich set themselves apart from the poor. Friedemann doubts they were simple transplants in the Caribbean.",
+            "de": "Die zwei Modelle, die laut Pereira de Queiroz und Caro Baroja nach Amerika kamen: ein ländliches mit Maskierten, Wasser, Mehl und dem Begräbnis einer Puppe und ein städtisches, prunkvolles, mit dem sich die Reichen von den Armen absetzten. Friedemann bezweifelt, dass sie in der Karibik bloß verpflanzt wurden."
+          },
+          "texto": {
+            "es": [
+              "dos modelos"
+            ],
+            "en": [
+              "two models"
+            ],
+            "de": [
+              "zwei Modelle"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marco-cristiano",
+      "etiqueta": {
+        "es": "Marco cristiano",
+        "en": "Christian frame",
+        "de": "Christlicher Rahmen"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "Las fiestas de santos, como San Sebastián o La Candelaria, dentro de las cuales, según Friedemann, indios y negros deslizaron a sus propios dioses: Omolú bajo San Sebastián, los reyes del Congo bajo los paraguas de los cabildos.",
+            "en": "The saints’ feasts, such as Saint Sebastian or Candlemas, within which, according to Friedemann, Indigenous and black people slipped in their own gods: Omolú beneath Saint Sebastian, the kings of the Congo beneath the cabildos’ umbrellas.",
+            "de": "Die Heiligenfeste wie Sankt Sebastian oder Lichtmess, in die laut Friedemann Indigene und Schwarze ihre eigenen Götter einschleusten: Omolú unter dem heiligen Sebastian, die Könige des Kongo unter den Schirmen der Cabildos."
+          },
+          "texto": {
+            "es": [
+              "marco cristiano"
+            ],
+            "en": [
+              "Christian frame"
+            ],
+            "de": [
+              "christliche Rahmen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cabildos-de-nacion",
+      "etiqueta": {
+        "es": "Cabildos de nación",
+        "en": "Cabildos de nación",
+        "de": "Cabildos de nación"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#marcos",
+          "secciones": [
+            "marcos"
+          ],
+          "def": {
+            "es": "Las asociaciones de africanos esclavizados que, según Friedemann, difundían desde 1563 sus creencias, música y ritos, con reyes y reinas propios, y salían en las fiestas de La Candelaria en Cartagena. Los dueños alentaban sus fiestas para apaciguar la amenaza de rebelión.",
+            "en": "The associations of enslaved Africans that, according to Friedemann, spread their beliefs, music and rites from 1563, with kings and queens of their own, and went out at the Candlemas feasts in Cartagena. Masters encouraged their feasts to appease the threat of rebellion.",
+            "de": "Die Vereinigungen versklavter Afrikaner, die laut Friedemann seit 1563 ihren Glauben, ihre Musik und Riten verbreiteten, mit eigenen Königen und Königinnen, und an Lichtmess in Cartagena auszogen. Die Herren förderten ihre Feste, um die Gefahr eines Aufstands zu besänftigen."
+          },
+          "texto": {
+            "es": [
+              "cabildos"
+            ],
+            "en": [
+              "cabildos"
+            ],
+            "de": [
+              "Cabildos"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#barranquilla",
+          "secciones": [
+            "barranquilla"
+          ],
+          "def": {
+            "es": "Las organizaciones étnicas de las personas esclavizadas de Cartagena y sus alrededores, donde se mantuvieron danzas y celebraciones de origen africano. Según Buelvas y Reyes, de ellas vienen los congos, el torito y las cumbiambas del carnaval de Barranquilla.",
+            "en": "The ethnic organisations of the enslaved people of Cartagena and its surroundings, where dances and celebrations of African origin were kept alive. According to Buelvas and Reyes, the congos, the torito and the cumbiambas of the Barranquilla carnival come from them.",
+            "de": "Die ethnischen Organisationen der Versklavten von Cartagena und Umgebung, in denen Tänze und Feiern afrikanischen Ursprungs bewahrt wurden. Nach Buelvas und Reyes stammen von ihnen die Congos, der Torito und die Cumbiambas des Karnevals von Barranquilla."
+          },
+          "texto": {
+            "es": [
+              "cabildos de nación"
+            ],
+            "en": [
+              "cabildos de nación"
+            ],
+            "de": [
+              "Cabildos de nación"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zona-carnestolendica",
+      "etiqueta": {
+        "es": "Zona carnestoléndica",
+        "en": "Carnival zone",
+        "de": "Karnevalszone"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#puerto",
+          "secciones": [
+            "puerto"
+          ],
+          "def": {
+            "es": "La región de pueblos y ciudades del Caribe colombiano a lo largo del río Magdalena por la que, según Friedemann, circulan las danzas del carnaval. El río es su eje, y Barranquilla, el imán que concentra sus tradiciones.",
+            "en": "The region of towns and cities of the Colombian Caribbean along the Magdalena River through which, according to Friedemann, the carnival dances circulate. The river is its axis, and Barranquilla the magnet that gathers its traditions.",
+            "de": "Die Region der Orte und Städte der kolumbianischen Karibik entlang des Magdalena, durch die laut Friedemann die Karnevalstänze ziehen. Der Fluss ist ihre Achse, Barranquilla der Magnet, der ihre Traditionen bündelt."
+          },
+          "texto": {
+            "es": [
+              "zona carnestoléndica"
+            ],
+            "en": [
+              "carnival zone"
+            ],
+            "de": [
+              "Karnevalszone"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-rural",
+      "etiqueta": {
+        "es": "Carnaval rural",
+        "en": "Rural carnival",
+        "de": "Ländlicher Karneval"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#puerto",
+          "secciones": [
+            "puerto"
+          ],
+          "def": {
+            "es": "Las danzas de caseríos y pueblos ribereños, como el caimán, los coyongos o los indios bravos, que viajan a poblados mayores y siguen las rutas de la migración hasta el carnaval urbano de Barranquilla.",
+            "en": "The dances of riverside hamlets and towns, such as the caiman, the herons or the indios bravos, which travel to larger towns and follow migration routes to Barranquilla’s urban carnival.",
+            "de": "Die Tänze von Weilern und Flussdörfern, wie der Kaiman, die Reiher oder die wilden Indios, die in größere Orte reisen und den Wegen der Migration bis zum städtischen Karneval von Barranquilla folgen."
+          },
+          "texto": {
+            "es": [
+              "carnaval rural"
+            ],
+            "en": [
+              "rural carnival"
+            ],
+            "de": [
+              "ländlichen Karnevals"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rey-de-carnaval",
+      "etiqueta": {
+        "es": "Rey de carnaval",
+        "en": "Carnival king",
+        "de": "Karnevalskönig"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#puerto",
+          "secciones": [
+            "puerto"
+          ],
+          "def": {
+            "es": "La vieja costumbre occidental de elegir a un hombre como personaje-símbolo, que en Barranquilla dura hasta 1918: Enrique de la Rosa fue coronado rey en 1881, y en 1892 el rey fue cambiado por un presidente.",
+            "en": "The old Western custom of choosing a man as the symbolic figure, which lasted in Barranquilla until 1918: Enrique de la Rosa was crowned king in 1881, and in 1892 the king was replaced by a president.",
+            "de": "Der alte westliche Brauch, einen Mann zur Symbolfigur zu wählen, der in Barranquilla bis 1918 währte: Enrique de la Rosa wurde 1881 zum König gekrönt, und 1892 wurde der König durch einen Präsidenten ersetzt."
+          },
+          "texto": {
+            "es": [
+              "rey del carnaval"
+            ],
+            "en": [
+              "carnival king"
+            ],
+            "de": [
+              "Karnevalskönig"
+            ]
+          }
+        },
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#gemelos",
+          "secciones": [
+            "gemelos",
+            "postura"
+          ],
+          "def": {
+            "es": "El rey estacional y sustituto de la fiesta. Ivanov lo reconoce en Yima, el «rey gemelo» iranio que instituye el Año Nuevo, y lo enlaza con el motivo de la muerte del rey sagrado o de su sustituto.",
+            "en": "The seasonal, substitute king of the feast. Ivanov recognises him in Yima, the Iranian “twin-king” who establishes the New Year, and links him to the motif of the slaying of the sacred king or his substitute.",
+            "de": "Der jahreszeitliche Ersatzkönig des Festes. Iwanow erkennt ihn in Yima, dem iranischen „Zwillingskönig“, der das Neujahr stiftet, und verbindet ihn mit dem Motiv der Tötung des heiligen Königs oder seines Stellvertreters."
+          },
+          "texto": {
+            "es": [
+              "rey de carnaval",
+              "Seguir al rey hasta el final."
+            ],
+            "en": [
+              "carnival king",
+              "Follow the king to the end."
+            ],
+            "de": [
+              "Karnevalskönig",
+              "Dem König bis zum Ende folgen."
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#momo",
+          "secciones": [
+            "momo"
+          ],
+          "def": {
+            "es": "El Rei Momo, que no destaca por su agilidad sino por su peso: un rey bufón, amo y esclavo, viejo y niño. Rector lo opone al Cidadão Samba, el título del mejor sambista, y recuerda el decreto que en 1936 depuso al rey.",
+            "en": "Rei Momo, who stands out not for agility but for weight: a buffoon king, master and slave, old man and child. Rector contrasts him with the Cidadão Samba, the title of the best sambista, and recalls the decree that deposed the king in 1936.",
+            "de": "Rei Momo, der nicht durch Gewandtheit, sondern durch Gewicht auffällt: ein Narrenkönig, Herr und Sklave, Greis und Kind. Rector stellt ihn dem Cidadão Samba gegenüber, dem Titel des besten Sambistas, und erinnert an das Dekret, das 1936 den König absetzte."
+          },
+          "texto": {
+            "es": [
+              "rey del carnaval"
+            ],
+            "en": [
+              "king of carnival"
+            ],
+            "de": [
+              "König des Karnevals"
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#extraordinario",
+          "secciones": [
+            "extraordinario"
+          ],
+          "def": {
+            "es": "La figura en la que culmina la inversión: un rey de carnaval que reemplaza simbólicamente a la autoridad durante la fiesta. Viene del rey de las Saturnales; en Barranquilla es el rey Momo.",
+            "en": "The figure in which inversion culminates: a carnival king who symbolically replaces authority during the feast. He descends from the king of the Saturnalia; in Barranquilla he is King Momo.",
+            "de": "Die Figur, in der die Umkehrung gipfelt: ein Karnevalskönig, der die Obrigkeit während des Festes symbolisch ersetzt. Er stammt vom König der Saturnalien ab; in Barranquilla ist es König Momo."
+          },
+          "texto": {
+            "es": [
+              "rey del carnaval"
+            ],
+            "en": [
+              "carnival king"
+            ],
+            "de": [
+              "Karnevalskönigs"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "recintos-y-calle",
+      "etiqueta": {
+        "es": "Recinto y calle",
+        "en": "Enclosure and street",
+        "de": "Geschlossener Raum und Straße"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#recintos",
+          "secciones": [
+            "recintos",
+            "postura"
+          ],
+          "def": {
+            "es": "La tesis de Friedemann: en todas partes el carnaval se celebra en la calle, pero la clase dominante lo ha celebrado aparte, en salones, residencias y clubes. Hay así dos carnavales polarizados, el del pueblo en calles y plazas y el de los dueños del poder en ambientes cerrados y excluyentes.",
+            "en": "Friedemann’s thesis: everywhere carnival is celebrated in the street, but the ruling class has celebrated it apart, in salons, residences and clubs. So there are two polarised carnivals, the people’s in streets and squares and that of the owners of power in closed, exclusive settings.",
+            "de": "Friedemanns These: Überall wird der Karneval auf der Straße gefeiert, doch die herrschende Klasse hat ihn abgesondert gefeiert, in Salons, Residenzen und Clubs. So gibt es zwei polarisierte Karnevale, den des Volkes auf Straßen und Plätzen und den der Herren der Macht in geschlossenen, ausschließenden Räumen."
+          },
+          "texto": {
+            "es": [
+              "oposición entre recinto y calle",
+              "Mirar las paredes de la fiesta."
+            ],
+            "en": [
+              "opposition between enclosure and street",
+              "Look at the walls of the feast."
+            ],
+            "de": [
+              "Gegensatz von geschlossenem Raum und Straße",
+              "Auf die Wände des Festes schauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "xenofilia",
+      "etiqueta": {
+        "es": "Xenofilia",
+        "en": "Xenophilia",
+        "de": "Xenophilie"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#recintos",
+          "secciones": [
+            "recintos"
+          ],
+          "def": {
+            "es": "La dependencia sociocultural que, según Friedemann, muestran la prensa y las fotografías del carnaval de la clase dominante en el primer tercio del siglo XX: orquestas extranjeras, crónicas de París, «Bellezas Norteamericanas» como tipos humanos ideales.",
+            "en": "The sociocultural dependence that, according to Friedemann, the press and photographs of the ruling class’s carnival show in the first third of the twentieth century: foreign orchestras, chronicles from Paris, “North American Beauties” as ideal human types.",
+            "de": "Die soziokulturelle Abhängigkeit, die laut Friedemann Presse und Fotos vom Karneval der herrschenden Klasse im ersten Drittel des 20. Jahrhunderts zeigen: ausländische Orchester, Chroniken aus Paris, „Nordamerikanische Schönheiten“ als ideale Menschentypen."
+          },
+          "texto": {
+            "es": [
+              "dependencia y xenofilia"
+            ],
+            "en": [
+              "dependence and xenophilia"
+            ],
+            "de": [
+              "Abhängigkeit und Xenophilie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "socializacion-de-clase",
+      "etiqueta": {
+        "es": "Socialización de clase",
+        "en": "Class socialisation",
+        "de": "Klassensozialisation"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#recintos",
+          "secciones": [
+            "recintos",
+            "postura"
+          ],
+          "def": {
+            "es": "El uso del carnaval como escenario en el que la clase dominante confirma la pertenencia de sus miembros: comparsas de club por edades, de los niños a los casados y hoy hasta los sexagenarios, y el festival «Carnaval y Caridad» desde 1964.",
+            "en": "The use of carnival as a setting in which the ruling class confirms its members’ belonging: club comparsas by age, from children to the married and today up to people in their sixties, and the “Carnaval y Caridad” festival since 1964.",
+            "de": "Die Nutzung des Karnevals als Bühne, auf der die herrschende Klasse die Zugehörigkeit ihrer Mitglieder bestätigt: Club-Comparsas nach Alter, von Kindern bis zu Verheirateten und heute bis zu Sechzigjährigen, und seit 1964 das Festival „Carnaval y Caridad“."
+          },
+          "texto": {
+            "es": [
+              "socialización",
+              "Leer la fiesta como una escuela."
+            ],
+            "en": [
+              "socialisation",
+              "Read the feast as a school."
+            ],
+            "de": [
+              "Sozialisation",
+              "Das Fest als Schule lesen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "estratificacion-carnavalesca",
+      "etiqueta": {
+        "es": "Estratificación del carnaval",
+        "en": "Stratification of carnival",
+        "de": "Schichtung des Karnevals"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#recintos",
+          "secciones": [
+            "recintos"
+          ],
+          "def": {
+            "es": "La división de la fiesta en clases de primera, segunda y tercera o popular, cada una con su lugar y sus diversiones: el club, la casa, la cumbiamba y el salón burrero. Friedemann la ve como reminiscencia de los bailes coloniales separados por pigmentación.",
+            "en": "The division of the feast into first, second and third or popular classes, each with its place and its pleasures: the club, the home, the cumbiamba and the salón burrero. Friedemann sees it as a reminiscence of the colonial dances separated by pigmentation.",
+            "de": "Die Teilung des Festes in Klassen ersten, zweiten und dritten Ranges oder Volksklasse, jede mit ihrem Ort und ihren Vergnügen: der Club, das Haus, die Cumbiamba und der Salón burrero. Friedemann sieht darin einen Nachklang der nach Pigmentierung getrennten Kolonialbälle."
+          },
+          "texto": {
+            "es": [
+              "estratificación del carnaval"
+            ],
+            "en": [
+              "stratification of carnival"
+            ],
+            "de": [
+              "Schichtung des Karnevals"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pigmentacion",
+      "etiqueta": {
+        "es": "Pigmentación",
+        "en": "Pigmentation",
+        "de": "Pigmentierung"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#recintos",
+          "secciones": [
+            "recintos"
+          ],
+          "def": {
+            "es": "El criterio colonial de estratificación que separaba en Cartagena el baile de las blancas, el de las pardas y el de las negras libres. Ya no es básico en Barranquilla, dice Friedemann, pero las clases dominantes siguen prefiriendo los rasgos claros, también en sus reinas.",
+            "en": "The colonial criterion of stratification that in Cartagena separated the dance of white women, that of the pardas and that of free black women. It is no longer basic in Barranquilla, Friedemann says, but the ruling classes still prefer light features, in their queens too.",
+            "de": "Das koloniale Schichtungskriterium, das in Cartagena den Ball der Weißen, den der Pardas und den der freien Schwarzen trennte. In Barranquilla ist es nicht mehr grundlegend, sagt Friedemann, doch die herrschenden Klassen bevorzugen weiter helle Züge, auch bei ihren Königinnen."
+          },
+          "texto": {
+            "es": [
+              "huella de la pigmentación"
+            ],
+            "en": [
+              "trace of pigmentation"
+            ],
+            "de": [
+              "Spur der Pigmentierung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "democratizacion-del-carnaval",
+      "etiqueta": {
+        "es": "Democratización del carnaval",
+        "en": "Democratisation of carnival",
+        "de": "Demokratisierung des Karnevals"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#democratizacion",
+          "secciones": [
+            "democratizacion"
+          ],
+          "def": {
+            "es": "El proceso por el que, según Friedemann, la fiesta pasó de celebración elitista a jolgorio popular: las expresiones de los barrios entran a los clubes, como el Garabato desde 1938, y los barrios reciben reinas propias desde 1943.",
+            "en": "The process by which, according to Friedemann, the feast went from elitist celebration to popular revelry: neighbourhood expressions enter the clubs, like the Garabato from 1938, and the neighbourhoods get queens of their own from 1943.",
+            "de": "Der Prozess, durch den das Fest laut Friedemann von einer elitären Feier zum Volksfest wurde: Ausdrucksformen der Viertel gelangen in die Clubs, wie der Garabato seit 1938, und die Viertel erhalten ab 1943 eigene Königinnen."
+          },
+          "texto": {
+            "es": [
+              "democratización de la fiesta"
+            ],
+            "en": [
+              "democratisation of the feast"
+            ],
+            "de": [
+              "Demokratisierung des Festes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clientelismo",
+      "etiqueta": {
+        "es": "Clientelismo",
+        "en": "Clientelism",
+        "de": "Klientelismus"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#democratizacion",
+          "secciones": [
+            "democratizacion"
+          ],
+          "def": {
+            "es": "El uso político del carnaval desde la junta permanente de 1962: reinas populares elegidas por votos vendidos, concejales que reparten auxilios y una fiesta convertida en estrategia de caza de votos.",
+            "en": "The political use of carnival since the permanent board of 1962: popular queens elected by votes sold, councillors handing out subsidies and a feast turned into a vote-hunting strategy.",
+            "de": "Die politische Nutzung des Karnevals seit dem ständigen Ausschuss von 1962: Volksköniginnen durch verkaufte Stimmen gewählt, Stadträte, die Zuschüsse verteilen, und ein Fest als Strategie des Stimmenfangs."
+          },
+          "texto": {
+            "es": [
+              "redes clientelistas"
+            ],
+            "en": [
+              "clientelist networks"
+            ],
+            "de": [
+              "klientelistische Netze"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producto-cultural",
+      "etiqueta": {
+        "es": "Producto cultural",
+        "en": "Cultural product",
+        "de": "Kulturprodukt"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#democratizacion",
+          "secciones": [
+            "democratizacion"
+          ],
+          "def": {
+            "es": "El riesgo que Friedemann ve en Río, con sus escuelas de samba convertidas en fábricas de danza, y que empieza en Barranquilla cuando la fiesta se define como espectáculo dirigido por una corporación, con desfiles formalizados y patrocinadores.",
+            "en": "The risk Friedemann sees in Rio, with its samba schools turned into dance factories, and which begins in Barranquilla when the feast defines itself as a spectacle directed by a corporation, with formalised parades and sponsors.",
+            "de": "Die Gefahr, die Friedemann in Rio sieht, wo Sambaschulen zu Tanzfabriken wurden, und die in Barranquilla beginnt, wenn sich das Fest als von einer Korporation gelenktes Schauspiel versteht, mit formalisierten Umzügen und Sponsoren."
+          },
+          "texto": {
+            "es": [
+              "espectáculo dirigido"
+            ],
+            "en": [
+              "directed spectacle"
+            ],
+            "de": [
+              "gelenktes Schauspiel"
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#espectaculo",
+          "secciones": [
+            "espectaculo",
+            "postura"
+          ],
+          "def": {
+            "es": "La escuela de samba de hoy como producto de la industria cultural: un entretenimiento que la clase media urbana y la burguesía disfrutan como bien de consumo, mientras el antiguo participante se vuelve un extraño en su propio entorno.",
+            "en": "Today’s samba school as a product of the cultural industry: entertainment that the urban middle class and the bourgeoisie enjoy as a consumer good, while the former participant becomes a stranger in his own surroundings.",
+            "de": "Die heutige Sambaschule als Produkt der Kulturindustrie: eine Unterhaltung, die städtische Mittelschicht und Bürgertum als Konsumgut genießen, während der frühere Teilnehmer in seiner eigenen Umgebung fremd wird."
+          },
+          "texto": {
+            "es": [
+              "producto de la industria cultural",
+              "Seguir el dinero."
+            ],
+            "en": [
+              "product of the cultural industry",
+              "Follow the money."
+            ],
+            "de": [
+              "Produkt der Kulturindustrie",
+              "Dem Geld folgen."
+            ]
+          }
+        },
+        {
+          "teoria": "reyes",
+          "href": "theory-reyes.html#valvula",
+          "secciones": [
+            "valvula",
+            "postura"
+          ],
+          "def": {
+            "es": "El riesgo que Reyes y otros estudiosos ven en el carnaval reglamentado: quedar convertido en espectáculo de gracia y baile, en producto turístico o mediático, y perder su aliento de fiesta participativa y liberadora.",
+            "en": "The risk Reyes and other scholars see in a regulated carnival: being turned into a show of wit and dance, a tourist or media product, and losing its breath as a participatory, liberating feast.",
+            "de": "Die Gefahr, die Reyes und andere Kenner im reglementierten Karneval sehen: zum Schauspiel aus Witz und Tanz, zum Tourismus- oder Medienprodukt zu werden und den Atem eines beteiligenden, befreienden Festes zu verlieren."
+          },
+          "texto": {
+            "es": [
+              "producto turístico o mediático",
+              "Contar quién baila y quién mira."
+            ],
+            "en": [
+              "tourist or media product",
+              "Count who dances and who watches."
+            ],
+            "de": [
+              "Tourismus- oder Medienprodukt",
+              "Zählen, wer tanzt und wer zuschaut."
+            ]
+          }
+        },
+        {
+          "teoria": "schechner",
+          "href": "theory-schechner.html#polos",
+          "secciones": [
+            "polos"
+          ],
+          "def": {
+            "es": "Tras el petróleo, el carnaval es la segunda fuente de valor de Trinidad: un recurso cultural que gobierno, empresas y estudiosos quieren entender, difundir, explotar y vender.",
+            "en": "After oil, carnival is Trinidad’s second source of value: a cultural resource that government, businesses and scholars want to understand, broadcast, exploit and sell.",
+            "de": "Nach dem Erdöl ist der Karneval Trinidads zweite Wertquelle: eine kulturelle Ressource, die Regierung, Unternehmen und Wissenschaft verstehen, verbreiten, ausbeuten und verkaufen wollen."
+          },
+          "texto": {
+            "es": [
+              "«producto cultural»"
+            ],
+            "en": [
+              "“cultural product”"
+            ],
+            "de": [
+              "„Kulturprodukt“"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "popularizacion-inducida",
+      "etiqueta": {
+        "es": "Popularización inducida",
+        "en": "Induced popularisation",
+        "de": "Herbeigeführte Popularisierung"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#democratizacion",
+          "secciones": [
+            "democratizacion",
+            "postura"
+          ],
+          "def": {
+            "es": "La conclusión de Friedemann: el carnaval de Barranquilla se volvió popular no solo desde abajo, sino también porque juntas, políticos y patrocinadores usaron las tradiciones de los barrios en sus estrategias de dominio.",
+            "en": "Friedemann’s conclusion: the Barranquilla carnival became popular not only from below, but also because boards, politicians and sponsors used the neighbourhoods’ traditions in their strategies of domination.",
+            "de": "Friedemanns Schluss: Der Karneval von Barranquilla wurde nicht nur von unten volkstümlich, sondern auch, weil Ausschüsse, Politiker und Sponsoren die Traditionen der Viertel in ihren Herrschaftsstrategien nutzten."
+          },
+          "texto": {
+            "es": [
+              "proceso de popularización ha sido inducido",
+              "Preguntar quién popularizó lo popular."
+            ],
+            "en": [
+              "process of popularisation has been induced",
+              "Ask who popularised the popular."
+            ],
+            "de": [
+              "Prozess der Popularisierung herbeigeführt worden",
+              "Fragen, wer das Volkstümliche volkstümlich gemacht hat."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "individualizacion",
+      "etiqueta": {
+        "es": "Individualización de lo colectivo",
+        "en": "Individualisation of the collective",
+        "de": "Vereinzelung des Kollektiven"
+      },
+      "teorias": [
+        {
+          "teoria": "friedemann",
+          "href": "theory-friedemann.html#mascaras",
+          "secciones": [
+            "mascaras",
+            "postura"
+          ],
+          "def": {
+            "es": "El efecto de los premios a los disfraces: al galardonar al congo por separado, la junta lo sacó del conjunto de la danza, resquebrajó su estructura y llevó a tigres, toros y perros a convertirse en hombres-congos.",
+            "en": "The effect of prizes for costumes: by rewarding the congo separately, the board took him out of the dance ensemble, cracked its structure and led tigers, bulls and dogs to turn into men-congos.",
+            "de": "Die Wirkung der Kostümpreise: Indem der Ausschuss den Congo einzeln prämierte, löste er ihn aus dem Ensemble des Tanzes, zerbrach dessen Struktur und brachte Tiger, Stiere und Hunde dazu, zu Männer-Congos zu werden."
+          },
+          "texto": {
+            "es": [
+              "individualizaron las expresiones colectivas",
+              "Desconfiar de los premios que separan."
+            ],
+            "en": [
+              "individualised collective expressions",
+              "Be wary of prizes that separate."
+            ],
+            "de": [
+              "vereinzelten kollektive Ausdrucksformen",
+              "Preisen misstrauen, die trennen."
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "religion-del-carnaval",
       "etiqueta": {
         "es": "Religión del carnaval",
@@ -4898,85 +5973,6 @@
       ]
     },
     {
-      "id": "carnaval-y-cuaresma",
-      "etiqueta": {
-        "es": "Carnaval y Cuaresma",
-        "en": "Carnival and Lent",
-        "de": "Karneval und Fastenzeit"
-      },
-      "teorias": [
-        {
-          "teoria": "gaignebet",
-          "href": "theory-gaignebet.html#comida",
-          "secciones": [
-            "comida"
-          ],
-          "def": {
-            "es": "Para Gaignebet, la Cuaresma es la esposa y después la viuda de Carnaval: no un duelo de valores, sino un relevo en el calendario de cuarenta días.",
-            "en": "For Gaignebet, Lent is Carnival’s wife and later his widow: not a duel of values but a relay in the forty-day calendar.",
-            "de": "Für Gaignebet ist die Fastenzeit die Frau und später die Witwe des Karnevals: kein Duell von Werten, sondern eine Ablösung im Vierzigtagekalender."
-          },
-          "texto": {
-            "es": [
-              "Carnaval y Cuaresma"
-            ],
-            "en": [
-              "Carnival and Lent"
-            ],
-            "de": [
-              "Karneval und Fastenzeit"
-            ]
-          }
-        },
-        {
-          "teoria": "kinser",
-          "href": "theory-kinser.html#tapinos",
-          "secciones": [
-            "tapinos"
-          ],
-          "def": {
-            "es": "Para Kinser, las dos estaciones no son opuestos separados sino una pareja: el carnaval está preñado de Cuaresma y solo se entiende junto a ella.",
-            "en": "For Kinser the two seasons are not separate opposites but a pair: carnival is pregnant with Lent and only makes sense alongside it.",
-            "de": "Für Kinser sind die beiden Zeiten keine getrennten Gegensätze, sondern ein Paar: Der Karneval ist mit der Fastenzeit schwanger und nur mit ihr zu verstehen."
-          },
-          "texto": {
-            "es": [
-              "Carnaval"
-            ],
-            "en": [
-              "Carnival"
-            ],
-            "de": [
-              "Karneval"
-            ]
-          }
-        },
-        {
-          "teoria": "reyes",
-          "href": "theory-reyes.html#origenes",
-          "secciones": [
-            "origenes"
-          ],
-          "def": {
-            "es": "Con Caro Baroja, Reyes ve el carnaval como hijo pródigo del cristianismo: sin la Cuaresma no existiría en su forma concreta. Es una permisión de la transgresión sin consecuencias, siempre que se respete su tiempo.",
-            "en": "With Caro Baroja, Reyes sees carnival as the prodigal son of Christianity: without Lent it would not exist in its concrete form. It is a permission for transgression without consequences, as long as its time is respected.",
-            "de": "Mit Caro Baroja sieht Reyes den Karneval als verlorenen Sohn des Christentums: Ohne die Fastenzeit gäbe es ihn nicht in seiner konkreten Form. Er ist eine Erlaubnis zur Überschreitung ohne Folgen, solange seine Zeit geachtet wird."
-          },
-          "texto": {
-            "es": [
-              "Cuaresma"
-            ],
-            "en": [
-              "Lent"
-            ],
-            "de": [
-              "Fastenzeit"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "gargantua",
       "etiqueta": {
         "es": "Gargantúa",
@@ -5588,89 +6584,6 @@
             ],
             "de": [
               "Zwillingsmythologien"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "rey-de-carnaval",
-      "etiqueta": {
-        "es": "Rey de carnaval",
-        "en": "Carnival king",
-        "de": "Karnevalskönig"
-      },
-      "teorias": [
-        {
-          "teoria": "ivanov",
-          "href": "theory-ivanov.html#gemelos",
-          "secciones": [
-            "gemelos",
-            "postura"
-          ],
-          "def": {
-            "es": "El rey estacional y sustituto de la fiesta. Ivanov lo reconoce en Yima, el «rey gemelo» iranio que instituye el Año Nuevo, y lo enlaza con el motivo de la muerte del rey sagrado o de su sustituto.",
-            "en": "The seasonal, substitute king of the feast. Ivanov recognises him in Yima, the Iranian “twin-king” who establishes the New Year, and links him to the motif of the slaying of the sacred king or his substitute.",
-            "de": "Der jahreszeitliche Ersatzkönig des Festes. Iwanow erkennt ihn in Yima, dem iranischen „Zwillingskönig“, der das Neujahr stiftet, und verbindet ihn mit dem Motiv der Tötung des heiligen Königs oder seines Stellvertreters."
-          },
-          "texto": {
-            "es": [
-              "rey de carnaval",
-              "Seguir al rey hasta el final."
-            ],
-            "en": [
-              "carnival king",
-              "Follow the king to the end."
-            ],
-            "de": [
-              "Karnevalskönig",
-              "Dem König bis zum Ende folgen."
-            ]
-          }
-        },
-        {
-          "teoria": "rector",
-          "href": "theory-rector.html#momo",
-          "secciones": [
-            "momo"
-          ],
-          "def": {
-            "es": "El Rei Momo, que no destaca por su agilidad sino por su peso: un rey bufón, amo y esclavo, viejo y niño. Rector lo opone al Cidadão Samba, el título del mejor sambista, y recuerda el decreto que en 1936 depuso al rey.",
-            "en": "Rei Momo, who stands out not for agility but for weight: a buffoon king, master and slave, old man and child. Rector contrasts him with the Cidadão Samba, the title of the best sambista, and recalls the decree that deposed the king in 1936.",
-            "de": "Rei Momo, der nicht durch Gewandtheit, sondern durch Gewicht auffällt: ein Narrenkönig, Herr und Sklave, Greis und Kind. Rector stellt ihn dem Cidadão Samba gegenüber, dem Titel des besten Sambistas, und erinnert an das Dekret, das 1936 den König absetzte."
-          },
-          "texto": {
-            "es": [
-              "rey del carnaval"
-            ],
-            "en": [
-              "king of carnival"
-            ],
-            "de": [
-              "König des Karnevals"
-            ]
-          }
-        },
-        {
-          "teoria": "reyes",
-          "href": "theory-reyes.html#extraordinario",
-          "secciones": [
-            "extraordinario"
-          ],
-          "def": {
-            "es": "La figura en la que culmina la inversión: un rey de carnaval que reemplaza simbólicamente a la autoridad durante la fiesta. Viene del rey de las Saturnales; en Barranquilla es el rey Momo.",
-            "en": "The figure in which inversion culminates: a carnival king who symbolically replaces authority during the feast. He descends from the king of the Saturnalia; in Barranquilla he is King Momo.",
-            "de": "Die Figur, in der die Umkehrung gipfelt: ein Karnevalskönig, der die Obrigkeit während des Festes symbolisch ersetzt. Er stammt vom König der Saturnalien ab; in Barranquilla ist es König Momo."
-          },
-          "texto": {
-            "es": [
-              "rey del carnaval"
-            ],
-            "en": [
-              "carnival king"
-            ],
-            "de": [
-              "Karnevalskönigs"
             ]
           }
         }
@@ -6588,93 +7501,6 @@
       ]
     },
     {
-      "id": "producto-cultural",
-      "etiqueta": {
-        "es": "Producto cultural",
-        "en": "Cultural product",
-        "de": "Kulturprodukt"
-      },
-      "teorias": [
-        {
-          "teoria": "rector",
-          "href": "theory-rector.html#espectaculo",
-          "secciones": [
-            "espectaculo",
-            "postura"
-          ],
-          "def": {
-            "es": "La escuela de samba de hoy como producto de la industria cultural: un entretenimiento que la clase media urbana y la burguesía disfrutan como bien de consumo, mientras el antiguo participante se vuelve un extraño en su propio entorno.",
-            "en": "Today’s samba school as a product of the cultural industry: entertainment that the urban middle class and the bourgeoisie enjoy as a consumer good, while the former participant becomes a stranger in his own surroundings.",
-            "de": "Die heutige Sambaschule als Produkt der Kulturindustrie: eine Unterhaltung, die städtische Mittelschicht und Bürgertum als Konsumgut genießen, während der frühere Teilnehmer in seiner eigenen Umgebung fremd wird."
-          },
-          "texto": {
-            "es": [
-              "producto de la industria cultural",
-              "Seguir el dinero."
-            ],
-            "en": [
-              "product of the cultural industry",
-              "Follow the money."
-            ],
-            "de": [
-              "Produkt der Kulturindustrie",
-              "Dem Geld folgen."
-            ]
-          }
-        },
-        {
-          "teoria": "reyes",
-          "href": "theory-reyes.html#valvula",
-          "secciones": [
-            "valvula",
-            "postura"
-          ],
-          "def": {
-            "es": "El riesgo que Reyes y otros estudiosos ven en el carnaval reglamentado: quedar convertido en espectáculo de gracia y baile, en producto turístico o mediático, y perder su aliento de fiesta participativa y liberadora.",
-            "en": "The risk Reyes and other scholars see in a regulated carnival: being turned into a show of wit and dance, a tourist or media product, and losing its breath as a participatory, liberating feast.",
-            "de": "Die Gefahr, die Reyes und andere Kenner im reglementierten Karneval sehen: zum Schauspiel aus Witz und Tanz, zum Tourismus- oder Medienprodukt zu werden und den Atem eines beteiligenden, befreienden Festes zu verlieren."
-          },
-          "texto": {
-            "es": [
-              "producto turístico o mediático",
-              "Contar quién baila y quién mira."
-            ],
-            "en": [
-              "tourist or media product",
-              "Count who dances and who watches."
-            ],
-            "de": [
-              "Tourismus- oder Medienprodukt",
-              "Zählen, wer tanzt und wer zuschaut."
-            ]
-          }
-        },
-        {
-          "teoria": "schechner",
-          "href": "theory-schechner.html#polos",
-          "secciones": [
-            "polos"
-          ],
-          "def": {
-            "es": "Tras el petróleo, el carnaval es la segunda fuente de valor de Trinidad: un recurso cultural que gobierno, empresas y estudiosos quieren entender, difundir, explotar y vender.",
-            "en": "After oil, carnival is Trinidad’s second source of value: a cultural resource that government, businesses and scholars want to understand, broadcast, exploit and sell.",
-            "de": "Nach dem Erdöl ist der Karneval Trinidads zweite Wertquelle: eine kulturelle Ressource, die Regierung, Unternehmen und Wissenschaft verstehen, verbreiten, ausbeuten und verkaufen wollen."
-          },
-          "texto": {
-            "es": [
-              "«producto cultural»"
-            ],
-            "en": [
-              "“cultural product”"
-            ],
-            "de": [
-              "„Kulturprodukt“"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "competencia-y-jerarquia",
       "etiqueta": {
         "es": "Competencia y jerarquía",
@@ -7401,39 +8227,6 @@
             ],
             "de": [
               "außerordentliche Zeit"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "cabildos-de-nacion",
-      "etiqueta": {
-        "es": "Cabildos de nación",
-        "en": "Cabildos de nación",
-        "de": "Cabildos de nación"
-      },
-      "teorias": [
-        {
-          "teoria": "reyes",
-          "href": "theory-reyes.html#barranquilla",
-          "secciones": [
-            "barranquilla"
-          ],
-          "def": {
-            "es": "Las organizaciones étnicas de las personas esclavizadas de Cartagena y sus alrededores, donde se mantuvieron danzas y celebraciones de origen africano. Según Buelvas y Reyes, de ellas vienen los congos, el torito y las cumbiambas del carnaval de Barranquilla.",
-            "en": "The ethnic organisations of the enslaved people of Cartagena and its surroundings, where dances and celebrations of African origin were kept alive. According to Buelvas and Reyes, the congos, the torito and the cumbiambas of the Barranquilla carnival come from them.",
-            "de": "Die ethnischen Organisationen der Versklavten von Cartagena und Umgebung, in denen Tänze und Feiern afrikanischen Ursprungs bewahrt wurden. Nach Buelvas und Reyes stammen von ihnen die Congos, der Torito und die Cumbiambas des Karnevals von Barranquilla."
-          },
-          "texto": {
-            "es": [
-              "cabildos de nación"
-            ],
-            "en": [
-              "cabildos de nación"
-            ],
-            "de": [
-              "Cabildos de nación"
             ]
           }
         }
@@ -8570,6 +9363,120 @@
       "a": "hiperbajtinismo",
       "tipo": "cuestiona",
       "teoria": "eco"
+    },
+    {
+      "de": "folclore",
+      "a": "elitelore",
+      "tipo": "opuesto",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "elitelore",
+      "a": "estratificacion-carnavalesca",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "arte-popular",
+      "a": "estratificacion-carnavalesca",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "capuchon",
+      "a": "recintos-y-calle",
+      "tipo": "cuestiona",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "saturnales",
+      "a": "carnaval-y-cuaresma",
+      "tipo": "precede",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "vernaculo-y-veneciano",
+      "a": "recintos-y-calle",
+      "tipo": "precede",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "cabildos-de-nacion",
+      "a": "marco-cristiano",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "carnaval-rural",
+      "a": "zona-carnestolendica",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "rey-de-carnaval",
+      "a": "personaje-simbolo",
+      "tipo": "encarna",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "recintos-y-calle",
+      "a": "estratificacion-carnavalesca",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "xenofilia",
+      "a": "elitelore",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "socializacion-de-clase",
+      "a": "elitelore",
+      "tipo": "parte-de",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "pigmentacion",
+      "a": "estratificacion-carnavalesca",
+      "tipo": "precede",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "democratizacion-del-carnaval",
+      "a": "recintos-y-calle",
+      "tipo": "cuestiona",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "clientelismo",
+      "a": "democratizacion-del-carnaval",
+      "tipo": "limita",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "producto-cultural",
+      "a": "folclore",
+      "tipo": "limita",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "popularizacion-inducida",
+      "a": "democratizacion-del-carnaval",
+      "tipo": "cuestiona",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "mascara",
+      "a": "folclore",
+      "tipo": "encarna",
+      "teoria": "friedemann"
+    },
+    {
+      "de": "individualizacion",
+      "a": "mascara",
+      "tipo": "limita",
+      "teoria": "friedemann"
     },
     {
       "de": "religion-del-carnaval",
