@@ -737,7 +737,7 @@ function Library() {
   const [qi, setQi] = useState(-1);
   React.useEffect(() => {
     if (ready) return;
-    const go = () => Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=4"), loadScriptOnce("js/conceptos-teoria.js?v=5")]).then(() => setReady(true)).catch(() => {});
+    const go = () => Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=11"), loadScriptOnce("js/conceptos-teoria.js?v=5")]).then(() => setReady(true)).catch(() => {});
     if (!("IntersectionObserver" in window)) { go(); return; }
     const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); go(); } }, { rootMargin: "600px 0px" });
     io.observe(ref.current);
