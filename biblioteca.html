@@ -388,7 +388,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 <script src="js/biblioteca-datos.js?v=8"></script>
 <script>(function(){
 var LS=["es","en","de"],B=window.BIBLIOTECA,CT=window.CONCEPTOS_TEORIA||{conceptos:[]};
-var FU=B.fuentes,TE=B.temas,CI=B.citas,TO=B.tonos;
+var FU=B.fuentes.slice().sort(function(a,b){return a.apellido.localeCompare(b.apellido,"es")}),TE=B.temas,CI=B.citas,TO=B.tonos;
 var fById={},tById={},cLbl={};FU.forEach(function(f){fById[f.id]=f});TE.forEach(function(t){tById[t.id]=t});CT.conceptos.forEach(function(c){cLbl[c.id]=c.etiqueta});
 CI.forEach(function(q){q.src=fById[q.f]});
 CI.slice().sort(function(a,b){return a.f===b.f?a.p-b.p:FU.indexOf(a.src)-FU.indexOf(b.src)}).forEach(function(q,i){q.n=i+1});
