@@ -172,6 +172,8 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .bb-act button{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;padding:0;color:var(--ink-soft);cursor:pointer}
 .bb-act button:hover{color:var(--pink-text)}
 .bb-empty{font-family:var(--serif);font-size:1.1rem;color:var(--ink-soft);text-align:center;padding:60px 0}
+.bb-more{display:flex;flex-direction:column;align-items:center;gap:8px;margin:8px 0 10px}
+.bb-more small{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
 
 /* ---- contrapunto ---- */
 .bb-duo-t{margin:34px 0 14px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:8px}
@@ -411,6 +413,7 @@ var TX={
  p:{es:"p.",en:"p.",de:"S."},copy:{es:"Copiar cita",en:"Copy citation",de:"Zitat kopieren"},link:{es:"Enlace",en:"Link",de:"Link"},zoom:{es:"Ampliar",en:"Enlarge",de:"Vergrößern"},
  copied:{es:"Copiado",en:"Copied",de:"Kopiert"},linkC:{es:"Enlace copiado",en:"Link copied",de:"Link kopiert"},
  graph:{es:"Ver en el grafo",en:"See in the graph",de:"Im Graphen ansehen"},
+ more:{es:"Cargar más citas",en:"Load more quotations",de:"Weitere Zitate laden"},left:{es:"quedan",en:"remaining",de:"übrig"},shown:{es:"a la vista",en:"shown",de:"sichtbar"},
  none:{es:"Ninguna cita coincide con estos filtros.",en:"No quotation matches these filters.",de:"Kein Zitat passt zu diesen Filtern."},
  noneSide:{es:"Ninguna cita de esta fuente en este tema (todavía).",en:"No quotation from this source on this theme (yet).",de:"Kein Zitat dieser Quelle zu diesem Thema (noch nicht)."},
  q:{es:"Buscar en las citas: risa, máscara, Saturnales…",en:"Search the quotations: laughter, mask, Saturnalia…",de:"In den Zitaten suchen: Lachen, Maske, Saturnalien…"},
@@ -528,8 +531,13 @@ function bindCards(root){
 var byId={};CI.forEach(function(q){byId[q.id]=q});
 
 /* ---- vistas ---- */
-var current=[];
+var current=[],PAGE=24,shown=PAGE,listKey="";
+function batch(list,a,b){return '<div class="bb-cards">'+list.slice(a,b).map(function(q,i){return card(q,i)}).join("")+'</div>'}
+function moreBtn(list){var r=list.length-shown;return r>0?'<div class="bb-more"><button type="button" class="bb-btn ghost" id="bb-more">'+esc(tl(TX.more))+' (+'+Math.min(PAGE,r)+')</button><small>'+shown+' '+esc(tl(TX.shown))+' · '+r+' '+esc(tl(TX.left))+'</small></div>':''}
+function bindMore(out,list){var b=document.getElementById("bb-more");if(!b)return;b.onclick=function(){var a=shown;shown=Math.min(list.length,shown+PAGE);var w=b.parentNode,tmp=document.createElement("div");tmp.innerHTML=batch(list,a,shown);var blk=tmp.firstChild;w.parentNode.insertBefore(blk,w);bindCards(blk);w.remove();tmp.innerHTML=moreBtn(list);if(tmp.firstChild){out.appendChild(tmp.firstChild);bindMore(out,list)}var f=blk.querySelector(".bb-card button, .bb-card a");if(f)f.focus({preventScroll:true})}}
+function showUpTo(id){var i=current.findIndex(function(q){return q.id===id});if(i>=shown){shown=Math.ceil((i+1)/PAGE)*PAGE;render()}}
 function render(){var out=document.getElementById("bb-out"),list=sorted(base());current=list;status(list);
+ var key=list.map(function(q){return q.id}).join();if(key!==listKey){listKey=key;shown=PAGE}
  [].forEach.call(document.querySelectorAll("#bb-views button"),function(b){b.classList.toggle("on",b.dataset.v===S.vista);b.setAttribute("aria-selected",b.dataset.v===S.vista)});
  if(S.vista==="quien"){quiz(out,list);return}
  if(!list.length){out.innerHTML='<p class="bb-empty">'+esc(tl(TX.none))+'</p>';return}
@@ -540,7 +548,8 @@ function render(){var out=document.getElementById("bb-out"),list=sorted(base());
    return '<div class="bb-duo-t"><h3><i style="background:'+th.color+'"></i>'+esc(tl(th.etiqueta))+'</h3><p>'+esc(tl(th.desc))+'</p></div>'+
     (srcs.length>1?'<div class="bb-duo n'+srcs.length+'">'+srcs.map(function(f,j){return (j?'<div class="mid"><span>vs</span></div>':'')+colHtml(f,cols[j],j===0?"l":j===srcs.length-1?"r":"m")}).join("")+'</div>':'<div class="bb-cards">'+cols[0].map(function(q){return card(q,k++)}).join("")+'</div>')}).join("");
   bindCards(out);return}
- out.innerHTML='<div class="bb-cards">'+list.map(card).join("")+'</div>';bindCards(out);
+ var h="";for(var a=0;a<Math.min(shown,list.length);a+=PAGE)h+=batch(list,a,Math.min(a+PAGE,shown,list.length));
+ out.innerHTML=h+moreBtn(list);bindCards(out);bindMore(out,list);
 }
 
 /* ---- ¿quién lo dijo? ---- */
@@ -623,7 +632,7 @@ function set(l,save){document.documentElement.setAttribute("data-lang",l);docume
 
 nums();set(L(),false);
 /* enlace directo a una ficha: #c-id */
-var h=location.hash.replace(/^#c-/,"");if(h&&byId[h]){if(base().indexOf(byId[h])<0){S.tema=S.fuente=S.tono=S.c=S.q="";S.cap=0;qIn.value="";update()}setTimeout(function(){var el=document.getElementById("c-"+h);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash")}},300)}
+var h=location.hash.replace(/^#c-/,"");if(h&&byId[h]){if(base().indexOf(byId[h])<0){S.tema=S.fuente=S.tono=S.c=S.q="";S.cap=0;qIn.value="";update()}showUpTo(h);setTimeout(function(){var el=document.getElementById("c-"+h);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash")}},300)}
 })()</script>
 <script src="js/to-top.js?v=2" defer></script><script src="js/search.js?v=15" defer></script>
 <script>(function(){var d=document.getElementById("bb-bib-d");function op(){if(location.hash==="#bibliografia"&&d){d.open=true}}window.addEventListener("hashchange",op);op();document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#bibliografia"]');if(a&&d){d.open=true}})})();</script>
