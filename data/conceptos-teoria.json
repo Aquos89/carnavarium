@@ -56,6 +56,24 @@
       "color": "#e2604c"
     },
     {
+      "id": "danow",
+      "href": "theory-danow.html",
+      "titulo": {
+        "es": "El carnaval de dos caras según Danow",
+        "en": "The two-faced carnival according to Danow",
+        "de": "Der doppelgesichtige Karneval nach Danow"
+      },
+      "autor": {
+        "es": "Danow",
+        "en": "Danow",
+        "de": "Danow"
+      },
+      "nombre": "David K. Danow",
+      "obra": "The Spirit of Carnival: Magical Realism and the Grotesque",
+      "anio": 1995,
+      "color": "#857428"
+    },
+    {
       "id": "eco",
       "href": "theory-eco.html",
       "titulo": {
@@ -343,6 +361,29 @@
             ],
             "de": [
               "die Maske"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#mascara",
+          "secciones": [
+            "mascara"
+          ],
+          "def": {
+            "es": "Para Danow, que cita a Bajtín, el tema más complejo de la cultura popular: crea la ilusión de la transformación. Siguiendo a Carpentier, cree que en parte viene de la naturaleza, del engaño y el disfraz de la selva.",
+            "en": "For Danow, quoting Bakhtin, the most complex theme of folk culture: it creates the illusion of transformation. Following Carpentier, he thinks it comes partly from nature, from the deceit and disguise of the jungle.",
+            "de": "Für Danow, der Bachtin zitiert, das komplexeste Thema der Volkskultur: Sie erzeugt die Illusion der Verwandlung. Mit Carpentier meint er, sie stamme zum Teil aus der Natur, aus Täuschung und Verkleidung des Urwalds."
+          },
+          "texto": {
+            "es": [
+              "máscara"
+            ],
+            "en": [
+              "mask"
+            ],
+            "de": [
+              "Maske"
             ]
           }
         },
@@ -1041,6 +1082,32 @@
           }
         },
         {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa",
+            "arquetipo"
+          ],
+          "def": {
+            "es": "El término de Bajtín que Danow usa para la literatura nacida de la Segunda Guerra Mundial: la cara oscura de lo carnavalesco, en la que la muerte ya no regenera y el reverso de la magia es el horror.",
+            "en": "Bakhtin’s term, which Danow uses for the literature born of the Second World War: the dark face of the carnivalesque, in which death no longer regenerates and the inverse of magic is horror.",
+            "de": "Bachtins Begriff, den Danow für die aus dem Zweiten Weltkrieg hervorgegangene Literatur verwendet: das dunkle Gesicht des Karnevalesken, in dem der Tod nicht mehr erneuert und die Kehrseite der Magie das Grauen ist."
+          },
+          "texto": {
+            "es": [
+              "realismo grotesco"
+            ],
+            "en": [
+              "grotesque realism",
+              "Grotesque realism"
+            ],
+            "de": [
+              "grotesken Realismus",
+              "groteske Realismus"
+            ]
+          }
+        },
+        {
           "teoria": "kinser",
           "href": "theory-kinser.html#bajtin",
           "secciones": [
@@ -1116,6 +1183,29 @@
             ],
             "de": [
               "„Kammergroteske“"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa"
+          ],
+          "def": {
+            "es": "Para Danow, que sigue a Bajtín, el grotesco que perdió la fuerza regeneradora de la risa y transmite miedo, un mundo ajeno y hostil. Lo acerca a la literatura de la Segunda Guerra Mundial, aunque el término le parece anacrónico para ella.",
+            "en": "For Danow, following Bakhtin, the grotesque that has lost the regenerative power of laughter and conveys fear, an alien and hostile world. He relates it to the literature of the Second World War, though he finds the term anachronistic for it.",
+            "de": "Für Danow, der Bachtin folgt, die Groteske, die die erneuernde Kraft des Lachens verloren hat und Angst vermittelt, eine fremde, feindliche Welt. Er rückt sie in die Nähe der Literatur des Zweiten Weltkriegs, hält den Begriff dafür aber für anachronistisch."
+          },
+          "texto": {
+            "es": [
+              "grotesco romántico"
+            ],
+            "en": [
+              "Romantic grotesque"
+            ],
+            "de": [
+              "romantischen Groteske"
             ]
           }
         }
@@ -1195,6 +1285,29 @@
             ],
             "de": [
               "Umkehrungen"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#mascara",
+          "secciones": [
+            "mascara"
+          ],
+          "def": {
+            "es": "Para Danow, las inversiones carnavalescas, que pueden no producir nada nuevo o volverse letales: la guerra, que según Wiesel se divierte y trastoca la ley y el orden, es su forma más extrema.",
+            "en": "For Danow, carnivalesque reversals, which may produce nothing new or turn deadly: war, which according to Wiesel has fun and overturns law and order, is their most extreme form.",
+            "de": "Für Danow die karnevalesken Umkehrungen, die nichts Neues hervorbringen oder tödlich werden können: Der Krieg, der sich nach Wiesel vergnügt und Gesetz und Ordnung umstürzt, ist ihre extremste Form."
+          },
+          "texto": {
+            "es": [
+              "mundo al revés"
+            ],
+            "en": [
+              "world upside down"
+            ],
+            "de": [
+              "verkehrte Welt"
             ]
           }
         },
@@ -2253,6 +2366,29 @@
               "lizenzierte Narr"
             ]
           }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#mascara",
+          "secciones": [
+            "mascara"
+          ],
+          "def": {
+            "es": "Para Danow, el payaso del circo, que según Ivanov continúa la antigua tradición del carnaval: el clown de Rabon, al que la Muerte admira, o el Adam de Kaniuk, obligado a hacer de perro en un campo de concentración.",
+            "en": "For Danow, the circus clown, who according to Ivanov continues the ancient carnival tradition: Rabon’s clown, whom Death admires, or Kaniuk’s Adam, forced to play a dog in a concentration camp.",
+            "de": "Für Danow der Zirkusclown, der nach Iwanow die alte Karnevalstradition fortsetzt: Rabons Clown, den der Tod bewundert, oder Kaniuks Adam, der im Konzentrationslager einen Hund spielen muss."
+          },
+          "texto": {
+            "es": [
+              "payaso"
+            ],
+            "en": [
+              "clown"
+            ],
+            "de": [
+              "Clown"
+            ]
+          }
         }
       ]
     },
@@ -2433,6 +2569,29 @@
           }
         },
         {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa"
+          ],
+          "def": {
+            "es": "Para Danow, la risa colectiva que en Wiesel o en Kaniuk no responde a lo gracioso sino al miedo: la misma estratagema popular contra el terror que Bajtín estudió en Rabelais.",
+            "en": "For Danow, the collective laughter that in Wiesel or Kaniuk responds not to what is funny but to fear: the same popular stratagem against terror that Bakhtin studied in Rabelais.",
+            "de": "Für Danow das kollektive Lachen, das bei Wiesel oder Kaniuk nicht auf das Komische, sondern auf die Angst antwortet: dieselbe volkstümliche List gegen den Schrecken, die Bachtin bei Rabelais untersuchte."
+          },
+          "texto": {
+            "es": [
+              "risa colectiva, como la que Bajtín celebra en Rabelais"
+            ],
+            "en": [
+              "collective laughter, like the laughter Bakhtin acclaims in Rabelais"
+            ],
+            "de": [
+              "kollektives Lachen wie das, das Bachtin bei Rabelais feiert"
+            ]
+          }
+        },
+        {
           "teoria": "gaignebet",
           "href": "theory-gaignebet.html#soplos",
           "secciones": [
@@ -2475,6 +2634,29 @@
             "es": "El rasgo decisivo de la risa carnavalesca: niega y afirma, amortaja y resucita al mismo tiempo.",
             "en": "The decisive trait of carnival laughter: it denies and affirms, buries and revives at the same time.",
             "de": "Der entscheidende Zug des karnevalesken Lachens: Es verneint und bejaht, begräbt und erweckt zugleich."
+          },
+          "texto": {
+            "es": [
+              "ambivalencia"
+            ],
+            "en": [
+              "ambivalence"
+            ],
+            "de": [
+              "Ambivalenz"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#jano",
+          "secciones": [
+            "jano"
+          ],
+          "def": {
+            "es": "Para Danow, que cita a Bajtín, el rasgo de todas las imágenes del carnaval, que unen los dos polos del cambio: nacimiento y muerte, bendición y maldición, juventud y vejez. Es el foco de todo su libro.",
+            "en": "For Danow, quoting Bakhtin, the feature of all carnival images, which unite both poles of change: birth and death, blessing and curse, youth and old age. It is the focal point of his whole book.",
+            "de": "Für Danow, der Bachtin zitiert, der Zug aller Karnevalsbilder, die beide Pole des Wandels vereinen: Geburt und Tod, Segen und Fluch, Jugend und Alter. Sie steht im Mittelpunkt seines ganzen Buches."
           },
           "texto": {
             "es": [
@@ -2541,6 +2723,29 @@
             ],
             "de": [
               "närrische Krönungen und Entthronungen"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#patriarca",
+          "secciones": [
+            "patriarca"
+          ],
+          "def": {
+            "es": "Para Danow, el rito que retrata El otoño del patriarca: el dictador es el payaso coronado de la tradición carnavalesca, gran tirano y gran chiste de la nación.",
+            "en": "For Danow, the rite portrayed in The Autumn of the Patriarch: the dictator is the clown crowned of the carnival tradition, the great tyrant and the great joke of the nation.",
+            "de": "Für Danow der Ritus, den Der Herbst des Patriarchen zeigt: Der Diktator ist der gekrönte Clown der karnevalesken Tradition, großer Tyrann und großer Witz der Nation."
+          },
+          "texto": {
+            "es": [
+              "coronar y derrocar"
+            ],
+            "en": [
+              "crowning and uncrowning"
+            ],
+            "de": [
+              "Krönung und Entthronung"
             ]
           }
         },
@@ -2632,6 +2837,29 @@
               "Erniedrigung"
             ]
           }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa"
+          ],
+          "def": {
+            "es": "El principio esencial del realismo grotesco según Bajtín, que Danow adopta para nombrar la literatura nacida de la guerra.",
+            "en": "The essential principle of grotesque realism according to Bakhtin, which Danow adopts to name the literature born of the war.",
+            "de": "Das wesentliche Prinzip des grotesken Realismus nach Bachtin, das Danow übernimmt, um die aus dem Krieg hervorgegangene Literatur zu benennen."
+          },
+          "texto": {
+            "es": [
+              "degradación"
+            ],
+            "en": [
+              "degradation"
+            ],
+            "de": [
+              "Erniedrigung"
+            ]
+          }
         }
       ]
     },
@@ -2663,6 +2891,29 @@
             ],
             "de": [
               "begraben und säen zugleich"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa"
+          ],
+          "def": {
+            "es": "La muerte que lleva al nacimiento, propia del grotesco medieval según Bajtín. Para Danow sigue presente en el realismo mágico y falta en la literatura del Holocausto, donde la muerte no regenera nada.",
+            "en": "Death that leads to birth, characteristic of the medieval grotesque according to Bakhtin. For Danow it is still present in magical realism and absent from Holocaust literature, where death regenerates nothing.",
+            "de": "Der Tod, der zur Geburt führt, nach Bachtin kennzeichnend für die mittelalterliche Groteske. Für Danow ist er im Magischen Realismus noch da und fehlt in der Holocaust-Literatur, wo der Tod nichts erneuert."
+          },
+          "texto": {
+            "es": [
+              "muerte que renueva"
+            ],
+            "en": [
+              "death that renews"
+            ],
+            "de": [
+              "erneuernde Tod"
             ]
           }
         },
@@ -2922,6 +3173,29 @@
               "bittere Seite"
             ]
           }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#jano",
+          "secciones": [
+            "jano"
+          ],
+          "def": {
+            "es": "Para Danow, el lado oscuro de lo carnavalesco: el potencial de violencia y muerte que acompaña siempre a su espíritu luminoso y que, en la literatura de la guerra, se vuelve dominante.",
+            "en": "For Danow, the dark side of the carnivalesque: the potential for violence and death that always accompanies its bright spirit and that becomes dominant in the literature of the war.",
+            "de": "Für Danow die dunkle Seite des Karnevalesken: das Potenzial an Gewalt und Tod, das seinen hellen Geist stets begleitet und in der Literatur des Krieges vorherrschend wird."
+          },
+          "texto": {
+            "es": [
+              "lado oscuro de lo carnavalesco"
+            ],
+            "en": [
+              "dark side of the carnivalesque"
+            ],
+            "de": [
+              "dunkle Seite des Karnevalesken"
+            ]
+          }
         }
       ]
     },
@@ -3116,6 +3390,29 @@
             ],
             "de": [
               "„Karnevalisierung“"
+            ]
+          }
+        },
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#espiritu",
+          "secciones": [
+            "espiritu"
+          ],
+          "def": {
+            "es": "Para Danow, lo carnavalesco: el espíritu del carnaval reflejado y refractado en la literatura, la «transposición del carnaval al lenguaje de la literatura» de Bajtín. Apoya lo insostenible, toma lo sobrenatural por natural y hace lo mágico tan posible como lo real.",
+            "en": "For Danow, the carnivalesque: the spirit of carnival reflected and refracted in literature, Bakhtin’s “transposition of carnival into the language of literature”. It supports the unsupportable, takes the supernatural as natural and makes the magical as viable as the real.",
+            "de": "Für Danow das Karnevaleske: der Geist des Karnevals, in der Literatur gespiegelt und gebrochen, Bachtins „Übertragung des Karnevals in die Sprache der Literatur“. Es stützt das Unhaltbare, nimmt das Übernatürliche als natürlich und macht das Magische so möglich wie das Wirkliche."
+          },
+          "texto": {
+            "es": [
+              "carnavalización de la literatura"
+            ],
+            "en": [
+              "carnivalisation of literature"
+            ],
+            "de": [
+              "Karnevalisierung der Literatur"
             ]
           }
         },
@@ -3529,6 +3826,892 @@
             ],
             "de": [
               "Kraft des Prosaischen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "espiritu-y-antiespiritu",
+      "etiqueta": {
+        "es": "Espíritu y antiespíritu",
+        "en": "Spirit and anti-spirit",
+        "de": "Geist und Ungeist"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#espiritu",
+          "secciones": [
+            "espiritu"
+          ],
+          "def": {
+            "es": "El doble espíritu que Danow ve en el carnaval: uno luminoso, que afirma la vida, y un gemelo demoníaco que a veces prefiere la muerte. Los dos están unidos de forma inseparable y dialogan entre sí.",
+            "en": "The double spirit Danow sees in carnival: a bright one that affirms life, and a demonic twin that sometimes favours death. The two are inextricably joined and in dialogue with each other.",
+            "de": "Der doppelte Geist, den Danow im Karneval sieht: ein heller, der das Leben bejaht, und ein dämonischer Zwilling, der manchmal den Tod bevorzugt. Beide sind untrennbar verbunden und stehen im Dialog."
+          },
+          "texto": {
+            "es": [
+              "espíritu y antiespíritu"
+            ],
+            "en": [
+              "spirit and anti-spirit"
+            ],
+            "de": [
+              "Geist und Ungeist"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cielo-e-infierno",
+      "etiqueta": {
+        "es": "Paraíso e infierno del carnaval",
+        "en": "Carnival heaven and carnival hell",
+        "de": "Karnevalshimmel und Karnevalshölle"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#espiritu",
+          "secciones": [
+            "espiritu"
+          ],
+          "def": {
+            "es": "La distinción de Bajtín a propósito de Dostoievski, que Danow amplía a dos literaturas del siglo XX: el realismo mágico latinoamericano como paraíso del carnaval y la literatura de la Segunda Guerra Mundial como su infierno.",
+            "en": "Bakhtin’s distinction regarding Dostoevsky, which Danow extends to two twentieth-century literatures: Latin American magical realism as carnival heaven and the literature of the Second World War as carnival hell.",
+            "de": "Bachtins Unterscheidung bei Dostojewski, die Danow auf zwei Literaturen des 20. Jahrhunderts ausweitet: den lateinamerikanischen Magischen Realismus als Karnevalshimmel und die Literatur des Zweiten Weltkriegs als Karnevalshölle."
+          },
+          "texto": {
+            "es": [
+              "el paraíso y el infierno del carnaval"
+            ],
+            "en": [
+              "carnival heaven and carnival hell"
+            ],
+            "de": [
+              "Karnevalshimmel und Karnevalshölle"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "realismo-magico",
+      "etiqueta": {
+        "es": "Realismo mágico",
+        "en": "Magical realism",
+        "de": "Magischer Realismus"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#espiritu",
+          "secciones": [
+            "espiritu",
+            "magico"
+          ],
+          "def": {
+            "es": "Para Danow, la cara luminosa de lo carnavalesco: la novela latinoamericana que presenta lo fantástico como cotidiano y ofrece una visión esperanzada de la vida, aunque el horror irrumpe a menudo en ella. La acerca al grotesco medieval y renacentista de Bajtín.",
+            "en": "For Danow, the bright face of the carnivalesque: the Latin American novel that presents the fantastic as commonplace and offers a hopeful vision of life, though horror often intrudes into it. He relates it to Bakhtin’s medieval and Renaissance grotesque.",
+            "de": "Für Danow das helle Gesicht des Karnevalesken: der lateinamerikanische Roman, der das Fantastische als alltäglich zeigt und eine hoffnungsvolle Sicht des Lebens bietet, auch wenn oft das Grauen einbricht. Er rückt ihn in die Nähe von Bachtins mittelalterlicher und Renaissance-Groteske."
+          },
+          "texto": {
+            "es": [
+              "realismo mágico"
+            ],
+            "en": [
+              "magical realism",
+              "Magical realism"
+            ],
+            "de": [
+              "Magischen Realismus",
+              "Magische Realismus"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cara-de-jano",
+      "etiqueta": {
+        "es": "Cara de Jano",
+        "en": "Janus face",
+        "de": "Janusgesicht"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#jano",
+          "secciones": [
+            "jano",
+            "postura"
+          ],
+          "def": {
+            "es": "El modelo de Danow para lo carnavalesco: una sola cara con dos lados, uno que ríe y otro que llora, uno que mira con asombro y otro con horror. El realismo mágico y el realismo grotesco son sus dos lados.",
+            "en": "Danow’s model for the carnivalesque: a single face with two sides, one that laughs and one that cries, one that gazes in wonder and one in horror. Magical realism and grotesque realism are its two sides.",
+            "de": "Danows Modell für das Karnevaleske: ein einziges Gesicht mit zwei Seiten, eine lachend, eine weinend, eine staunend, eine entsetzt. Der Magische und der groteske Realismus sind seine beiden Seiten."
+          },
+          "texto": {
+            "es": [
+              "cara de Jano",
+              "Mirar las dos caras a la vez."
+            ],
+            "en": [
+              "Janus face",
+              "Look at both faces at once."
+            ],
+            "de": [
+              "Janusgesichts",
+              "Beide Gesichter zugleich ansehen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "serpiente-que-se-muerde-la-cola",
+      "etiqueta": {
+        "es": "Serpiente que se come la cola",
+        "en": "Tail-eating serpent",
+        "de": "Schlange, die sich in den Schwanz beißt"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#jano",
+          "secciones": [
+            "jano"
+          ],
+          "def": {
+            "es": "La imagen que Danow toma de Nietzsche y de Jung para cerrar en un círculo el continuo entre la vida y la muerte: los dos extremos se tocan y a veces se superponen.",
+            "en": "The image Danow takes from Nietzsche and Jung to close the continuum between life and death into a circle: the two extremes meet and sometimes overlap.",
+            "de": "Das Bild, das Danow von Nietzsche und Jung übernimmt, um das Kontinuum zwischen Leben und Tod zum Kreis zu schließen: Die beiden Extreme berühren sich und überlagern sich manchmal."
+          },
+          "texto": {
+            "es": [
+              "serpiente que se come la cola"
+            ],
+            "en": [
+              "tail-eating serpent"
+            ],
+            "de": [
+              "Schlange, die sich in den Schwanz beißt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnaval-sangriento",
+      "etiqueta": {
+        "es": "Carnaval sangriento",
+        "en": "Bloody carnival",
+        "de": "Blutiger Karneval"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#jano",
+          "secciones": [
+            "jano"
+          ],
+          "def": {
+            "es": "La expresión de García Márquez en Cien años de soledad que Danow adopta: la fiesta de la plaza que se transforma en matanza cuando se rompe «el delicado equilibrio».",
+            "en": "García Márquez’s phrase in One Hundred Years of Solitude, which Danow adopts: the festival in the square that turns into a massacre when “the delicate balance” is broken.",
+            "de": "García Márquez’ Ausdruck aus Hundert Jahre Einsamkeit, den Danow übernimmt: das Fest auf dem Platz, das zum Massaker wird, wenn „das empfindliche Gleichgewicht“ zerbricht."
+          },
+          "texto": {
+            "es": [
+              "carnaval sangriento"
+            ],
+            "en": [
+              "bloody carnival"
+            ],
+            "de": [
+              "blutige Karneval"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "poetica-de-la-calle",
+      "etiqueta": {
+        "es": "Poética de la calle",
+        "en": "Poetics of the street",
+        "de": "Poetik der Straße"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#plaza",
+          "secciones": [
+            "plaza"
+          ],
+          "def": {
+            "es": "La propuesta de Danow a partir de la plaza de Bajtín: la calle como escenario real donde puede pasar cualquier cosa, donde se juega el destino de cada uno y donde caen los gobiernos.",
+            "en": "Danow’s proposal, building on Bakhtin’s marketplace: the street as a real-life stage where anything can happen, where one’s destiny is played out and where governments fall.",
+            "de": "Danows Vorschlag, ausgehend von Bachtins Marktplatz: die Straße als wirkliche Bühne, auf der alles geschehen kann, wo sich das Schicksal des Einzelnen entscheidet und Regierungen stürzen."
+          },
+          "texto": {
+            "es": [
+              "poética de la calle"
+            ],
+            "en": [
+              "poetics of the street"
+            ],
+            "de": [
+              "Poetik der Straße"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "yo-oficial-y-otro",
+      "etiqueta": {
+        "es": "Yo oficial y Otro no oficial",
+        "en": "Official Self and Unofficial Other",
+        "de": "Offizielles Selbst und inoffizielles Anderes"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#plaza",
+          "secciones": [
+            "plaza"
+          ],
+          "def": {
+            "es": "El modelo bajtiniano del yo y el otro, retocado por Danow: la cultura oficial y la no oficial dialogan, intercambian papeles y producen verdades periféricas y efímeras. Ninguna verdad es nunca la verdad.",
+            "en": "Bakhtin’s model of Self and Other, emended by Danow: official and unofficial culture converse, exchange roles and yield peripheral and ephemeral truths. No truth is ever the truth.",
+            "de": "Bachtins Modell von Selbst und Anderem, von Danow abgewandelt: Offizielle und inoffizielle Kultur sprechen miteinander, tauschen die Rollen und bringen periphere, flüchtige Wahrheiten hervor. Keine Wahrheit ist je die Wahrheit."
+          },
+          "texto": {
+            "es": [
+              "Yo oficial en diálogo con el Otro no oficial"
+            ],
+            "en": [
+              "Official Self in dialogue with the Unofficial Other"
+            ],
+            "de": [
+              "offizielle Selbst im Dialog mit dem inoffiziellen Anderen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "disolucion-de-fronteras",
+      "etiqueta": {
+        "es": "Disolución de fronteras",
+        "en": "Dissolution of boundaries",
+        "de": "Auflösung der Grenzen"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#plaza",
+          "secciones": [
+            "plaza"
+          ],
+          "def": {
+            "es": "Para Danow, el impulso humano, quizá periódico, que anima lo carnavalesco: borrar las fronteras entre lo oficial y lo no oficial, entre la vida y la muerte. Pedro Páramo lo lleva al extremo.",
+            "en": "For Danow, the human, perhaps periodic, need that animates the carnivalesque: to dissolve the borders between official and unofficial, between life and death. Pedro Páramo takes it to the extreme.",
+            "de": "Für Danow das menschliche, vielleicht periodische Bedürfnis, das das Karnevaleske antreibt: die Grenzen zwischen offiziell und inoffiziell, zwischen Leben und Tod aufzulösen. Pedro Páramo treibt es auf die Spitze."
+          },
+          "texto": {
+            "es": [
+              "disolución de las fronteras"
+            ],
+            "en": [
+              "dissolution of boundaries"
+            ],
+            "de": [
+              "Auflösung der Grenzen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "formas-de-pensamiento",
+      "etiqueta": {
+        "es": "Formas de pensamiento carnavalescas",
+        "en": "Carnival forms of thinking",
+        "de": "Karnevaleske Denkformen"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#plaza",
+          "secciones": [
+            "plaza",
+            "postura"
+          ],
+          "def": {
+            "es": "La tesis de Danow: las formas del carnaval son formas de pensamiento, estructuras primordiales grabadas en la psique humana que reaparecen en literaturas sin relación aparente.",
+            "en": "Danow’s thesis: carnival forms are forms of thinking, primordial structures embedded in the human psyche that reappear in literatures with no apparent connection.",
+            "de": "Danows These: Die Formen des Karnevals sind Denkformen, urtümliche Strukturen in der menschlichen Psyche, die in scheinbar unverbundenen Literaturen wiederkehren."
+          },
+          "texto": {
+            "es": [
+              "formas de pensamiento",
+              "Ver el carnaval como una forma de pensar."
+            ],
+            "en": [
+              "forms of thinking",
+              "See carnival as a way of thinking."
+            ],
+            "de": [
+              "Denkformen",
+              "Den Karneval als Denkform sehen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risa-metafisica",
+      "etiqueta": {
+        "es": "Risa metafísica",
+        "en": "Metaphysical laughter",
+        "de": "Metaphysisches Lachen"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa",
+            "postura"
+          ],
+          "def": {
+            "es": "El término de David Patterson que Danow retoma: la risa como único camino hacia la vida cuando la palabra pierde su sentido. Cura el miedo, como la risa popular de Rabelais.",
+            "en": "David Patterson’s term, which Danow takes up: laughter as the one avenue to life when the word loses its meaning. It cures fear, like Rabelais’s popular laughter.",
+            "de": "David Pattersons Begriff, den Danow aufgreift: das Lachen als einziger Weg zum Leben, wenn das Wort seinen Sinn verliert. Es heilt die Angst wie das volkstümliche Lachen bei Rabelais."
+          },
+          "texto": {
+            "es": [
+              "risa metafísica",
+              "Reconocer la risa que salva."
+            ],
+            "en": [
+              "metaphysical laughter",
+              "Recognise the laughter that saves."
+            ],
+            "de": [
+              "metaphysisches Lachen",
+              "Das rettende Lachen erkennen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "locura",
+      "etiqueta": {
+        "es": "Locura",
+        "en": "Folly",
+        "de": "Narrheit"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#risa",
+          "secciones": [
+            "risa"
+          ],
+          "def": {
+            "es": "Para Danow, que lee a Wiesel, la locura elegida como única respuesta a un mundo enloquecido. Con Bajtín la ve ambivalente: su lado de degradación encaja con el realismo grotesco y su lado de renovación con el realismo mágico.",
+            "en": "For Danow, reading Wiesel, madness chosen as the only answer to a world gone mad. With Bakhtin he sees folly as ambivalent: its side of debasement fits grotesque realism, its side of renewal magical realism.",
+            "de": "Für Danow, der Wiesel liest, der gewählte Wahnsinn als einzige Antwort auf eine verrückt gewordene Welt. Mit Bachtin sieht er die Narrheit als ambivalent: Ihre erniedrigende Seite passt zum grotesken, ihre erneuernde zum Magischen Realismus."
+          },
+          "texto": {
+            "es": [
+              "locura"
+            ],
+            "en": [
+              "madness"
+            ],
+            "de": [
+              "Narrheit"
+            ]
+          }
+        },
+        {
+          "teoria": "gaignebet",
+          "href": "theory-gaignebet.html#locos",
+          "secciones": [
+            "locos"
+          ],
+          "def": {
+            "es": "El loco del carnaval no es el bufón ni el enfermo: es un inocente que vacía la cabeza para que el espíritu, el pneuma, la llene y hable por su boca.",
+            "en": "The carnival fool is neither jester nor madman: he is an innocent who empties his head so that the spirit, the pneuma, can fill it and speak through his mouth.",
+            "de": "Der Karnevalsnarr ist weder Spaßmacher noch Kranker: Er ist ein Unschuldiger, der den Kopf leert, damit der Geist, das Pneuma, ihn füllt und durch seinen Mund spricht."
+          },
+          "texto": {
+            "es": [
+              "locura"
+            ],
+            "en": [
+              "folly"
+            ],
+            "de": [
+              "Narrentum"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reino-del-fingimiento",
+      "etiqueta": {
+        "es": "Reino del fingimiento",
+        "en": "Fakedom",
+        "de": "Reich der Fälschung"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#patriarca",
+          "secciones": [
+            "patriarca"
+          ],
+          "def": {
+            "es": "La palabra de Danow («fakedom») para el principio que gobierna El otoño del patriarca: inversiones, máscaras de muerte, dobles y falsificaciones que forman un reino más duradero que ningún otro.",
+            "en": "Danow’s word for the principle that governs The Autumn of the Patriarch: reversals, death masks, doubles and falsifications that make up a kingdom of greater longevity than any other.",
+            "de": "Danows Wort („fakedom“) für das Prinzip, das Der Herbst des Patriarchen beherrscht: Umkehrungen, Totenmasken, Doppelgänger und Fälschungen, die ein Reich bilden, das länger währt als jedes andere."
+          },
+          "texto": {
+            "es": [
+              "reino del fingimiento"
+            ],
+            "en": [
+              "fakedom"
+            ],
+            "de": [
+              "Reich der Fälschung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ronda",
+      "etiqueta": {
+        "es": "Ronda",
+        "en": "Ronde",
+        "de": "Reigen"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#patriarca",
+          "secciones": [
+            "patriarca",
+            "postura"
+          ],
+          "def": {
+            "es": "Para Danow, la repetición macabra que también forma parte del carnaval: el déspota encarcela a inocentes, la crueldad los vuelve enemigos y hay que encarcelarlos otra vez. La guerra es su forma más letal.",
+            "en": "For Danow, the gruesome repetition that is also part of carnival: the despot imprisons innocents, cruelty turns them into enemies and they must be imprisoned again. War is its deadliest form.",
+            "de": "Für Danow die makabre Wiederholung, die ebenfalls zum Karneval gehört: Der Despot sperrt Unschuldige ein, die Grausamkeit macht sie zu Feinden, und man muss sie erneut einsperren. Der Krieg ist seine tödlichste Form."
+          },
+          "texto": {
+            "es": [
+              "ronda",
+              "Sospechar de las inversiones que no cambian nada."
+            ],
+            "en": [
+              "ronde",
+              "Be wary of reversals that change nothing."
+            ],
+            "de": [
+              "Reigen",
+              "Umkehrungen misstrauen, die nichts ändern."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "espectador",
+      "etiqueta": {
+        "es": "Espectador indiferente",
+        "en": "Indifferent spectator",
+        "de": "Gleichgültiger Zuschauer"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#mascara",
+          "secciones": [
+            "mascara",
+            "postura"
+          ],
+          "def": {
+            "es": "El tercer vértice del triángulo de Wiesel, junto a la víctima y el verdugo: quien mira sin implicarse. Danow lo ve como un Otro que no dialoga y que ensombrece el modelo optimista de Bajtín.",
+            "en": "The third vertex of Wiesel’s triangle, beside victim and executioner: the one who watches without getting involved. Danow sees him as an Other who does not converse and who casts a shadow over Bakhtin’s optimistic model.",
+            "de": "Die dritte Ecke von Wiesels Dreieck neben Opfer und Henker: wer zusieht, ohne sich zu beteiligen. Danow sieht in ihm einen Anderen, der nicht in den Dialog tritt und Bachtins optimistisches Modell verdunkelt."
+          },
+          "texto": {
+            "es": [
+              "espectador",
+              "No quedarse en espectador."
+            ],
+            "en": [
+              "spectator",
+              "Do not remain a spectator."
+            ],
+            "de": [
+              "Zuschauer",
+              "Nicht Zuschauer bleiben."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blasfemia-secular",
+      "etiqueta": {
+        "es": "Blasfemia secular",
+        "en": "Secular blasphemy",
+        "de": "Säkulare Blasphemie"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#mascara",
+          "secciones": [
+            "mascara"
+          ],
+          "def": {
+            "es": "La definición oximorónica que Danow da de lo carnavalesco: una paradoja universal que subvierte un sistema de valores para instaurar el suyo y superpone paradojas hasta ocultar el original.",
+            "en": "Danow’s oxymoronic definition of the carnivalesque: a universal paradox that subverts an established value system to institute its own and superimposes paradoxes until the original is hidden.",
+            "de": "Danows oxymoronische Definition des Karnevalesken: ein universales Paradox, das ein Wertesystem untergräbt, um sein eigenes einzusetzen, und Paradoxe übereinanderschichtet, bis das Original verborgen ist."
+          },
+          "texto": {
+            "es": [
+              "blasfemia secular"
+            ],
+            "en": [
+              "secular blasphemy"
+            ],
+            "de": [
+              "säkulare Blasphemie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "poetica-del-exceso",
+      "etiqueta": {
+        "es": "Poética del exceso",
+        "en": "Poetics of excess",
+        "de": "Poetik des Übermaßes"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#magico",
+          "secciones": [
+            "magico"
+          ],
+          "def": {
+            "es": "Para Danow, la forma en que el realismo mágico narra hechos que van de lo fantástico a lo hiperbólico y de lo improbable a lo posible, contados como simple reportaje.",
+            "en": "For Danow, the way magical realism narrates events ranging from the fantastic to the hyperbolic and from the improbable to the possible, told as plain reportage.",
+            "de": "Für Danow die Art, wie der Magische Realismus Ereignisse erzählt, die vom Fantastischen zum Hyperbolischen und vom Unwahrscheinlichen zum Möglichen reichen, als bloße Reportage."
+          },
+          "texto": {
+            "es": [
+              "poética del exceso"
+            ],
+            "en": [
+              "poetics of excess"
+            ],
+            "de": [
+              "Poetik des Übermaßes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "inconsciente-colectivo",
+      "etiqueta": {
+        "es": "Inconsciente colectivo",
+        "en": "Collective unconscious",
+        "de": "Kollektives Unbewusstes"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#magico",
+          "secciones": [
+            "magico",
+            "arquetipo"
+          ],
+          "def": {
+            "es": "El concepto de Jung que Danow relaciona con su constante antropológica: experiencias de la psique heredadas y comunes a todos, cuyos contenidos son los arquetipos.",
+            "en": "Jung’s concept, which Danow relates to his anthropological constant: inherited experiences of the psyche common to all, whose contents are the archetypes.",
+            "de": "Jungs Begriff, den Danow mit seiner anthropologischen Konstante verbindet: ererbte, allen gemeinsame Erfahrungen der Psyche, deren Inhalte die Archetypen sind."
+          },
+          "texto": {
+            "es": [
+              "inconsciente colectivo"
+            ],
+            "en": [
+              "collective unconscious"
+            ],
+            "de": [
+              "kollektive Unbewusste",
+              "kollektiven Unbewussten"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "antes-y-despues",
+      "etiqueta": {
+        "es": "Antes y después",
+        "en": "Before and after",
+        "de": "Vorher und nachher"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#magico",
+          "secciones": [
+            "magico"
+          ],
+          "def": {
+            "es": "Las dos marcas del tiempo en el mito de El hablador, el caos y la armonía. Para Danow, la historia moderna se divide igual, antes y después del horror, pero al revés: lo que ya no se entiende es el después.",
+            "en": "The two markers of time in the myth of The Storyteller, Chaos and Harmony. For Danow, modern history is divided the same way, before and after the horror, but in reverse: what we can no longer understand is the after.",
+            "de": "Die beiden Zeitmarken im Mythos des Geschichtenerzählers, Chaos und Harmonie. Für Danow teilt sich die moderne Geschichte ebenso in ein Vorher und Nachher des Grauens, aber umgekehrt: Unverständlich ist das Nachher."
+          },
+          "texto": {
+            "es": [
+              "antes y un después"
+            ],
+            "en": [
+              "before and an after"
+            ],
+            "de": [
+              "Vorher und ein Nachher"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dionisiaco-y-apolineo",
+      "etiqueta": {
+        "es": "Dionisíaco y apolíneo",
+        "en": "Dionysian and Apollonian",
+        "de": "Dionysisch und apollinisch"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#arquetipo",
+          "secciones": [
+            "arquetipo"
+          ],
+          "def": {
+            "es": "La pareja de Nietzsche que Danow descarta como modelo: sirve para el realismo mágico, un arte contrapuntístico, pero no para el realismo grotesco, que no deja lugar a la alegría ni a la reconciliación.",
+            "en": "Nietzsche’s pair, which Danow rejects as a model: it suits magical realism, a contrapuntal art, but not grotesque realism, which leaves no room for joy or reconciliation.",
+            "de": "Nietzsches Paar, das Danow als Modell verwirft: Es passt zum Magischen Realismus, einer kontrapunktischen Kunst, nicht aber zum grotesken Realismus, der keinen Raum für Freude oder Versöhnung lässt."
+          },
+          "texto": {
+            "es": [
+              "lo apolíneo y lo dionisíaco"
+            ],
+            "en": [
+              "the Apollonian and the Dionysian"
+            ],
+            "de": [
+              "dem Apollinischen und dem Dionysischen"
+            ]
+          }
+        },
+        {
+          "teoria": "rector",
+          "href": "theory-rector.html#momo",
+          "secciones": [
+            "momo"
+          ],
+          "def": {
+            "es": "Las dos versiones del carnaval que Rector toma de Mário Pontes: la dionisíaca, de libertad total en el disfraz, el baile y el habla, y la apolínea, la del espectáculo preparado por asociaciones. Sobreviven entrelazadas.",
+            "en": "The two versions of carnival Rector takes from Mário Pontes: the Dionysian one, of total freedom in costume, dance and speech, and the Apollonian one, the show prepared by associations. They survive intertwined.",
+            "de": "Die beiden Fassungen des Karnevals, die Rector von Mário Pontes übernimmt: die dionysische, der völligen Freiheit in Verkleidung, Tanz und Rede, und die apollinische, die von Vereinen vorbereitete Schau. Sie bestehen verflochten fort."
+          },
+          "texto": {
+            "es": [
+              "dionisíaca"
+            ],
+            "en": [
+              "Dionysian"
+            ],
+            "de": [
+              "dionysische"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "constante-antropologica",
+      "etiqueta": {
+        "es": "Constante antropológica",
+        "en": "Anthropological constant",
+        "de": "Anthropologische Konstante"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#arquetipo",
+          "secciones": [
+            "arquetipo"
+          ],
+          "def": {
+            "es": "La hipótesis final de Danow, que admite que no se puede demostrar empíricamente: el continuo entre lo luminoso y lo oscuro sería una tendencia humana que aparece en casi todas las culturas.",
+            "en": "Danow’s final hypothesis, which he admits is not empirically demonstrable: the continuum between the bright and the dark would be a human tendency appearing in virtually all cultures.",
+            "de": "Danows Schlusshypothese, die er für empirisch unbeweisbar hält: Das Kontinuum zwischen Hell und Dunkel wäre eine menschliche Neigung, die in fast allen Kulturen auftritt."
+          },
+          "texto": {
+            "es": [
+              "constante antropológica"
+            ],
+            "en": [
+              "anthropological constant"
+            ],
+            "de": [
+              "anthropologische Konstante"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arquetipo",
+      "etiqueta": {
+        "es": "Arquetipo",
+        "en": "Archetype",
+        "de": "Archetyp"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#arquetipo",
+          "secciones": [
+            "arquetipo"
+          ],
+          "def": {
+            "es": "Para Danow, que sigue a Jung, el contenido del inconsciente colectivo: una forma vacía e irrepresentable que espera el sentido que le darán los hombres. El carnaval no es un arquetipo, sino una de sus representaciones.",
+            "en": "For Danow, following Jung, the content of the collective unconscious: an empty, irrepresentable form awaiting the meaning people will give it. Carnival is not an archetype but one of its representations.",
+            "de": "Für Danow, der Jung folgt, der Inhalt des kollektiven Unbewussten: eine leere, undarstellbare Form, die auf den Sinn wartet, den Menschen ihr geben. Der Karneval ist kein Archetyp, sondern eine seiner Vorstellungen."
+          },
+          "texto": {
+            "es": [
+              "arquetipos"
+            ],
+            "en": [
+              "archetypes"
+            ],
+            "de": [
+              "Archetypen"
+            ]
+          }
+        },
+        {
+          "teoria": "ivanov",
+          "href": "theory-ivanov.html#eisenstein",
+          "secciones": [
+            "eisenstein"
+          ],
+          "def": {
+            "es": "Para Eisenstein, el modelo, al parecer universal, que explica los ritos de travestismo y su persistencia en la conducta ritual y cotidiana. Ivanov lo traduce a términos de clasificación de símbolos.",
+            "en": "For Eisenstein, the apparently universal pattern that explains transvestite rites and their persistence in ritual and everyday behaviour. Ivanov translates it into terms of symbol classification.",
+            "de": "Für Eisenstein das offenbar universale Muster, das die Riten des Kleidertauschs und ihr Fortbestehen in rituellem und alltäglichem Verhalten erklärt. Iwanow übersetzt es in Begriffe der Symbolklassifikation."
+          },
+          "texto": {
+            "es": [
+              "arquetipo"
+            ],
+            "en": [
+              "archetype"
+            ],
+            "de": [
+              "Archetyp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "representacion-arquetipica",
+      "etiqueta": {
+        "es": "Representación arquetípica",
+        "en": "Archetypal representation",
+        "de": "Archetypische Vorstellung"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#arquetipo",
+          "secciones": [
+            "arquetipo"
+          ],
+          "def": {
+            "es": "Lo que es lo carnavalesco para Danow: no un arquetipo, sino uno de sus efectos visibles, como los modelos que la física construye a partir de partículas que nadie puede ver.",
+            "en": "What the carnivalesque is for Danow: not an archetype but one of its visible effects, like the models physics builds from particles no one can see.",
+            "de": "Was das Karnevaleske für Danow ist: kein Archetyp, sondern eine seiner sichtbaren Wirkungen, wie die Modelle, die die Physik aus Teilchen baut, die niemand sehen kann."
+          },
+          "texto": {
+            "es": [
+              "representación arquetípica"
+            ],
+            "en": [
+              "archetypal representation"
+            ],
+            "de": [
+              "archetypische Vorstellung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gran-tiempo",
+      "etiqueta": {
+        "es": "Gran tiempo",
+        "en": "Great time",
+        "de": "Große Zeit"
+      },
+      "teorias": [
+        {
+          "teoria": "danow",
+          "href": "theory-danow.html#arquetipo",
+          "secciones": [
+            "arquetipo"
+          ],
+          "def": {
+            "es": "La idea de Bajtín de que ciertas obras e imágenes viven más allá de su época, en un tiempo donde lo odioso se vuelve ambivalente y amado. Danow propone que el carnaval ocupe un lugar en él.",
+            "en": "Bakhtin’s idea that certain works and images live beyond their epoch, in a time where the hateful becomes ambivalent and beloved. Danow suggests carnival has a place in it.",
+            "de": "Bachtins Gedanke, dass bestimmte Werke und Bilder über ihre Epoche hinaus leben, in einer Zeit, in der das Hassenswerte ambivalent und geliebt wird. Danow schlägt vor, dass der Karneval darin einen Platz hat."
+          },
+          "texto": {
+            "es": [
+              "gran tiempo"
+            ],
+            "en": [
+              "great time"
+            ],
+            "de": [
+              "großen Zeit"
             ]
           }
         }
@@ -5637,39 +6820,6 @@
       ]
     },
     {
-      "id": "locura",
-      "etiqueta": {
-        "es": "Locura",
-        "en": "Folly",
-        "de": "Narrheit"
-      },
-      "teorias": [
-        {
-          "teoria": "gaignebet",
-          "href": "theory-gaignebet.html#locos",
-          "secciones": [
-            "locos"
-          ],
-          "def": {
-            "es": "El loco del carnaval no es el bufón ni el enfermo: es un inocente que vacía la cabeza para que el espíritu, el pneuma, la llene y hable por su boca.",
-            "en": "The carnival fool is neither jester nor madman: he is an innocent who empties his head so that the spirit, the pneuma, can fill it and speak through his mouth.",
-            "de": "Der Karnevalsnarr ist weder Spaßmacher noch Kranker: Er ist ein Unschuldiger, der den Kopf leert, damit der Geist, das Pneuma, ihn füllt und durch seinen Mund spricht."
-          },
-          "texto": {
-            "es": [
-              "locura"
-            ],
-            "en": [
-              "folly"
-            ],
-            "de": [
-              "Narrentum"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "cristianizacion-del-tiempo",
       "etiqueta": {
         "es": "Cristianización del tiempo",
@@ -6539,39 +7689,6 @@
             ],
             "de": [
               "Androgyns"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "arquetipo",
-      "etiqueta": {
-        "es": "Arquetipo",
-        "en": "Archetype",
-        "de": "Archetyp"
-      },
-      "teorias": [
-        {
-          "teoria": "ivanov",
-          "href": "theory-ivanov.html#eisenstein",
-          "secciones": [
-            "eisenstein"
-          ],
-          "def": {
-            "es": "Para Eisenstein, el modelo, al parecer universal, que explica los ritos de travestismo y su persistencia en la conducta ritual y cotidiana. Ivanov lo traduce a términos de clasificación de símbolos.",
-            "en": "For Eisenstein, the apparently universal pattern that explains transvestite rites and their persistence in ritual and everyday behaviour. Ivanov translates it into terms of symbol classification.",
-            "de": "Für Eisenstein das offenbar universale Muster, das die Riten des Kleidertauschs und ihr Fortbestehen in rituellem und alltäglichem Verhalten erklärt. Iwanow übersetzt es in Begriffe der Symbolklassifikation."
-          },
-          "texto": {
-            "es": [
-              "arquetipo"
-            ],
-            "en": [
-              "archetype"
-            ],
-            "de": [
-              "Archetyp"
             ]
           }
         }
@@ -7450,39 +8567,6 @@
             "de": [
               "Codes",
               "Die vier Codes zugleich lesen."
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "dionisiaco-y-apolineo",
-      "etiqueta": {
-        "es": "Dionisíaco y apolíneo",
-        "en": "Dionysian and Apollonian",
-        "de": "Dionysisch und apollinisch"
-      },
-      "teorias": [
-        {
-          "teoria": "rector",
-          "href": "theory-rector.html#momo",
-          "secciones": [
-            "momo"
-          ],
-          "def": {
-            "es": "Las dos versiones del carnaval que Rector toma de Mário Pontes: la dionisíaca, de libertad total en el disfraz, el baile y el habla, y la apolínea, la del espectáculo preparado por asociaciones. Sobreviven entrelazadas.",
-            "en": "The two versions of carnival Rector takes from Mário Pontes: the Dionysian one, of total freedom in costume, dance and speech, and the Apollonian one, the show prepared by associations. They survive intertwined.",
-            "de": "Die beiden Fassungen des Karnevals, die Rector von Mário Pontes übernimmt: die dionysische, der völligen Freiheit in Verkleidung, Tanz und Rede, und die apollinische, die von Vereinen vorbereitete Schau. Sie bestehen verflochten fort."
-          },
-          "texto": {
-            "es": [
-              "dionisíaca"
-            ],
-            "en": [
-              "Dionysian"
-            ],
-            "de": [
-              "dionysische"
             ]
           }
         }
@@ -9998,6 +11082,78 @@
       "a": "violencia-carnavalesca",
       "tipo": "produce",
       "teoria": "bernstein"
+    },
+    {
+      "de": "cara-de-jano",
+      "a": "dionisiaco-y-apolineo",
+      "tipo": "cuestiona",
+      "teoria": "danow"
+    },
+    {
+      "de": "carnaval-sangriento",
+      "a": "lado-amargo",
+      "tipo": "encarna",
+      "teoria": "danow"
+    },
+    {
+      "de": "disolucion-de-fronteras",
+      "a": "carnavalizacion",
+      "tipo": "parte-de",
+      "teoria": "danow"
+    },
+    {
+      "de": "risa-metafisica",
+      "a": "grotesco-romantico",
+      "tipo": "limita",
+      "teoria": "danow"
+    },
+    {
+      "de": "degradacion",
+      "a": "realismo-grotesco",
+      "tipo": "parte-de",
+      "teoria": "danow"
+    },
+    {
+      "de": "ronda",
+      "a": "lado-amargo",
+      "tipo": "parte-de",
+      "teoria": "danow"
+    },
+    {
+      "de": "espectador",
+      "a": "yo-oficial-y-otro",
+      "tipo": "cuestiona",
+      "teoria": "danow"
+    },
+    {
+      "de": "realismo-magico",
+      "a": "realismo-grotesco",
+      "tipo": "opuesto",
+      "teoria": "danow"
+    },
+    {
+      "de": "poetica-del-exceso",
+      "a": "realismo-magico",
+      "tipo": "parte-de",
+      "teoria": "danow"
+    },
+    {
+      "de": "realismo-grotesco",
+      "a": "muerte-renovadora",
+      "tipo": "cuestiona",
+      "teoria": "danow"
+    },
+    {
+      "de": "arquetipo",
+      "a": "inconsciente-colectivo",
+      "tipo": "parte-de",
+      "teoria": "danow"
+    },
+    {
+      "de": "representacion-arquetipica",
+      "a": "arquetipo",
+      "tipo": "encarna",
+      "teoria": "danow"
     },
     {
       "de": "efecto-tragico",

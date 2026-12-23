@@ -2500,7 +2500,7 @@ function Library() {
   React.useEffect(function () {
     if (ready) return;
     var go = function go() {
-      return Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=13"), loadScriptOnce("js/conceptos-teoria.js?v=12")]).then(function () {
+      return Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=14"), loadScriptOnce("js/conceptos-teoria.js?v=13")]).then(function () {
         return setReady(true);
       })["catch"](function () {});
     };
@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    danow: {
+      href: "theory-danow.html",
+      img: "images/thumbs/danow-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval de dos caras según Danow", "The two-faced carnival according to Danow", "Der doppelgesichtige Karneval nach Danow"),
+      deck: T("Una cara ríe, la otra llora: David K. Danow lee el realismo mágico latinoamericano y el realismo grotesco de la literatura de la Shoah como las dos caras de un mismo espíritu del carnaval.", "One face laughs, the other cries: David K. Danow reads Latin American magical realism and the grotesque realism of Holocaust literature as the two faces of a single spirit of carnival.", "Ein Gesicht lacht, das andere weint: David K. Danow liest den lateinamerikanischen Magischen Realismus und den grotesken Realismus der Holocaust-Literatur als die zwei Gesichter eines einzigen Geistes des Karnevals.")
+    },
     testa: {
       href: "theory-testa.html",
       img: "images/thumbs/testa-card.webp",
@@ -3111,7 +3119,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["testa", "friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["danow", "testa", "friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3145,7 +3153,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429", "#7d5a3c"];
+        THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429", "#7d5a3c", "#857428"];
       return {
         href: "grafo-teorias.html",
         st: "on",
