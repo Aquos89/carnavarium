@@ -2500,7 +2500,7 @@ function Library() {
   React.useEffect(function () {
     if (ready) return;
     var go = function go() {
-      return Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=13"), loadScriptOnce("js/conceptos-teoria.js?v=12")]).then(function () {
+      return Promise.all([loadScriptOnce("js/biblioteca-datos.js?v=14"), loadScriptOnce("js/conceptos-teoria.js?v=13")]).then(function () {
         return setReady(true);
       })["catch"](function () {});
     };
