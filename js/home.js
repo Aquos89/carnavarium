@@ -3006,6 +3006,14 @@ function Research() {
       title: FEATURES.barranquilla.title,
       deck: FEATURES.barranquilla.deck
     },
+    testa: {
+      href: "theory-testa.html",
+      img: "images/thumbs/testa-card.webp",
+      year: "2026",
+      k: T("Teoría", "Theory", "Theorie"),
+      title: T("El carnaval reencantado según Testa", "The re-enchanted carnival according to Testa", "Der wiederverzauberte Karneval nach Testa"),
+      deck: T("Un puñado de trigo inventado en 1992 que todos creen prehistórico: Alessandro Testa sigue la fertilidad mágica en los carnavales de Europa y encuentra a Frazer convertido en tradición.", "A handful of wheat invented in 1992 that everyone believes is prehistoric: Alessandro Testa follows magical fertility in Europe’s carnivals and finds Frazer turned into tradition.", "Eine 1992 erfundene Handvoll Weizen, die alle für prähistorisch halten: Alessandro Testa verfolgt die magische Fruchtbarkeit in Europas Karnevalen und findet Frazer zur Tradition geworden.")
+    },
     friedemann: {
       href: "theory-friedemann.html",
       img: "images/thumbs/friedemann-card.webp",
@@ -3103,7 +3111,7 @@ function Research() {
       deck: FEATURES.calypso.deck
     }
   };
-  var THEO = ["friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
+  var THEO = ["testa", "friedemann", "reyes", "rector", "ivanov", "eco", "gaignebet", "schechner", "aching", "kinser", "bernstein", "bakhtin"];
   var LINES = [{
     key: "music",
     title: T("Música y sonido", "Music and sound", "Musik und Klang"),
@@ -3137,7 +3145,7 @@ function Research() {
   var FIG = {
     tgraph: function tgraph() {
       var CT = window.CONCEPTOS_TEORIA,
-        THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429"];
+        THC = ["#1e6b52", "#2d4a9a", "#a3243b", "#c06a2b", "#b5487a", "#6a994e", "#3b82c4", "#8a5cc2", "#2a9d8f", "#e2604c", "#f0b429", "#7d5a3c"];
       return {
         href: "grafo-teorias.html",
         st: "on",
