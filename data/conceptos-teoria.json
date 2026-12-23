@@ -198,6 +198,24 @@
       "obra": "Carnival (theory) after Bakhtin",
       "anio": 2004,
       "color": "#3b82c4"
+    },
+    {
+      "id": "testa",
+      "href": "theory-testa.html",
+      "titulo": {
+        "es": "El carnaval reencantado según Testa",
+        "en": "The re-enchanted carnival according to Testa",
+        "de": "Der wiederverzauberte Karneval nach Testa"
+      },
+      "autor": {
+        "es": "Testa",
+        "en": "Testa",
+        "de": "Testa"
+      },
+      "nombre": "Alessandro Testa",
+      "obra": "‘Fertility’ and the Carnival 1–2",
+      "anio": 2017,
+      "color": "#7d5a3c"
     }
   ],
   "tipos": {
@@ -759,6 +777,29 @@
             ],
             "de": [
               "zügellos"
+            ]
+          }
+        },
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazer",
+          "secciones": [
+            "frazer"
+          ],
+          "def": {
+            "es": "El desorden ritualizado del carnaval, que Frazer esbozó y van Gennep llamó «desorden controlado»: de la estabilidad se pasa a la subversión del orden y luego a su restauración. Hoy se la conoce como teoría de la «válvula de escape».",
+            "en": "The ritualised disorder of carnival, which Frazer sketched and van Gennep called “controlled disorder”: from stability society passes to the subversion of order and then to its restoration. Today it is known as the “safety-valve” theory.",
+            "de": "Die ritualisierte Unordnung des Karnevals, die Frazer skizzierte und van Gennep „kontrollierte Unordnung“ nannte: Von der Stabilität geht die Gesellschaft zur Umkehrung der Ordnung über und dann zu ihrer Wiederherstellung. Heute kennt man das als „Ventil“-Theorie."
+          },
+          "texto": {
+            "es": [
+              "desorden ritualizado"
+            ],
+            "en": [
+              "ritualised disorder"
+            ],
+            "de": [
+              "ritualisierten Unordnung"
             ]
           }
         }
@@ -2622,6 +2663,29 @@
             ],
             "de": [
               "begraben und säen zugleich"
+            ]
+          }
+        },
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazer",
+          "secciones": [
+            "frazer"
+          ],
+          "def": {
+            "es": "En la lectura de Frazer que resume Testa, la muerte ritual del muñeco de carnaval, a menudo con apodos de abuelo, es magia simpática: matar el año viejo o el invierno asegura el renacer de la naturaleza y la fertilidad renovada de los campos.",
+            "en": "In the reading of Frazer that Testa summarises, the ritual killing of the carnival puppet, often given grandfather-like nicknames, is sympathetic magic: killing the old year or winter ensures the rebirth of nature and the renewed fertility of the fields.",
+            "de": "In der Lesart Frazers, die Testa zusammenfasst, ist die rituelle Tötung der Karnevalspuppe, oft mit großväterlichen Spitznamen, sympathetische Magie: Das alte Jahr oder den Winter zu töten, sichert die Wiedergeburt der Natur und die erneuerte Fruchtbarkeit der Felder."
+          },
+          "texto": {
+            "es": [
+              "muerte del muñeco de carnaval"
+            ],
+            "en": [
+              "killing of the carnival puppet"
+            ],
+            "de": [
+              "Tötung der Karnevalspuppe"
             ]
           }
         }
@@ -5138,6 +5202,29 @@
             ],
             "de": [
               "„Kulturprodukt“"
+            ]
+          }
+        },
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#fiestas",
+          "secciones": [
+            "fiestas"
+          ],
+          "def": {
+            "es": "Para Testa, la mercantilización es una de las transformaciones más visibles de las fiestas europeas tardomodernas, junto con la refuncionalización, la mediatización y la burocratización. El turismo es a la vez su vehículo y su síntoma.",
+            "en": "For Testa, commodification is one of the most visible transformations of late-modern European festivals, together with refunctionalisation, mediatisation and bureaucratisation. Tourism is both its vehicle and its symptom.",
+            "de": "Für Testa ist die Kommerzialisierung eine der sichtbarsten Veränderungen der spätmodernen europäischen Feste, neben Refunktionalisierung, Mediatisierung und Bürokratisierung. Der Tourismus ist zugleich ihr Träger und ihr Symptom."
+          },
+          "texto": {
+            "es": [
+              "mercantilización"
+            ],
+            "en": [
+              "commodification"
+            ],
+            "de": [
+              "Kommerzialisierung"
             ]
           }
         }
@@ -8678,6 +8765,29 @@
               "Wiederherstellen, ohne einzubalsamieren."
             ]
           }
+        },
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#ciervo",
+          "secciones": [
+            "ciervo"
+          ],
+          "def": {
+            "es": "La revitalización de fiestas abandonadas entre los cincuenta y los sesenta. En Castelnuovo, el carnaval renació entre finales de los setenta y los noventa, refuncionalizado y cargado de nuevas formas, sentidos y funciones, y aun así se dice que es «el mismo rito» de antes.",
+            "en": "The revitalisation of festivals abandoned in the 1950s and 1960s. In Castelnuovo, the carnival was reborn between the late 1970s and the 1990s, refunctionalised and charged with new forms, meanings and functions, and even so it is said to be “the same rite” as before.",
+            "de": "Die Wiederbelebung von Festen, die in den fünfziger und sechziger Jahren aufgegeben wurden. In Castelnuovo wurde der Karneval zwischen Ende der siebziger und den neunziger Jahren neu geboren, refunktionalisiert und mit neuen Formen, Bedeutungen und Funktionen aufgeladen, und doch heißt es, er sei „derselbe Ritus“ wie zuvor."
+          },
+          "texto": {
+            "es": [
+              "revitalizada"
+            ],
+            "en": [
+              "revitalised"
+            ],
+            "de": [
+              "wiederbelebt"
+            ]
+          }
         }
       ]
     },
@@ -8775,6 +8885,687 @@
             ],
             "de": [
               "Spiel von unten"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hecho-social-total",
+      "etiqueta": {
+        "es": "Hecho social total",
+        "en": "Total social fact",
+        "de": "Totale soziale Tatsache"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#fiestas",
+          "secciones": [
+            "fiestas"
+          ],
+          "def": {
+            "es": "La noción de Marcel Mauss con la que Testa define las fiestas y los carnavales: acontecimientos en los que conviven lo religioso, lo económico y lo político, siempre anclados en esa poderosa fuerza social que llamamos tradición.",
+            "en": "Marcel Mauss’s notion with which Testa defines festivals and carnivals: events in which religious, economic and political dimensions coexist, always embedded in the powerful social fact we call tradition.",
+            "de": "Marcel Mauss’ Begriff, mit dem Testa Feste und Karnevale bestimmt: Ereignisse, in denen Religiöses, Wirtschaftliches und Politisches nebeneinander bestehen, stets in der mächtigen sozialen Kraft verankert, die wir Tradition nennen."
+          },
+          "texto": {
+            "es": [
+              "hechos sociales totales"
+            ],
+            "en": [
+              "total social facts"
+            ],
+            "de": [
+              "totale soziale Tatsachen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconfiguracion-festiva",
+      "etiqueta": {
+        "es": "Reconfiguración festiva",
+        "en": "Festive reconfiguration",
+        "de": "Neugestaltung der Feste"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#fiestas",
+          "secciones": [
+            "fiestas"
+          ],
+          "def": {
+            "es": "Lo que, según Testa, les pasó a las fiestas europeas tras la Segunda Guerra Mundial: en vez de morir, como predecían los estudiosos, se refuncionalizaron, se mediatizaron, se burocratizaron y se mercantilizaron para expresar nuevas inquietudes y demandas sociales.",
+            "en": "What, according to Testa, happened to European festivals after the Second World War: instead of dying, as scholars had predicted, they were refunctionalised, mediatised, bureaucratised and commodified to express new social concerns and claims.",
+            "de": "Was laut Testa mit den europäischen Festen nach dem Zweiten Weltkrieg geschah: Statt zu sterben, wie Gelehrte vorhergesagt hatten, wurden sie refunktionalisiert, mediatisiert, bürokratisiert und kommerzialisiert, um neue soziale Anliegen und Ansprüche auszudrücken."
+          },
+          "texto": {
+            "es": [
+              "reconfiguró"
+            ],
+            "en": [
+              "reconfigured"
+            ],
+            "de": [
+              "neu gestaltet"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gesto-del-grano",
+      "etiqueta": {
+        "es": "El gesto del grano",
+        "en": "The grain gesture",
+        "de": "Die Kornwurf-Geste"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#ciervo",
+          "secciones": [
+            "ciervo"
+          ],
+          "def": {
+            "es": "El puñado de trigo que el hombre-ciervo de Castelnuovo lanza sobre la plaza antes de volver a la montaña, para asegurar la «fertilidad» del pueblo. Pasa por antiguo y hasta prehistórico, pero lo inventó un etnógrafo aficionado en 1992 y se representó por primera vez en 1993.",
+            "en": "The handful of wheat the deer-man of Castelnuovo casts onto the square before going back to the mountain, to ensure the village’s “fertility”. It passes for ancient and even prehistoric, but it was invented by an amateur ethnographer in 1992 and first performed in 1993.",
+            "de": "Die Handvoll Weizen, die der Hirschmann von Castelnuovo auf den Platz wirft, bevor er in die Berge zurückkehrt, um dem Dorf „Fruchtbarkeit“ zu sichern. Sie gilt als alt, sogar prähistorisch, wurde aber 1992 von einem Amateurethnografen erfunden und 1993 zum ersten Mal aufgeführt."
+          },
+          "texto": {
+            "es": [
+              "puñado de granos de trigo"
+            ],
+            "en": [
+              "handful of wheat grains"
+            ],
+            "de": [
+              "Handvoll Weizenkörner"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "eficacia-simbolica",
+      "etiqueta": {
+        "es": "Eficacia simbólica",
+        "en": "Symbolic effectiveness",
+        "de": "Symbolische Wirksamkeit"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#ciervo",
+          "secciones": [
+            "ciervo"
+          ],
+          "def": {
+            "es": "La noción de Claude Lévi-Strauss con la que Testa explica el poder de los granos: solo el hombre-ciervo puede transmitirles, por el acto ritualizado, su fuerza propiciatoria, y muchos aseguran que su cosecha es mejor si cada año consiguen uno como amuleto.",
+            "en": "Claude Lévi-Strauss’s notion with which Testa explains the power of the grains: only the deer-man can pass on to them, through the ritualised act, their propitiatory force, and many claim their harvest is better if each year they get one as an amulet.",
+            "de": "Claude Lévi-Strauss’ Begriff, mit dem Testa die Kraft der Körner erklärt: Nur der Hirschmann kann ihnen durch die ritualisierte Handlung ihre glückbringende Kraft verleihen, und viele versichern, ihre Ernte sei besser, wenn sie jedes Jahr eines als Amulett bekommen."
+          },
+          "texto": {
+            "es": [
+              "eficacia simbólica"
+            ],
+            "en": [
+              "symbolic effectiveness"
+            ],
+            "de": [
+              "symbolischer Wirksamkeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fertilidad-magica",
+      "etiqueta": {
+        "es": "Fertilidad mágica",
+        "en": "Magical fertility",
+        "de": "Magische Fruchtbarkeit"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#ciervo",
+          "secciones": [
+            "ciervo",
+            "frazer"
+          ],
+          "def": {
+            "es": "La creencia, que Testa observa en sus dos carnavales, en que ciertos actos rituales aseguran la fecundidad de los campos, los animales o las mujeres. Persiste o se reinventa justo cuando la agricultura se ha vuelto marginal y quien cultiva usa máquinas y química, no magia.",
+            "en": "The belief, which Testa observes in both his carnivals, that certain ritual acts ensure the fecundity of fields, animals or women. It persists or is reinvented precisely when agriculture has become marginal and those who farm use machines and chemicals, not magic.",
+            "de": "Der Glaube, den Testa in beiden Karnevalen beobachtet, dass bestimmte rituelle Handlungen die Fruchtbarkeit von Feldern, Tieren oder Frauen sichern. Er hält sich oder wird neu erfunden, gerade als die Landwirtschaft randständig geworden ist und wer Landwirtschaft betreibt, Maschinen und Chemie nutzt, keine Magie."
+          },
+          "texto": {
+            "es": [
+              "fertilidad"
+            ],
+            "en": [
+              "fertility"
+            ],
+            "de": [
+              "Fruchtbarkeit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "patrimonializacion",
+      "etiqueta": {
+        "es": "Patrimonialización",
+        "en": "Heritage making",
+        "de": "Kulturerbe-Bildung"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#masopust",
+          "secciones": [
+            "masopust"
+          ],
+          "def": {
+            "es": "La conversión de una fiesta en patrimonio cultural institucionalizado. El Masopust de Hlinsko entró en 2010 en la lista de la UNESCO, y su expediente convirtió en patrimonio la propia creencia en la magia: «las acciones de los enmascarados se asocian a asegurar mágicamente la fertilidad».",
+            "en": "The conversion of a festival into institutionalised cultural heritage. The Masopust of Hlinsko entered UNESCO’s list in 2010, and its file turned the very belief in magic into heritage: “the actions of the maskers are associated with magically securing fertility”.",
+            "de": "Die Verwandlung eines Festes in institutionalisiertes Kulturerbe. Der Masopust von Hlinsko kam 2010 auf die UNESCO-Liste, und sein Dossier machte den Glauben an die Magie selbst zum Erbe: „Die Handlungen der Maskierten sind mit der magischen Sicherung der Fruchtbarkeit verbunden.“"
+          },
+          "texto": {
+            "es": [
+              "patrimonialización"
+            ],
+            "en": [
+              "heritage making"
+            ],
+            "de": [
+              "Kulturerbe-Bildung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "buena-suerte",
+      "etiqueta": {
+        "es": "Buena suerte (štěstí)",
+        "en": "Good luck (štěstí)",
+        "de": "Glück (štěstí)"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#masopust",
+          "secciones": [
+            "masopust"
+          ],
+          "def": {
+            "es": "Lo que, según se cree, traen los enmascarados del Masopust de casa en casa, a cambio de comida, tragos de slivovice o algo de dinero: salud, sexo, negocios, familia, trabajo. Preguntados por el sentido de sus actos, abrevian: «pro štěstí», para la buena suerte.",
+            "en": "What the Masopust mummers are believed to bring from door to door, in exchange for food, shots of slivovice or a little money: health, sex, business, family, work. Asked about the meaning of their acts, they cut it short: “pro štěstí”, for good luck.",
+            "de": "Was die Masopust-Maskierten von Haus zu Haus bringen sollen, gegen Essen, Gläser Slivovice oder etwas Geld: Gesundheit, Sex, Geschäft, Familie, Arbeit. Nach dem Sinn ihrer Handlungen gefragt, sagen sie kurz: „pro štěstí“, für das Glück."
+          },
+          "texto": {
+            "es": [
+              "buena suerte"
+            ],
+            "en": [
+              "good luck"
+            ],
+            "de": [
+              "Glück"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "incredulidad-suspendida",
+      "etiqueta": {
+        "es": "Incredulidad suspendida",
+        "en": "Suspended disbelief",
+        "de": "Ausgesetzter Unglaube"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#creencia",
+          "secciones": [
+            "creencia",
+            "postura"
+          ],
+          "def": {
+            "es": "La duda de Testa ante la magia del Masopust en una sociedad muy secular: ¿la gente cree de verdad, o suspende su incredulidad solo dentro de los límites del ritual? Para Testa no hay diferencia funcional: la experiencia se toma muy en serio.",
+            "en": "Testa’s doubt about Masopust magic in a highly secular society: do people really believe, or do they suspend their disbelief only within the limits of the ritual? For Testa there is no functional difference: the experience is taken very seriously.",
+            "de": "Testas Zweifel an der Masopust-Magie in einer stark säkularen Gesellschaft: Glauben die Menschen wirklich, oder setzen sie ihren Unglauben nur innerhalb der Grenzen des Rituals aus? Für Testa gibt es keinen funktionalen Unterschied: Die Erfahrung wird sehr ernst genommen."
+          },
+          "texto": {
+            "es": [
+              "incredulidad suspendida",
+              "No exigir fe para tomar en serio."
+            ],
+            "en": [
+              "suspended disbelief",
+              "Do not demand faith in order to take seriously."
+            ],
+            "de": [
+              "ausgesetzten Unglauben",
+              "Keinen Glauben verlangen, um ernst zu nehmen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desencantamiento",
+      "etiqueta": {
+        "es": "Desencantamiento",
+        "en": "Disenchantment",
+        "de": "Entzauberung"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#reencantamiento",
+          "secciones": [
+            "reencantamiento"
+          ],
+          "def": {
+            "es": "La hipótesis de Max Weber, la Entzauberung, según la cual las sociedades industriales de Occidente perderían inevitablemente la religiosidad. Sabino Acquaviva la llevó en 1966 a la «desmagificación». Los dos carnavales de Testa la contradicen.",
+            "en": "Max Weber’s hypothesis, Entzauberung, according to which the industrial societies of the West would inevitably lose their religiosity. In 1966 Sabino Acquaviva took it further, to “demagicalisation”. Testa’s two carnivals contradict it.",
+            "de": "Max Webers Hypothese der Entzauberung, nach der die Industriegesellschaften des Westens unweigerlich ihre Religiosität verlieren würden. Sabino Acquaviva führte sie 1966 zur „Entmagisierung“ weiter. Testas zwei Karnevale widersprechen ihr."
+          },
+          "texto": {
+            "es": [
+              "desencantamiento"
+            ],
+            "en": [
+              "disenchantment"
+            ],
+            "de": [
+              "Entzauberung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reencantamiento",
+      "etiqueta": {
+        "es": "Reencantamiento",
+        "en": "Re-enchantment",
+        "de": "Wiederverzauberung"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#reencantamiento",
+          "secciones": [
+            "reencantamiento",
+            "postura"
+          ],
+          "def": {
+            "es": "El resurgir de religiosidades no oficiales en una Europa posmoderna: religión vernácula, magias nativas, aspectos religiosos del patrimonio, rituales nuevos y la fe en «algo». Para Testa, la magia de la fertilidad de sus carnavales es una forma de religiosidad vernácula «glocal».",
+            "en": "The resurgence of unofficial religiosities in a post-modern Europe: vernacular religion, native magic, the religious aspects of heritage, new rituals and faith in “something”. For Testa, the fertility magic of his carnivals is a form of “glocal” vernacular religiosity.",
+            "de": "Das Wiederaufleben nichtoffizieller Religiositäten in einem postmodernen Europa: vernakuläre Religion, heimische Magie, religiöse Seiten des Kulturerbes, neue Rituale und der Glaube an „etwas“. Für Testa ist die Fruchtbarkeitsmagie seiner Karnevale eine Form „glokaler“ vernakulärer Religiosität."
+          },
+          "texto": {
+            "es": [
+              "reencantamiento",
+              "Leer la magia como síntoma del presente."
+            ],
+            "en": [
+              "re-enchantment",
+              "Read magic as a symptom of the present."
+            ],
+            "de": [
+              "Wiederverzauberung",
+              "Magie als Symptom der Gegenwart lesen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "estres-social",
+      "etiqueta": {
+        "es": "Estrés social",
+        "en": "Social stress",
+        "de": "Sozialer Stress"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#reencantamiento",
+          "secciones": [
+            "reencantamiento"
+          ],
+          "def": {
+            "es": "La degradación de las condiciones materiales de vida que, para Testa, acompaña al revival ritual y mágico: en Hlinsko, desindustrialización, paro y despoblación tras el socialismo; en Castelnuovo, una aldea al borde de la extinción. Revitalizar el carnaval es una respuesta prosocial.",
+            "en": "The degradation of material living conditions that, for Testa, accompanies ritual and magical revival: in Hlinsko, de-industrialisation, unemployment and depopulation after socialism; in Castelnuovo, a village on the verge of extinction. Revitalising carnival is a pro-social response.",
+            "de": "Die Verschlechterung der materiellen Lebensbedingungen, die für Testa mit der rituellen und magischen Wiederbelebung einhergeht: in Hlinsko Deindustrialisierung, Arbeitslosigkeit und Abwanderung nach dem Sozialismus; in Castelnuovo ein Dorf vor dem Aussterben. Den Karneval wiederzubeleben ist eine prosoziale Antwort."
+          },
+          "texto": {
+            "es": [
+              "estrés social"
+            ],
+            "en": [
+              "social stress"
+            ],
+            "de": [
+              "sozialen Stress"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "supervivencia",
+      "etiqueta": {
+        "es": "Supervivencia",
+        "en": "Survival",
+        "de": "Überlebsel"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazer",
+          "secciones": [
+            "frazer"
+          ],
+          "def": {
+            "es": "El primero de los tres rasgos que Testa atribuye a la lectura de Frazer: los carnavales serían restos de fiestas paganas que habían «sobrevivido», sobre todo en el folclore rural, hasta el siglo XIX. Van Gennep lo rechazaba: sin función actual, una costumbre se abandona.",
+            "en": "The first of the three features Testa attributes to Frazer’s reading: carnivals would be remnants of pagan festivals that had “survived”, above all in rural folklore, into the nineteenth century. Van Gennep refused it: without an actual function, a custom is abandoned.",
+            "de": "Der erste der drei Züge, die Testa Frazers Lesart zuschreibt: Karnevale wären Reste heidnischer Feste, die vor allem in der ländlichen Folklore bis ins 19. Jahrhundert „überlebt“ hätten. Van Gennep lehnte das ab: Ohne gegenwärtige Funktion wird ein Brauch aufgegeben."
+          },
+          "texto": {
+            "es": [
+              "supervivencia"
+            ],
+            "en": [
+              "survival"
+            ],
+            "de": [
+              "Überleben"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "frazerismo-popular",
+      "etiqueta": {
+        "es": "Frazerismo popular",
+        "en": "Popular Frazerism",
+        "de": "Populärer Frazerismus"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazerismo",
+          "secciones": [
+            "frazerismo",
+            "postura"
+          ],
+          "def": {
+            "es": "El nombre que Testa da al complejo cultural en el que una versión divulgada de las tesis de Frazer, fertilidad ritual, magia agraria y orígenes paganos, se vuelve la fuente principal con la que los lugareños entienden sus ritos. Una forma de reconfigurar la tradición en la Europa de hoy.",
+            "en": "The name Testa gives to the cultural complex in which a popularised version of Frazer’s theses, ritual fertility, agrarian magic and pagan origins, becomes the main source through which locals understand their rites. A way of reconfiguring tradition in today’s Europe.",
+            "de": "Der Name, den Testa dem kulturellen Komplex gibt, in dem eine popularisierte Fassung von Frazers Thesen, rituelle Fruchtbarkeit, Agrarmagie und heidnische Ursprünge, zur Hauptquelle wird, durch die Einheimische ihre Riten verstehen. Eine Weise, die Tradition im heutigen Europa neu zu gestalten."
+          },
+          "texto": {
+            "es": [
+              "frazerismo popular",
+              "Preguntar de qué libro viene un rito."
+            ],
+            "en": [
+              "popular Frazerism",
+              "Ask which book a rite comes from."
+            ],
+            "de": [
+              "populären Frazerismus",
+              "Fragen, aus welchem Buch ein Ritus stammt."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mediadores-culturales",
+      "etiqueta": {
+        "es": "Mediadores culturales",
+        "en": "Cultural mediators",
+        "de": "Kulturelle Vermittler"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazerismo",
+          "secciones": [
+            "frazerismo"
+          ],
+          "def": {
+            "es": "Historiadores y etnógrafos locales o aficionados, como Mauro Gioielli, Pierluigi Giorgio o Ilona Vojancová, que median entre las interpretaciones académicas y las populares. Con su capital cultural se convierten en las autoridades de la tradición: «pregúntale a Ilona, ella sabe».",
+            "en": "Local and amateur historians and ethnographers, such as Mauro Gioielli, Pierluigi Giorgio or Ilona Vojancová, who mediate between academic and popular interpretations. With their cultural capital they become the authorities of tradition: “ask Ilona, she knows”.",
+            "de": "Lokale und Amateur-Historiker und -Ethnografen wie Mauro Gioielli, Pierluigi Giorgio oder Ilona Vojancová, die zwischen akademischen und volkstümlichen Deutungen vermitteln. Mit ihrem kulturellen Kapital werden sie zu Autoritäten der Tradition: „Frag Ilona, sie weiß es.“"
+          },
+          "texto": {
+            "es": [
+              "mediadores culturales"
+            ],
+            "en": [
+              "cultural mediators"
+            ],
+            "de": [
+              "kulturelle Vermittler"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bricolaje-cultural",
+      "etiqueta": {
+        "es": "Bricolaje cultural",
+        "en": "Cultural bricolage",
+        "de": "Kulturelle Bricolage"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazerismo",
+          "secciones": [
+            "frazerismo"
+          ],
+          "def": {
+            "es": "La construcción de imaginarios, taxonomías y relatos con elementos tomados de las fuentes simbólicas disponibles. Testa la prefiere a «aculturación» porque no supone un paso pasivo de un grupo a otro, sino adaptación y agencia creativa.",
+            "en": "The construction of imaginaries, taxonomies and narratives from elements taken from the available symbolic sources. Testa prefers it to “acculturation” because it does not imply a passive passage from one group to another, but adaptability and creative agency.",
+            "de": "Das Bauen von Vorstellungswelten, Taxonomien und Erzählungen aus Elementen der verfügbaren symbolischen Quellen. Testa zieht den Begriff der „Akkulturation“ vor, weil er keinen passiven Übergang von einer Gruppe zur anderen unterstellt, sondern Anpassung und schöpferisches Handeln."
+          },
+          "texto": {
+            "es": [
+              "bricolaje cultural"
+            ],
+            "en": [
+              "cultural bricolage"
+            ],
+            "de": [
+              "kulturellen Bricolage"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "emico-y-etico",
+      "etiqueta": {
+        "es": "Émico y ético",
+        "en": "Emic and etic",
+        "de": "Emisch und etisch"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#frazerismo",
+          "secciones": [
+            "frazerismo"
+          ],
+          "def": {
+            "es": "La distinción de Kenneth Pike y Marvin Harris entre las creencias de un grupo y las categorías con que los estudiosos las interpretan. En Castelnuovo, las lecturas frazerianas llegaron como éticas, de la mano de gente con más capital cultural, y pronto se volvieron émicas y las compartió todo el pueblo.",
+            "en": "Kenneth Pike’s and Marvin Harris’s distinction between a group’s beliefs and the categories through which scholars interpret them. In Castelnuovo, the Frazerian readings arrived as etic, brought by people with more cultural capital, and soon turned emic and were shared by the whole village.",
+            "de": "Kenneth Pikes und Marvin Harris’ Unterscheidung zwischen den Überzeugungen einer Gruppe und den Kategorien, mit denen Gelehrte sie deuten. In Castelnuovo kamen die frazerianischen Lesarten als etische, von Menschen mit mehr kulturellem Kapital, und wurden bald emisch und vom ganzen Dorf geteilt."
+          },
+          "texto": {
+            "es": [
+              "éticas"
+            ],
+            "en": [
+              "etic"
+            ],
+            "de": [
+              "etisch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "regimen-de-verdad",
+      "etiqueta": {
+        "es": "Régimen de verdad",
+        "en": "Regime of truth",
+        "de": "Wahrheitsregime"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#antiguedad",
+          "secciones": [
+            "antiguedad",
+            "postura"
+          ],
+          "def": {
+            "es": "La noción de Foucault con la que Testa describe la frontera que trazó la llegada de expertos, funcionarios y periodistas a la tradición local: de un lado, los legitimados para decir algo «más verdadero» sobre la fiesta; del otro, quienes reciben y reproducen ese discurso.",
+            "en": "Foucault’s notion with which Testa describes the line drawn by the arrival of experts, functionaries and journalists in local tradition: on one side, those legitimised to say something “true(r)” about the festival; on the other, those who receive and reproduce that discourse.",
+            "de": "Foucaults Begriff, mit dem Testa die Grenze beschreibt, die das Auftreten von Experten, Funktionären und Journalisten in der örtlichen Tradition zog: auf der einen Seite die Befugten, etwas „Wahre(re)s“ über das Fest zu sagen, auf der anderen jene, die diesen Diskurs empfangen und wiederholen."
+          },
+          "texto": {
+            "es": [
+              "régimen de verdad",
+              "Mirar quién tiene la palabra sobre la tradición."
+            ],
+            "en": [
+              "regime of truth",
+              "Look at who has the say on tradition."
+            ],
+            "de": [
+              "Wahrheitsregime",
+              "Darauf achten, wer über die Tradition das Wort hat."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentido-de-lo-antiguo",
+      "etiqueta": {
+        "es": "Sentido de lo antiguo",
+        "en": "Sense of the antique",
+        "de": "Sinn für das Alte"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#antiguedad",
+          "secciones": [
+            "antiguedad",
+            "postura"
+          ],
+          "def": {
+            "es": "Para Testa, lo que ata una tradición y a quienes la practican a un pasado útil para la pertenencia y la identidad no es ningún rasgo antiguo real, que puede alterarse o inventarse, sino una poética del tiempo. Para un carnaval, el mejor pasado es el de las fiestas paganas.",
+            "en": "For Testa, what binds a tradition and those who practise it to a past useful for belonging and identity is not any actual antique feature, which can be altered or invented, but a poetics of time. For a carnival, the best past is that of pagan festivals.",
+            "de": "Für Testa bindet nicht ein wirklicher alter Zug, der sich verändern oder erfinden lässt, eine Tradition und ihre Träger an eine für Zugehörigkeit und Identität nützliche Vergangenheit, sondern eine Poetik der Zeit. Für einen Karneval ist die beste Vergangenheit die der heidnischen Feste."
+          },
+          "texto": {
+            "es": [
+              "sentido de lo antiguo",
+              "Desconfiar de lo «antiquísimo»."
+            ],
+            "en": [
+              "sense of the antique",
+              "Be wary of the “very ancient”."
+            ],
+            "de": [
+              "Sinn für das Alte",
+              "Dem „Uralten“ misstrauen."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "etiqueta": {
+        "es": "Autenticidad",
+        "en": "Authenticity",
+        "de": "Authentizität"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#antiguedad",
+          "secciones": [
+            "antiguedad"
+          ],
+          "def": {
+            "es": "A diferencia de la historicidad, nunca es un dato cuantificable ni verificable, sino una poética. De ahí los adjetivos «antiquísimo», «pagano» o «prehistórico»: según Testa, cuanto más remoto es el pasado evocado, más auténtico parece.",
+            "en": "Unlike historicity, it is never a quantifiable or verifiable given, but a poetics. Hence adjectives like “very ancient”, “pagan” or “prehistoric”: according to Testa, the more remote the evoked past, the more authentic it seems.",
+            "de": "Anders als die Geschichtlichkeit ist sie nie eine messbare oder überprüfbare Gegebenheit, sondern eine Poetik. Daher Adjektive wie „uralt“, „heidnisch“ oder „prähistorisch“: Laut Testa wirkt eine Vergangenheit umso authentischer, je ferner sie ist."
+          },
+          "texto": {
+            "es": [
+              "autenticidad"
+            ],
+            "en": [
+              "authenticity"
+            ],
+            "de": [
+              "Authentizität"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "complejo-memoria-patrimonio-identidad",
+      "etiqueta": {
+        "es": "Complejo de memoria, patrimonio e identidad",
+        "en": "Memory-heritage-identity complex",
+        "de": "Komplex aus Erinnerung, Erbe und Identität"
+      },
+      "teorias": [
+        {
+          "teoria": "testa",
+          "href": "theory-testa.html#antiguedad",
+          "secciones": [
+            "antiguedad"
+          ],
+          "def": {
+            "es": "El nombre que Sharon Macdonald da a una «familia» de fenómenos europeos estrechamente entrelazados, y al que Testa une su reflexión: tipicidad, autenticidad, historicidad, patrimonio y tradición funcionan juntos y moldean la imaginación social.",
+            "en": "The name Sharon Macdonald gives to a “family” of tightly interwoven European phenomena, to which Testa joins his reflection: typicality, authenticity, historicity, heritage and tradition work together and shape social imagination.",
+            "de": "Der Name, den Sharon Macdonald einer „Familie“ eng verflochtener europäischer Phänomene gibt und an die Testa seine Überlegungen anschließt: Typik, Authentizität, Geschichtlichkeit, Erbe und Tradition wirken zusammen und prägen die soziale Vorstellungskraft."
+          },
+          "texto": {
+            "es": [
+              "complejo de memoria, patrimonio e identidad"
+            ],
+            "en": [
+              "memory-heritage-identity complex"
+            ],
+            "de": [
+              "Komplex aus Erinnerung, Erbe und Identität"
             ]
           }
         }
@@ -10179,6 +10970,102 @@
       "a": "mundo-al-reves",
       "tipo": "encarna",
       "teoria": "schechner"
+    },
+    {
+      "de": "producto-cultural",
+      "a": "reconfiguracion-festiva",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "restitucion-tradicional",
+      "a": "reconfiguracion-festiva",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "gesto-del-grano",
+      "a": "fertilidad-magica",
+      "tipo": "encarna",
+      "teoria": "testa"
+    },
+    {
+      "de": "patrimonializacion",
+      "a": "complejo-memoria-patrimonio-identidad",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "buena-suerte",
+      "a": "fertilidad-magica",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "desencantamiento",
+      "a": "reencantamiento",
+      "tipo": "opuesto",
+      "teoria": "testa"
+    },
+    {
+      "de": "estres-social",
+      "a": "reencantamiento",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "supervivencia",
+      "a": "frazerismo-popular",
+      "tipo": "precede",
+      "teoria": "testa"
+    },
+    {
+      "de": "muerte-renovadora",
+      "a": "fertilidad-magica",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "frazerismo-popular",
+      "a": "gesto-del-grano",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "frazerismo-popular",
+      "a": "reconfiguracion-festiva",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "mediadores-culturales",
+      "a": "frazerismo-popular",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "mediadores-culturales",
+      "a": "regimen-de-verdad",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "bricolaje-cultural",
+      "a": "frazerismo-popular",
+      "tipo": "produce",
+      "teoria": "testa"
+    },
+    {
+      "de": "emico-y-etico",
+      "a": "bricolaje-cultural",
+      "tipo": "parte-de",
+      "teoria": "testa"
+    },
+    {
+      "de": "sentido-de-lo-antiguo",
+      "a": "autenticidad",
+      "tipo": "produce",
+      "teoria": "testa"
     }
   ]
 }
