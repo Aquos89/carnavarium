@@ -110,6 +110,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 .bb-dr i{position:absolute;right:9px;top:-5px;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}
 .bb-dr.on{background:var(--dc);transform:translateY(6px);box-shadow:0 -2px 0 var(--ink),0 10px 18px -10px rgba(0,0,0,.5)}
 .bb-dr.empty{opacity:.42}
+@media(min-width:1101px){.bb-drawers{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:6px;height:250px}.bb-dr{padding:5px 5px 12px;display:flex;flex-direction:column;box-shadow:0 2px 0 var(--ink)}.bb-dr .pl{flex:1;min-height:0;overflow:hidden;padding:3px 5px;display:flex;flex-direction:column;justify-content:center}.bb-dr .pl b{font-size:.74rem;line-height:1.05;hyphens:auto}.bb-dr .pl span{font-size:.5rem;letter-spacing:.1em;margin-top:2px}.bb-dr::after{bottom:3px;width:18px;height:6px;margin-left:-9px}.bb-dr i{width:10px;height:10px;right:7px;top:-4px}.bb-dr.on{transform:translateY(3px)}}
 .bb-dr-desc{font-family:var(--serif);font-style:italic;color:var(--ink-soft);margin-top:12px;min-height:1.5em}
 
 /* ---- filtros ---- */
@@ -385,7 +386,7 @@ a{color:inherit}a:hover{color:var(--pink-text)}
 </footer>
 
 <script src="js/conceptos-teoria.js?v=11"></script>
-<script src="js/biblioteca-datos.js?v=11"></script>
+<script src="js/biblioteca-datos.js?v=12"></script>
 <script>(function(){
 var LS=["es","en","de"],B=window.BIBLIOTECA,CT=window.CONCEPTOS_TEORIA||{conceptos:[]};
 var FU=B.fuentes.slice().sort(function(a,b){return a.apellido.localeCompare(b.apellido,"es")}),TE=B.temas,CI=B.citas,TO=B.tonos;
